@@ -35,6 +35,25 @@ test('connected admin, hotel, and customer workflow',async t=>{
     const overview=await owner('/manage/overview');assert.equal(overview.body.resorts.length,1);assert.equal(overview.body.resorts[0].id,'meghla');assert.deepEqual(overview.body.users,[]);
     assert.equal((await owner('/manage/resorts/sangu','PATCH',{name:'Unauthorized Hotel',area:'Elsewhere',location:'Somewhere',description:'This update must be rejected.'})).status,403);
   });
+  await t.test('map places are served publicly, managed by admins, and resort coordinates persist',async()=>{
+    const feed=await anonymous('/map/places');assert.equal(feed.status,200);assert.ok(feed.body.places.length>=45);assert.equal(feed.body.guidance.representativeImageTopics.length,5);
+    assert.ok(feed.body.places.some(place=>place.name==='SAIRU Hill Resorts Limited'&&place.nearby.length>0));
+    const created=await admin('/manage/map-places','POST',{kind:'attraction',name:'Test Viewpoint',area:'Bandarban Sadar',latitude:22.1234,longitude:92.2345,precision:'verified',nearby:['Town panorama'],detail:'Map management test.'});
+    assert.equal(created.status,201);const placeId=created.body.place.id;
+    assert.equal((await owner('/manage/map-places')).status,403);assert.equal((await anonymous('/manage/map-places')).status,401);
+    const publicPlace=(await anonymous('/map/places')).body.places.find(place=>place.id===placeId);assert.equal(publicPlace.precision,'verified');assert.deepEqual(publicPlace.nearby,['Town panorama']);
+    assert.equal((await admin(`/manage/map-places/${placeId}`,'PATCH',{active:false})).status,200);
+    assert.equal((await anonymous('/map/places')).body.places.some(place=>place.id===placeId),false);
+    assert.equal((await admin(`/manage/map-places/${placeId}`,'PATCH',{active:true,detail:'Visible again.'})).status,200);
+    assert.equal((await anonymous('/map/places')).body.places.find(place=>place.id===placeId).detail,'Visible again.');
+    assert.equal((await admin(`/manage/map-places/${placeId}`,'DELETE')).status,200);
+    assert.equal((await anonymous('/map/places')).body.places.some(place=>place.id===placeId),false);
+    const resortInput={name:'Meghla Hill Retreat',area:'Chimbuk',location:'Chimbuk Road, Bandarban',description:'A comfortable hillside property with a broad valley view.',latitude:22.1234,longitude:92.2345};
+    assert.equal((await owner('/manage/resorts/meghla','PATCH',resortInput)).status,200);
+    const resort=(await anonymous('/resorts')).body.resorts.find(place=>place.id==='meghla');assert.equal(resort.latitude,22.1234);assert.equal(resort.longitude,92.2345);
+    assert.equal((await owner('/manage/resorts/meghla','PATCH',{...resortInput,latitude:91})).status,400);
+    assert.equal((await owner('/manage/resorts/meghla','PATCH',{...resortInput,longitude:null})).status,400);
+  });
   await t.test('hotel-created room types, prices, photos and facilities appear through public API',async()=>{
     const created=await owner('/manage/resorts/meghla/rooms','POST',roomInput);assert.equal(created.status,201);roomId=created.body.id;bookingInput.roomId=roomId;
     const detail=await anonymous('/resorts/meghla');const room=detail.body.rooms.find(r=>r.id===roomId);assert.equal(room.name,roomInput.name);assert.equal(room.price,3600);assert.deepEqual(room.amenities,roomInput.amenities);
