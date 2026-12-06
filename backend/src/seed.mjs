@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import bcrypt from 'bcryptjs';
+import { seedMapPlaces } from './map-places.mjs';
 export async function seedDemo(db) {
+  await seedMapPlaces(db);
   if (await db.get('SELECT id FROM users LIMIT 1')) return;
   const hash = await bcrypt.hash('Bandarban123!', 12);
   await db.transaction(async (tx) => {

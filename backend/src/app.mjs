@@ -7,7 +7,8 @@ import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import { randomUUID, randomBytes } from 'node:crypto';
 import { z } from 'zod';
-import { registerSchema,loginSchema,bookingSchema,datesSchema,roomSchema,resortSchema,nightsBetween,calculatePrice,calculateRefund } from './validation.mjs';
+import { registerSchema,loginSchema,bookingSchema,datesSchema,roomSchema,resortSchema,mapPlaceSchema,mapPlacePatchSchema,nightsBetween,calculatePrice,calculateRefund } from './validation.mjs';
+import { mapPlaceJSON,newMapPlaceId } from './map-places.mjs';
 
 export function createApp(db, options = {}) {
   const production = process.env.NODE_ENV === 'production';
@@ -105,6 +106,10 @@ export function createApp(db, options = {}) {
   });
   app.get('/api/auth/me',auth,(req,res)=>res.json({user:req.user}));
   app.post('/api/auth/logout',(req,res)=>{res.clearCookie(cookieName(req),{...cookieOptions,maxAge:undefined});res.json({ok:true});});
+  app.get('/api/map/places',async(req,res)=>{
+    const places=await db.all('SELECT * FROM map_places WHERE active=1 ORDER BY kind,name');
+    res.json({places:places.map(mapPlaceJSON)});
+  });
   app.get('/api/resorts',async(req,res)=>{
     let rows=await db.all("SELECT * FROM resorts WHERE status = 'published'");
     if(req.query.q) rows=rows.filter(r=>`${r.name} ${r.area} ${r.location}`.toLowerCase().includes(String(req.query.q).toLowerCase()));
@@ -171,6 +176,28 @@ export function createApp(db, options = {}) {
     const payments=await db.all(`SELECT p.*,r.name AS resort_name FROM payments p JOIN bookings b ON b.id=p.booking_id JOIN resorts r ON r.id=b.resort_id${own?' WHERE r.owner_id=?':''} ORDER BY p.created_at DESC`,own?[req.user.id]:[]);
     const blocks=await db.all(`SELECT rb.*,rm.name AS room_name,r.name AS resort_name FROM room_blocks rb JOIN rooms rm ON rm.id=rb.room_id JOIN resorts r ON r.id=rm.resort_id${own?' WHERE r.owner_id=?':''}`,own?[req.user.id]:[]);
     res.json({resorts:resorts.map(resortJSON),bookings:bookings.map(bookingJSON),users,rooms:rooms.map(roomJSON),payments,blocks,demoMode});
+  });
+  app.get('/api/manage/map-places',auth,roles('admin'),async(req,res)=>{
+    const places=await db.all('SELECT * FROM map_places ORDER BY kind,name');
+    res.json({places:places.map(mapPlaceJSON)});
+  });
+  app.post('/api/manage/map-places',auth,roles('admin'),async(req,res)=>{
+    const input=mapPlaceSchema.parse(req.body);const id=newMapPlaceId();
+    await db.run('INSERT INTO map_places (id,kind,name,area,latitude,longitude,location_precision,nearby,detail,active) VALUES (?,?,?,?,?,?,?,?,?,?)',[id,input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0]);
+    res.status(201).json({place:{id,...input}});
+  });
+  app.patch('/api/manage/map-places/:id',auth,roles('admin'),async(req,res)=>{
+    const current=await db.get('SELECT * FROM map_places WHERE id=?',[req.params.id]);
+    if(!current)throw fail(404,'Map place not found.');
+    const changes=mapPlacePatchSchema.parse(req.body);
+    const input=mapPlaceSchema.parse({...mapPlaceJSON(current),...changes});
+    await db.run('UPDATE map_places SET kind=?,name=?,area=?,latitude=?,longitude=?,location_precision=?,nearby=?,detail=?,active=? WHERE id=?',[input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0,current.id]);
+    res.json({place:{id:current.id,...input}});
+  });
+  app.delete('/api/manage/map-places/:id',auth,roles('admin'),async(req,res)=>{
+    const result=await db.run('UPDATE map_places SET active=0 WHERE id=?',[req.params.id]);
+    if(!result.changes && !result.affectedRows)throw fail(404,'Map place not found.');
+    res.json({ok:true});
   });
   app.patch('/api/manage/resorts/:id',auth,roles('admin','owner'),async(req,res)=>{
     const input=resortSchema.parse(req.body); const resort=await ownsResort(req.user,req.params.id);
