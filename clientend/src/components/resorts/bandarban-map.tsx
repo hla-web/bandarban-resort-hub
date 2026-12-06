@@ -33,6 +33,7 @@ function areaPosition(resort: Resort): [number, number] | null {
   if (area.includes("meghla")) return [22.181, 92.197];
   if (area.includes("thanchi")) return [21.785, 92.469];
   if (area.includes("ruma")) return [21.950, 92.503];
+  if (area.includes("baro mile") || area.includes("shualock")) return [22.105, 92.245];
   if (area.includes("bandarban") || area.includes("sadar")) return [22.195, 92.218];
   return null;
 }
@@ -84,8 +85,8 @@ export default function BandarbanMap({ listings, onSelect }: { listings: Resort[
   const onSelectRef = useRef(onSelect);
   const savedView = useRef<{ center: [number, number]; zoom: number } | null>(null);
   const [mapError, setMapError] = useState(false);
-  const [guidePlaces, setGuidePlaces] = useState<MapPlace[]>(fallbackMapPlaces as MapPlace[]);
-  const [guidance, setGuidance] = useState<MapGuidance>(fallbackMapGuidance as MapGuidance);
+  const [guidePlaces, setGuidePlaces] = useState<MapPlace[]>(fallbackMapPlaces as unknown as MapPlace[]);
+  const [guidance, setGuidance] = useState<MapGuidance>(fallbackMapGuidance as unknown as MapGuidance);
   onSelectRef.current = onSelect;
   useEffect(() => {
     let active = true;

@@ -56,6 +56,8 @@ flowchart LR
 - Reference-inspired responsive customer homepage with a floating header, original illustrative hillside-lodge hero, cream and sage colors, and a four-column desktop resort grid.
 - Full-page resort details, side-by-side comparison with preference filters, checkout, and booking-request confirmation; layouts adapt for tablet and mobile.
 - API-backed property discovery, search, filters, price sorting, three-property comparison, and browser-local wishlist.
+- Leaflet resort and attraction map, including current filtered resort listings, the guide's Bandarban accommodation and sightseeing entries, nearby-route notes, and representative-image guidance. Exact resort coordinates can be entered in resort management; listings without them use approximate area pins.
+- Backend map-place storage in `map_places`, seeded from `shared/map-places.json` while preserving admin edits. `GET /api/map/places` serves the public map feed; admin-only `/api/manage/map-places` routes create, update, list, and deactivate guide places. The static guide also supplies district-coverage, travel, and image-use notes.
 - Actual hotel-created room information, photo uploads (JPEG/PNG/WebP, up to 5 MB), facilities, rates, and available room counts.
 - Registration/login, booking requests, guest details, itemized costs, demo advance payment, trip status, and cancellations.
 - Admin overview with data-derived metrics/activity, resort publishing, account creation/password reset, traveler directory, and payment/refund records.

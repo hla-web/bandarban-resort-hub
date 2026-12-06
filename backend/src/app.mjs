@@ -179,7 +179,7 @@ export function createApp(db, options = {}) {
   });
   app.get('/api/manage/map-places',auth,roles('admin'),async(req,res)=>{
     const places=await db.all('SELECT * FROM map_places ORDER BY kind,name');
-    res.json({places:places.map(mapPlaceJSON)});
+    res.json({places:places.map(mapPlaceJSON),guidance:mapGuidance});
   });
   app.post('/api/manage/map-places',auth,roles('admin'),async(req,res)=>{
     const input=mapPlaceSchema.parse(req.body);const id=newMapPlaceId();
