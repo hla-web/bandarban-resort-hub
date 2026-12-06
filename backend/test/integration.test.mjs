@@ -23,6 +23,10 @@ test('connected admin, hotel, and customer workflow',async t=>{
   const admin=client(base,'admin'),owner=client(base,'hotel'),traveler=client(base),other=client(base),anonymous=client(base);
   t.after(async()=>{await new Promise(resolve=>server.close(resolve));await db.close();fs.rmSync(uploads,{recursive:true,force:true});});
   let roomId,bookingId,hotelId;
+  await t.test('backend root is a portal landing page while health remains JSON',async()=>{
+    const home=await fetch(base+'/');assert.equal(home.status,200);assert.match(home.headers.get('content-type'),/text\/html/);assert.match(await home.text(),/Customer app/);
+    const health=await anonymous('/health');assert.deepEqual(health.body,{status:'ok',demoMode:true,database:'sqlite'});
+  });
   const roomInput={name:'Sunrise Family Suite',type:'Suite',description:'A balcony, fresh mountain air, and room for everyone.',price:3600,capacity:4,inventory:3,enabled:true,image:'/images/room.jpg',amenities:['Wi-Fi','Balcony','Breakfast']};
   const bookingInput={resortId:'meghla',roomId:'',checkIn:'2099-01-10',checkOut:'2099-01-12',rooms:2,guests:5,name:'Test Traveler',phone:'+8801700000000',acceptPolicy:true,paymentMethod:'demo'};
   await t.test('only admin can create hotel credentials and public registration cannot choose a role',async()=>{
