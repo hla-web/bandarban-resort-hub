@@ -1,7 +1,7 @@
 export type Resort = {
   id: string; name: string; location: string; area: string; price: number; rating: number;
   reviews: number; image: string; tag: string; category: string; amenities: string[];
-  description: string; capacity: number; room: string;
+  description: string; capacity: number; room: string; latitude?: number | null; longitude?: number | null;
 };
 // Fictional properties and sample rates. No live inventory or commercial claims.
 export const resorts: Resort[] = [

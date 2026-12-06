@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { LeafletMap } from "leaflet";
+import type { Resort } from "@/lib/resorts";
 
 type MapPlace = {
   name: string;
@@ -9,11 +10,13 @@ type MapPlace = {
   area: string;
   nearby?: string[];
   detail?: string;
+  listing?: Resort;
+  exact?: boolean;
 };
 
 // Coordinates identify an approximate area only. The attached guide does not
 // provide verified entrance coordinates for every listed property or sight.
-const resorts: MapPlace[] = [
+const guideResorts: MapPlace[] = [
   { name: "SAIRU Hill Resorts Limited", area: "Baro Mile, Y-junction, Chimbuk Road, Shualock", position: [22.105, 92.245], nearby: ["Chimbuk Hill — about 10–11 min by car", "Titanic Viewpoint — about 24 min", "Shoilo Propat Waterfall — about 26–27 min", "Nilachal Tourist Center — about 38–39 min", "Double Hand Viewpoint — about 42 min", "Meghla Tourism Complex — about 47–49 min", "Golden Temple — about 57 min", "Prantik Lake — about 1 hr 4–6 min"], detail: "Approximate driving times from the attached guide; roads and weather can change them." },
   { name: "Ecosense Resort", area: "Nilachal Road, Bandarban Sadar", position: [22.165, 92.205], nearby: ["Nilachal Tourist Center / Nilachal Viewpoint", "Nilachal Love Point", "Meghla Tourist Complex", "Golden Temple", "Prantik Lake"], detail: "The attached guide mentions about 0.9 km to Nilachal Tourist Center and about 1.9 km to Meghla; verify the route." },
   { name: "Nilachol Nilambori Resort", area: "Porjoton Complex, Nilachal Road", position: [22.159, 92.211], nearby: ["Nilachal Hill Viewpoint", "Nilachal sunrise and sunset viewpoints", "Bandarban town panorama", "Meghla Tourist Complex", "Golden Temple"] },
@@ -64,7 +67,22 @@ const attractions: MapPlace[] = [
   { name: "Baklai Waterfall", area: "Remote trekking area", position: [21.915, 92.492] },
 ];
 
-function popupContent(place: MapPlace, kind: "resort" | "attraction") {
+function areaPosition(resort: Resort): [number, number] | null {
+  if (typeof resort.latitude === "number" && typeof resort.longitude === "number") return [resort.latitude, resort.longitude];
+  const area = `${resort.area} ${resort.location}`.toLowerCase();
+  if (area.includes("nilgiri")) return [21.976, 92.420];
+  if (area.includes("nilachal")) return [22.157, 92.210];
+  if (area.includes("chimbuk")) return [22.045, 92.345];
+  if (area.includes("milon")) return [22.125, 92.232];
+  if (area.includes("lama") || area.includes("mirinja")) return [21.743, 92.177];
+  if (area.includes("meghla")) return [22.181, 92.197];
+  if (area.includes("thanchi")) return [21.785, 92.469];
+  if (area.includes("ruma")) return [21.950, 92.503];
+  if (area.includes("bandarban") || area.includes("sadar")) return [22.195, 92.218];
+  return null;
+}
+
+function popupContent(place: MapPlace, kind: "resort" | "attraction", onSelect: (resort: Resort) => void) {
   const content = document.createElement("div");
   content.className = "bandarban-map-popup";
   const title = document.createElement("strong");
@@ -72,7 +90,7 @@ function popupContent(place: MapPlace, kind: "resort" | "attraction") {
   const area = document.createElement("span");
   area.textContent = place.area;
   const note = document.createElement("small");
-  note.textContent = "Approximate area pin · confirm the exact location before travel.";
+  note.textContent = place.exact ? "Property coordinates supplied by the resort manager." : "Approximate area pin · confirm the exact location before travel.";
   content.append(title, area, note);
   if (place.nearby?.length) {
     const heading = document.createElement("b");
@@ -95,23 +113,49 @@ function popupContent(place: MapPlace, kind: "resort" | "attraction") {
     type.textContent = "Tourist spot / viewpoint";
     content.append(type);
   }
+  if (place.listing) {
+    const button = document.createElement("button");
+    button.className = "bandarban-map-open-stay";
+    button.type = "button";
+    button.textContent = "View resort details";
+    button.addEventListener("click", () => onSelect(place.listing!));
+    content.append(button);
+  }
   return content;
 }
 
-export default function BandarbanMap() {
+export default function BandarbanMap({ listings, onSelect }: { listings: Resort[]; onSelect: (resort: Resort) => void }) {
   const host = useRef<HTMLDivElement>(null);
+  const onSelectRef = useRef(onSelect);
+  const savedView = useRef<{ center: [number, number]; zoom: number } | null>(null);
   const [mapError, setMapError] = useState(false);
+  onSelectRef.current = onSelect;
+  const listingKey = JSON.stringify(listings.map(({ id, name, location, latitude, longitude }) => [id, name, location, latitude, longitude]));
 
   useEffect(() => {
     let cancelled = false;
     let map: LeafletMap | undefined;
     import("leaflet").then(({ LeafletMap: Map, TileLayer, Marker, DivIcon }) => {
       if (cancelled || !host.current) return;
-      map = new Map(host.current, { center: [21.99, 92.31], zoom: 9, minZoom: 7, maxZoom: 17, scrollWheelZoom: false });
+      map = new Map(host.current, { center: savedView.current?.center || [21.99, 92.31], zoom: savedView.current?.zoom || 9, minZoom: 7, maxZoom: 17, scrollWheelZoom: false });
       new TileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
         maxZoom: 19,
         attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       }).addTo(map);
+
+      const normalizedGuide = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, "");
+      const linkedGuide = guideResorts.map((place) => {
+        const listing = listings.find((candidate) => normalizedGuide(candidate.name) === normalizedGuide(place.name));
+        if (!listing) return place;
+        const position = areaPosition(listing);
+        return { ...place, listing, position: position || place.position, exact: typeof listing.latitude === "number" && typeof listing.longitude === "number" };
+      });
+      const linkedNames = new Set(linkedGuide.filter((place) => place.listing).map((place) => place.listing!.id));
+      const additionalListings: MapPlace[] = listings.flatMap((listing) => {
+        if (linkedNames.has(listing.id)) return [];
+        const position = areaPosition(listing);
+        return position ? [{ name: listing.name, area: listing.location, position, listing, exact: typeof listing.latitude === "number" && typeof listing.longitude === "number" }] : [];
+      });
 
       const addPlaces = (places: MapPlace[], kind: "resort" | "attraction") => {
         places.forEach((place) => {
@@ -122,23 +166,24 @@ export default function BandarbanMap() {
             iconAnchor: [17, 17],
           });
           new Marker(place.position, { icon, title: `${place.name} — ${place.area}` })
-            .bindPopup(popupContent(place, kind), { maxWidth: 310 })
+            .bindPopup(popupContent(place, kind, (resort) => onSelectRef.current(resort)), { maxWidth: 310 })
             .addTo(map!);
         });
       };
-      addPlaces(resorts, "resort");
+      addPlaces([...linkedGuide, ...additionalListings], "resort");
       addPlaces(attractions, "attraction");
     }).catch(() => { if (!cancelled) setMapError(true); });
 
     return () => {
       cancelled = true;
+      if (map) savedView.current = { center: [map.getCenter().lat, map.getCenter().lng], zoom: map.getZoom() };
       map?.remove();
     };
-  }, []);
+  }, [listingKey]);
 
   return <div className="bandarban-map-frame">
     {mapError ? <div className="bandarban-map-error" role="status">The map could not load. Check your connection and try again.</div> : <div ref={host} className="bandarban-map" aria-label="Interactive map of Bandarban resorts and tourist attractions" />}
-    <div className="bandarban-map-legend" aria-label="Map marker legend"><span><i className="resort-key">⌂</i> Resorts & stays</span><span><i className="attraction-key">✦</i> Tourist spots</span></div>
-    <p className="bandarban-map-note">Pins are approximate placements inferred from the guide’s area descriptions; exact entrances, routes, travel times and access can vary. Search and stay filters apply to the resort cards, not these guide pins. Representative images in the guide are not presented as verified property photos.</p>
+    <div className="bandarban-map-legend" aria-label="Map marker legend"><span><i className="resort-key">⌂</i> Guide resorts & current stays</span><span><i className="attraction-key">✦</i> Tourist spots</span></div>
+    <p className="bandarban-map-note">Current stays follow your resort search and filters; opening a stay marker takes you to its details. Pins without manager-supplied coordinates are approximate area placements. Travel times and routes can vary. Guide images are representative, not verified property photos.</p>
   </div>;
 }
