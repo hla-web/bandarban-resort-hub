@@ -5,6 +5,7 @@ import type { LeafletMap } from "leaflet";
 import type { Resort } from "@/lib/resorts";
 import { api } from "@/lib/api";
 import fallbackMapPlaces from "../../../../shared/map-places.json";
+import fallbackMapGuidance from "../../../../shared/map-guidance.json";
 
 type MapPlace = {
   id: string;
@@ -19,6 +20,7 @@ type MapPlace = {
   listing?: Resort;
   exact?: boolean;
 };
+type MapGuidance = { coverage: string; travel: string; imageNote: string; representativeImageTopics: string[] };
 
 function areaPosition(resort: Resort): [number, number] | null {
   if (typeof resort.latitude === "number" && typeof resort.longitude === "number") return [resort.latitude, resort.longitude];
@@ -83,11 +85,12 @@ export default function BandarbanMap({ listings, onSelect }: { listings: Resort[
   const savedView = useRef<{ center: [number, number]; zoom: number } | null>(null);
   const [mapError, setMapError] = useState(false);
   const [guidePlaces, setGuidePlaces] = useState<MapPlace[]>(fallbackMapPlaces as MapPlace[]);
+  const [guidance, setGuidance] = useState<MapGuidance>(fallbackMapGuidance as MapGuidance);
   onSelectRef.current = onSelect;
   useEffect(() => {
     let active = true;
-    api<{ places: MapPlace[] }>("/map/places").then((result) => {
-      if (active) setGuidePlaces(result.places);
+    api<{ places: MapPlace[]; guidance: MapGuidance }>("/map/places").then((result) => {
+      if (active) { setGuidePlaces(result.places); setGuidance(result.guidance); }
     }).catch(() => {});
     return () => { active = false; };
   }, []);
@@ -147,6 +150,6 @@ export default function BandarbanMap({ listings, onSelect }: { listings: Resort[
   return <div className="bandarban-map-frame">
     {mapError ? <div className="bandarban-map-error" role="status">The map could not load. Check your connection and try again.</div> : <div ref={host} className="bandarban-map" aria-label="Interactive map of Bandarban resorts and tourist attractions" />}
     <div className="bandarban-map-legend" aria-label="Map marker legend"><span><i className="resort-key">⌂</i> Guide resorts & current stays</span><span><i className="attraction-key">✦</i> Tourist spots</span></div>
-    <p className="bandarban-map-note">Current stays follow your resort search and filters; opening a stay marker takes you to its details. Pins without manager-supplied coordinates are approximate area placements. Travel times and routes can vary. Guide images are representative, not verified property photos.</p>
+    <p className="bandarban-map-note">Current stays follow your resort search and filters; opening a stay marker takes you to its details. Pins without manager-supplied coordinates are approximate area placements. {guidance.coverage} {guidance.travel} {guidance.imageNote} Image themes in the guide include {guidance.representativeImageTopics.join(", ")}.</p>
   </div>;
 }

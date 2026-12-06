@@ -17,7 +17,7 @@
       "Golden Temple — about 57 min",
       "Prantik Lake — about 1 hr 4–6 min"
     ],
-    "detail": "Approximate driving times from the attached guide; roads and weather can change them."
+    "detail": "The guide highlights the resort?s own hill and valley setting, Sangu River views, and a 360-degree panorama toward the Bay of Bengal in clear weather. Listed drive times are approximate Google Travel estimates and can change with road and weather conditions."
   },
   {
     "id": "ecosense-resort",
@@ -34,7 +34,7 @@
       "Golden Temple",
       "Prantik Lake"
     ],
-    "detail": "The attached guide mentions about 0.9 km to Nilachal Tourist Center and about 1.9 km to Meghla; verify the route."
+    "detail": "The guide places the resort in the Nilachal area and cites listing distances of about 0.9 km to Nilachal Tourist Center and about 1.9 km to Meghla. Check the route before travel."
   },
   {
     "id": "nilachol-nilambori-resort",
@@ -50,7 +50,8 @@
       "Bandarban town panorama",
       "Meghla Tourist Complex",
       "Golden Temple"
-    ]
+    ],
+    "detail": "The guide lists this resort within or near the Nilachal tourism complex. Walking distance from a specific cottage or gate is not confirmed."
   },
   {
     "id": "cloudy-inn-resort",
@@ -66,7 +67,8 @@
       "Meghla Tourist Complex",
       "Shoilo Propat Waterfall",
       "Chimbuk Hill"
-    ]
+    ],
+    "detail": "The resort is described as near Golden Temple. Nilachal and Meghla are included in sightseeing itineraries, but the guide does not describe them as immediately adjacent."
   },
   {
     "id": "venus-resort-bandarban",
@@ -82,7 +84,8 @@
       "Golden Temple",
       "Prantik Lake",
       "Nilachal"
-    ]
+    ],
+    "detail": "A visitor listing cited in the guide says Golden Temple may be walkable from the Meghla area. Check for a safe walking route before setting out."
   },
   {
     "id": "parjatan-motel-bandarban",
@@ -98,7 +101,8 @@
       "Golden Temple",
       "Nilachal",
       "Prantik Lake"
-    ]
+    ],
+    "detail": "The guide identifies this as a government tourism motel in the Meghla area. Confirm current booking and entry information with Bangladesh Parjatan Corporation."
   },
   {
     "id": "green-peak-resort",
@@ -114,7 +118,8 @@
       "Golden Temple",
       "Nilachal",
       "Prantik Lake"
-    ]
+    ],
+    "detail": "The guide describes a highway-side Meghla location opposite TTC. A specific walking distance to nearby attractions was not verified."
   },
   {
     "id": "hillside-resort-milonchhori",
@@ -129,7 +134,8 @@
       "Shoilo Propat Waterfall",
       "Chimbuk Hill",
       "Nilgiri"
-    ]
+    ],
+    "detail": "The resort is described in the Milonchhori / Chimbuk Road corridor. Specific road distances to each spot were not verified."
   },
   {
     "id": "bandarban-hill-resort-bono-nibas-hill-resort",
@@ -145,7 +151,8 @@
       "Chimbuk Hill",
       "Nilgiri",
       "Bandarban town"
-    ]
+    ],
+    "detail": "Online listings use both Bandarban Hill Resort and Bono Nibas Hill Resort for this name. Confirm the property name and location before booking."
   },
   {
     "id": "labah-tong-hill-resort",
@@ -160,7 +167,8 @@
       "Shoilo Propat",
       "Milonchhori",
       "Nilgiri"
-    ]
+    ],
+    "detail": "The guide places the resort in the Hafezgona / Chimbuk Road hill corridor; exact nearby spot distances were not confirmed."
   },
   {
     "id": "nilgiri-hill-resort",
@@ -176,7 +184,7 @@
       "Chimbuk Hill",
       "Thanchi road viewpoints"
     ],
-    "detail": "The attached guide notes that access and travel arrangements should be checked before visiting."
+    "detail": "The resort is also a viewpoint destination. Check current access, booking, and travel arrangements before visiting."
   },
   {
     "id": "lama-hill-station-basecamp",
@@ -192,7 +200,8 @@
       "Sukhia Valley",
       "Fashiakhali",
       "Quantum Foundation"
-    ]
+    ],
+    "detail": "The guide highlights Mirinja Valley hills, clouds, and sunrise views. It asks visitors to verify road and walking distances; Sukhia Valley is noted for local verification."
   },
   {
     "id": "mirinja-valley-resort-restaurant",
@@ -209,7 +218,7 @@
       "Fashiakhali",
       "Quantum Foundation"
     ],
-    "detail": "The guide says to verify the route to Mirinja Falls."
+    "detail": "The guide mentions Mirinja Falls and Sukhia Valley as nearby nature experiences. It specifically says to verify the route to Mirinja Falls."
   },
   {
     "id": "mount-valley-resort",
@@ -224,7 +233,8 @@
       "Mirinja Tourist Spot",
       "Fashiakhali",
       "Quantum Foundation"
-    ]
+    ],
+    "detail": "Visitor descriptions cited in the guide mention panoramic valley views from the resort deck. Fashiakhali and Quantum Foundation are described as separate Lama-area trips."
   },
   {
     "id": "meghla-tourist-complex",
@@ -524,7 +534,8 @@
     "latitude": 21.902,
     "longitude": 92.373,
     "precision": "approximate",
-    "nearby": []
+    "nearby": [],
+    "detail": "The guide lists this among remote trekking locations and does not provide a verified route pin."
   },
   {
     "id": "baklai-waterfall",
@@ -534,6 +545,62 @@
     "latitude": 21.915,
     "longitude": 92.492,
     "precision": "approximate",
-    "nearby": []
+    "nearby": [],
+    "detail": "The guide lists this among remote trekking locations and does not provide a verified route pin."
+  },
+  {
+    "id": "nilachal-love-point",
+    "kind": "attraction",
+    "name": "Nilachal Love Point",
+    "area": "Nilachal, Bandarban Sadar",
+    "latitude": 22.155,
+    "longitude": 92.212,
+    "precision": "approximate",
+    "nearby": [],
+    "detail": "Named as a nearby Nilachal-area point in the attached guide; exact pin is approximate."
+  },
+  {
+    "id": "meghla-hanging-bridge-lake",
+    "kind": "attraction",
+    "name": "Meghla Hanging Bridge & Lake",
+    "area": "Meghla, Bandarban Sadar",
+    "latitude": 22.182,
+    "longitude": 92.198,
+    "precision": "approximate",
+    "nearby": [],
+    "detail": "The guide describes this as part of the Meghla tourism area; pin is approximate."
+  },
+  {
+    "id": "nilachal-sunrise-sunset-view",
+    "kind": "attraction",
+    "name": "Nilachal Sunrise & Sunset View",
+    "area": "Nilachal, Bandarban Sadar",
+    "latitude": 22.158,
+    "longitude": 92.208,
+    "precision": "approximate",
+    "nearby": [],
+    "detail": "Viewpoint experience named in the resort section of the guide; exact viewing point is not specified."
+  },
+  {
+    "id": "mirinja-falls",
+    "kind": "attraction",
+    "name": "Mirinja Falls",
+    "area": "Mirinja Valley, Lama",
+    "latitude": 21.739,
+    "longitude": 92.187,
+    "precision": "approximate",
+    "nearby": [],
+    "detail": "Locally referenced hidden waterfall in the guide. Exact route and pin are unverified; check locally before travelling."
+  },
+  {
+    "id": "mirinja-sunrise-sunset-viewpoints",
+    "kind": "attraction",
+    "name": "Mirinja Sunrise / Sunset Viewpoints",
+    "area": "Mirinja Valley, Lama",
+    "latitude": 21.745,
+    "longitude": 92.175,
+    "precision": "approximate",
+    "nearby": [],
+    "detail": "Viewpoint area described in the guide; the exact viewing point is not specified."
   }
 ]

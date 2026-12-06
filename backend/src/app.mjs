@@ -8,7 +8,7 @@ import jwt from 'jsonwebtoken';
 import { randomUUID, randomBytes } from 'node:crypto';
 import { z } from 'zod';
 import { registerSchema,loginSchema,bookingSchema,datesSchema,roomSchema,resortSchema,mapPlaceSchema,mapPlacePatchSchema,nightsBetween,calculatePrice,calculateRefund } from './validation.mjs';
-import { mapPlaceJSON,newMapPlaceId } from './map-places.mjs';
+import { mapGuidance,mapPlaceJSON,newMapPlaceId } from './map-places.mjs';
 
 export function createApp(db, options = {}) {
   const production = process.env.NODE_ENV === 'production';
@@ -108,7 +108,7 @@ export function createApp(db, options = {}) {
   app.post('/api/auth/logout',(req,res)=>{res.clearCookie(cookieName(req),{...cookieOptions,maxAge:undefined});res.json({ok:true});});
   app.get('/api/map/places',async(req,res)=>{
     const places=await db.all('SELECT * FROM map_places WHERE active=1 ORDER BY kind,name');
-    res.json({places:places.map(mapPlaceJSON)});
+    res.json({places:places.map(mapPlaceJSON),guidance:mapGuidance});
   });
   app.get('/api/resorts',async(req,res)=>{
     let rows=await db.all("SELECT * FROM resorts WHERE status = 'published'");

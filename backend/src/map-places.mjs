@@ -2,7 +2,8 @@ import fs from 'node:fs';
 import { randomUUID } from 'node:crypto';
 
 export const defaultMapPlaces = JSON.parse(fs.readFileSync(new URL('../../shared/map-places.json', import.meta.url), 'utf8'));
-const defaultDataVersion = 2;
+export const mapGuidance = JSON.parse(fs.readFileSync(new URL('../../shared/map-guidance.json', import.meta.url), 'utf8'));
+const defaultDataVersion = 3;
 
 export async function seedMapPlaces(db) {
   const state=await db.get("SELECT version FROM map_seed_state WHERE id='default-map-places'");
