@@ -183,7 +183,7 @@ export function createApp(db, options = {}) {
   });
   app.post('/api/manage/map-places',auth,roles('admin'),async(req,res)=>{
     const input=mapPlaceSchema.parse(req.body);const id=newMapPlaceId();
-    await db.run('INSERT INTO map_places (id,kind,name,area,latitude,longitude,location_precision,nearby,detail,active) VALUES (?,?,?,?,?,?,?,?,?,?)',[id,input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0]);
+    await db.run('INSERT INTO map_places (id,kind,name,area,latitude,longitude,location_precision,nearby,detail,active,is_default) VALUES (?,?,?,?,?,?,?,?,?,?,0)',[id,input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0]);
     res.status(201).json({place:{id,...input}});
   });
   app.patch('/api/manage/map-places/:id',auth,roles('admin'),async(req,res)=>{
@@ -191,11 +191,11 @@ export function createApp(db, options = {}) {
     if(!current)throw fail(404,'Map place not found.');
     const changes=mapPlacePatchSchema.parse(req.body);
     const input=mapPlaceSchema.parse({...mapPlaceJSON(current),...changes});
-    await db.run('UPDATE map_places SET kind=?,name=?,area=?,latitude=?,longitude=?,location_precision=?,nearby=?,detail=?,active=? WHERE id=?',[input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0,current.id]);
+    await db.run('UPDATE map_places SET kind=?,name=?,area=?,latitude=?,longitude=?,location_precision=?,nearby=?,detail=?,active=?,is_default=0 WHERE id=?',[input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0,current.id]);
     res.json({place:{id:current.id,...input}});
   });
   app.delete('/api/manage/map-places/:id',auth,roles('admin'),async(req,res)=>{
-    const result=await db.run('UPDATE map_places SET active=0 WHERE id=?',[req.params.id]);
+    const result=await db.run('UPDATE map_places SET active=0,is_default=0 WHERE id=?',[req.params.id]);
     if(!result.changes && !result.affectedRows)throw fail(404,'Map place not found.');
     res.json({ok:true});
   });
