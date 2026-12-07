@@ -19,6 +19,8 @@
 .bandarban-map-popup small{color:#777d71;font-size:11px}
 .bandarban-map-open-stay{justify-self:start;margin-top:5px;padding:7px 11px;border-radius:7px;background:#244c3b;color:white;font-size:12px}
 .bandarban-map-open-stay:hover{background:#346049}
+.bandarban-map-directions{justify-self:start;margin-top:5px;padding:7px 11px;border:1px solid #244c3b;border-radius:7px;color:#244c3b;font-size:12px;text-decoration:none}
+.bandarban-map-directions:hover{background:#eef3e9}
 .bandarban-map-legend{display:flex;flex-wrap:wrap;gap:10px 22px;padding:13px 5px 3px;color:#4c5c4d;font-size:12px}
 .bandarban-map-legend span{display:inline-flex;align-items:center;gap:7px}
 .bandarban-map-legend i{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;color:white;font-size:14px;font-style:normal;font-weight:700}

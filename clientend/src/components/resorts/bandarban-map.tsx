@@ -77,6 +77,13 @@ function popupContent(place: MapPlace, kind: "resort" | "attraction", onSelect: 
     button.addEventListener("click", () => onSelect(place.listing!));
     content.append(button);
   }
+  const directions = document.createElement("a");
+  directions.className = "bandarban-map-directions";
+  directions.href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${place.latitude},${place.longitude}`)}&travelmode=driving`;
+  directions.target = "_blank";
+  directions.rel = "noreferrer";
+  directions.textContent = "Directions from my location";
+  content.append(directions);
   return content;
 }
 
