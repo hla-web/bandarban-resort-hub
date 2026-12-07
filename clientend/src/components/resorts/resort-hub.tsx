@@ -17,7 +17,7 @@ type DetailTab='Overview'|'Rooms'|'Facilities'|'Location';
 type Dialog='filters'|'auth'|'cancel'|'about'|'contact'|null;
 type Filters={maxPrice:number;area:string;amenities:string[]};
 const defaultFilters:Filters={maxPrice:15000,area:'All areas',amenities:[]};
-const localCoverImages:Record<string,string>={nilachal:'/images/venus-resort-cover.jpeg',sangu:'/images/ecosense-resort-cover.jpeg',aranya:'/images/cloudy-inn-resort-cover.jpeg'};
+const localCoverImages:Record<string,string>={nilachal:'/images/venus-resort-cover.jpeg',sangu:'/images/ecosense-resort-cover.jpeg',aranya:'/images/cloudy-inn-resort-cover.jpeg','cloud-nine':'/images/nilachol-nilambori-cover.jpeg'};
 const withLocalCover=(resort:Resort):Resort=>localCoverImages[resort.id]?{...resort,image:localCoverImages[resort.id]}:resort;
 const categories=[{name:'All stays',icon:House},{name:'Mountain views',icon:Mountain},{name:'Nature retreats',icon:Trees},{name:'Cozy cottages',icon:BedDouble},{name:'Luxury escapes',icon:Sparkles},{name:'Budget friendly',icon:Wallet}];
 const subscribe=(callback:()=>void)=>{window.addEventListener('resort-favorites',callback);window.addEventListener('storage',callback);return()=>{window.removeEventListener('resort-favorites',callback);window.removeEventListener('storage',callback);};};
