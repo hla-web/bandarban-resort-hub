@@ -26,7 +26,10 @@
       "/images/sairu-room-3.jpeg",
       "/images/sairu-room-4.jpeg",
       "/images/sairu-room-5.jpeg"
-    ]
+    ],
+    "facilityPhotos": {
+      "Pool": "/images/sairu-pool.jpeg"
+    }
   },
   {
     "id": "sangu",
