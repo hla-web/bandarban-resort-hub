@@ -34,6 +34,11 @@
       "Restaurant": [
         "/images/sairu-restaurant-1.jpeg",
         "/images/sairu-restaurant-2.jpeg"
+      ],
+      "Mountain view": [
+        "/images/sairu-mountain-1.jpeg",
+        "/images/sairu-mountain-2.jpeg",
+        "/images/sairu-mountain-3.jpeg"
       ]
     }
   },
