@@ -28,7 +28,13 @@
       "/images/sairu-room-5.jpeg"
     ],
     "facilityPhotos": {
-      "Pool": "/images/sairu-pool.jpeg"
+      "Pool": [
+        "/images/sairu-pool.jpeg"
+      ],
+      "Restaurant": [
+        "/images/sairu-restaurant-1.jpeg",
+        "/images/sairu-restaurant-2.jpeg"
+      ]
     }
   },
   {
