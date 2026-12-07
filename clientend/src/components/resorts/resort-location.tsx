@@ -5,7 +5,7 @@ import type { LeafletMap } from "leaflet";
 import { MapPin, Navigation } from "lucide-react";
 import type { Resort } from "@/lib/resorts";
 import { api } from "@/lib/api";
-import { distanceKm, resortCoordinates, type Coordinates } from "@/lib/locations";
+import { distanceKm, resortCoordinates } from "@/lib/locations";
 import fallbackPlaces from "../../../../shared/map-places.json";
 
 type Place = { id: string; kind: "guide-resort" | "attraction"; name: string; area: string; latitude: number; longitude: number; precision?: "approximate" | "verified"; active?: boolean };
@@ -14,9 +14,9 @@ export default function ResortLocation({ resort, showMap = false }: { resort: Re
   const mapHost = useRef<HTMLDivElement>(null);
   const [places, setPlaces] = useState<Place[]>((fallbackPlaces as unknown as Place[]).filter((place) => place.kind === "attraction"));
   const [mapError, setMapError] = useState(false);
-  const [directionMessage, setDirectionMessage] = useState("");
   const destination = resortCoordinates(resort.area, resort.location, resort.latitude, resort.longitude);
   const exact = typeof resort.latitude === "number" && typeof resort.longitude === "number";
+  const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${destination[0]},${destination[1]}`)}&travelmode=driving&dir_action=navigate`;
   const nearby = useMemo(() => {
     const attractions = places.filter((place) => place.kind === "attraction" && place.active !== false).map((place) => ({ ...place, distance: distanceKm(destination, [place.latitude, place.longitude]) })).sort((a, b) => a.distance - b.distance);
     const withinRange = attractions.filter((place) => place.distance <= 25);
@@ -61,31 +61,10 @@ export default function ResortLocation({ resort, showMap = false }: { resort: Re
     return () => { cancelled = true; map?.remove(); };
   }, [showMap, destination[0], destination[1], resort.name, exact, nearbyKey]);
 
-  function startDirections() {
-    setDirectionMessage("");
-    const routeTab = window.open("about:blank", "_blank");
-    if (!routeTab) { setDirectionMessage("Allow pop-ups to open directions in Google Maps."); return; }
-    routeTab.opener = null;
-    if (!navigator.geolocation) { routeTab.close(); setDirectionMessage("Location access is not available in this browser."); return; }
-    navigator.geolocation.getCurrentPosition(({ coords }) => {
-      const origin: Coordinates = [coords.latitude, coords.longitude];
-      const url = new URL("https://www.google.com/maps/dir/");
-      url.searchParams.set("api", "1");
-      url.searchParams.set("origin", `${origin[0]},${origin[1]}`);
-      url.searchParams.set("destination", `${destination[0]},${destination[1]}`);
-      url.searchParams.set("travelmode", "driving");
-      routeTab.location.href = url.toString();
-    }, (error) => {
-      routeTab.close();
-      setDirectionMessage(error.code === error.PERMISSION_DENIED ? "Allow location access in your browser to get directions from your current position." : "Could not get your current position. Check location settings and try again.");
-    }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
-  }
-
   return <section className="resort-nearby" aria-labelledby="nearby-spots-heading">
     {showMap && <div className="resort-location-map-frame">
-      <div className="resort-location-map-heading"><div><span className="eyebrow">RESORT LOCATION</span><h3>{resort.name}</h3><p>{resort.location} · {exact ? "Manager supplied coordinates" : "Approximate area location"}</p></div><button className="button" onClick={startDirections}><Navigation size={17}/>Start directions from my location</button></div>
+      <div className="resort-location-map-heading"><div><span className="eyebrow">RESORT LOCATION</span><h3>{resort.name}</h3><p>{resort.location} · {exact ? "Manager supplied coordinates" : "Approximate area location"}</p></div><a className="button" href={directionsUrl} target="_blank" rel="noreferrer"><Navigation size={17}/>Start directions from my location</a></div>
       {mapError ? <div className="bandarban-map-error" role="status">The map could not load. Check your connection and try again.</div> : <div ref={mapHost} className="resort-location-map" aria-label={`Map showing ${resort.name} and nearby tourist spots`} />}
-      {directionMessage && <p className="error" role="alert">{directionMessage}</p>}
       <p className="small-note">Map pins and nearby distances are approximate unless coordinates were supplied by the resort manager. Distances are straight-line estimates, not road distances.</p>
     </div>}
     <div className="nearby-spots-list"><h3 id="nearby-spots-heading"><MapPin size={19}/>Nearby spots</h3><p>Tourist places near {resort.name}, sorted by approximate distance.</p>
