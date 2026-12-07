@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { LeafletMap } from "leaflet";
 import type { Resort } from "@/lib/resorts";
 import { api } from "@/lib/api";
+import { areaCoordinates } from "@/lib/locations";
 import fallbackMapPlaces from "../../../../shared/map-places.json";
 import fallbackMapGuidance from "../../../../shared/map-guidance.json";
 
@@ -21,22 +22,6 @@ type MapPlace = {
   exact?: boolean;
 };
 type MapGuidance = { coverage: string; travel: string; imageNote: string; representativeImageTopics: string[] };
-
-function areaPosition(resort: Resort): [number, number] | null {
-  if (typeof resort.latitude === "number" && typeof resort.longitude === "number") return [resort.latitude, resort.longitude];
-  const area = `${resort.area} ${resort.location}`.toLowerCase();
-  if (area.includes("nilgiri")) return [21.976, 92.420];
-  if (area.includes("nilachal")) return [22.157, 92.210];
-  if (area.includes("chimbuk")) return [22.045, 92.345];
-  if (area.includes("milon")) return [22.125, 92.232];
-  if (area.includes("lama") || area.includes("mirinja")) return [21.743, 92.177];
-  if (area.includes("meghla")) return [22.181, 92.197];
-  if (area.includes("thanchi")) return [21.785, 92.469];
-  if (area.includes("ruma")) return [21.950, 92.503];
-  if (area.includes("baro mile") || area.includes("shualock")) return [22.105, 92.245];
-  if (area.includes("bandarban") || area.includes("sadar")) return [22.195, 92.218];
-  return null;
-}
 
 function popupContent(place: MapPlace, kind: "resort" | "attraction", onSelect: (resort: Resort) => void) {
   const content = document.createElement("div");
@@ -121,13 +106,13 @@ export default function BandarbanMap({ listings, onSelect }: { listings: Resort[
       const linkedGuide = guideResorts.map((place) => {
         const listing = listings.find((candidate) => normalizedGuide(candidate.name) === normalizedGuide(place.name));
         if (!listing) return place;
-        const position = areaPosition(listing);
+        const position = typeof listing.latitude === "number" && typeof listing.longitude === "number" ? [listing.latitude, listing.longitude] as [number, number] : areaCoordinates(listing.area, listing.location);
         return { ...place, listing, latitude: position?.[0] ?? place.latitude, longitude: position?.[1] ?? place.longitude, exact: typeof listing.latitude === "number" && typeof listing.longitude === "number" };
       });
       const linkedNames = new Set(linkedGuide.filter((place) => place.listing).map((place) => place.listing!.id));
       const additionalListings: MapPlace[] = listings.flatMap((listing) => {
         if (linkedNames.has(listing.id)) return [];
-        const position = areaPosition(listing);
+        const position = typeof listing.latitude === "number" && typeof listing.longitude === "number" ? [listing.latitude, listing.longitude] as [number, number] : areaCoordinates(listing.area, listing.location);
         return position ? [{ id: listing.id, kind: "guide-resort", name: listing.name, area: listing.location, latitude: position[0], longitude: position[1], precision: "approximate", nearby: [], listing, exact: typeof listing.latitude === "number" && typeof listing.longitude === "number" }] : [];
       });
 
