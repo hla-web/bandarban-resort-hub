@@ -221,7 +221,7 @@ export function createApp(db, options = {}) {
   app.post('/api/manage/resorts/:id/rooms',auth,roles('admin','owner'),async(req,res)=>{
     const input=roomSchema.parse(req.body);await ownsResort(req.user,req.params.id);const id=randomUUID();
     await db.transaction(async tx=>{
-      await tx.run('INSERT INTO rooms (id,resort_id,name,price,capacity,inventory,enabled,metadata) VALUES (?,?,?,?,?,?,?,?)',[id,req.params.id,input.name,input.price,input.capacity,input.inventory,input.enabled?1:0,JSON.stringify({type:input.type,description:input.description,image:input.image,amenities:input.amenities})]);
+      await tx.run('INSERT INTO rooms (id,resort_id,name,price,capacity,inventory,enabled,metadata) VALUES (?,?,?,?,?,?,?,?)',[id,req.params.id,input.name,input.price,input.capacity,input.inventory,input.enabled?1:0,JSON.stringify({type:input.type,description:input.description,image:input.image,images:input.images||[input.image],amenities:input.amenities})]);
       const lowest=await tx.get('SELECT MIN(price) AS price FROM rooms WHERE resort_id=? AND enabled=1',[req.params.id]);if(lowest.price!==null)await tx.run('UPDATE resorts SET price=? WHERE id=?',[lowest.price,req.params.id]);
     });res.status(201).json({id});
   });
@@ -235,7 +235,7 @@ export function createApp(db, options = {}) {
       const blocks=await tx.all('SELECT start_date AS startAt,end_date AS endAt,blocked_count AS count FROM room_blocks WHERE room_id=?',[room.id]);
       for(const booking of existing) if(booking.guests>input.capacity*booking.count) throw fail(409,'Capacity is too small for an existing booking.');
       if(input.inventory<peakUsage([...existing,...blocks])) throw fail(409,'Inventory cannot be lower than existing reservations and blocked rooms.');
-      await tx.run('UPDATE rooms SET name=?,price=?,capacity=?,inventory=?,enabled=?,metadata=? WHERE id=?',[input.name,input.price,input.capacity,input.inventory,input.enabled?1:0,JSON.stringify({type:input.type,description:input.description,image:input.image,amenities:input.amenities}),room.id]);
+      await tx.run('UPDATE rooms SET name=?,price=?,capacity=?,inventory=?,enabled=?,metadata=? WHERE id=?',[input.name,input.price,input.capacity,input.inventory,input.enabled?1:0,JSON.stringify({type:input.type,description:input.description,image:input.image,images:input.images||[input.image],amenities:input.amenities}),room.id]);
       const lowest=await tx.get('SELECT MIN(price) AS price FROM rooms WHERE resort_id=? AND enabled=1',[room.resort_id]);
       if(lowest.price!==null) await tx.run('UPDATE resorts SET price=? WHERE id=?',[lowest.price,room.resort_id]);
     });res.json({ok:true});

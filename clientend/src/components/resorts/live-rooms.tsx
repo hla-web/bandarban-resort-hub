@@ -3,7 +3,7 @@ import { useEffect,useState } from 'react';
 import { BedDouble,Check } from 'lucide-react';
 import { assetURL, api } from '@/lib/api';
 import { money } from '@/lib/resorts';
-export type LiveRoom={id:string;name:string;type:string;price:number;capacity:number;description:string;amenities:string[];image:string};
+export type LiveRoom={id:string;name:string;type:string;price:number;capacity:number;description:string;amenities:string[];image:string;images?:string[]};
 export default function LiveRooms({resortId,onChoose}:{resortId:string;onChoose:(id:string)=>void}){
   const [rooms,setRooms]=useState<LiveRoom[]>([]),[loading,setLoading]=useState(true),[error,setError]=useState('');
   useEffect(()=>{let active=true;api<{rooms:LiveRoom[]}>(`/resorts/${resortId}`).then(data=>{if(active)setRooms(data.rooms);}).catch(error=>{if(active)setError(error.message);}).finally(()=>{if(active)setLoading(false);});return()=>{active=false;};},[resortId]);

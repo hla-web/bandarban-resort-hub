@@ -19,7 +19,14 @@
     ],
     "description": "Slow mornings, a hillside pool, and room to breathe. Settle into a light-filled suite with a private balcony overlooking the green valley.",
     "capacity": 4,
-    "room": "Valley View Suite"
+    "room": "Valley View Suite",
+    "roomImages": [
+      "/images/sairu-room-1.jpeg",
+      "/images/sairu-room-2.jpeg",
+      "/images/sairu-room-3.jpeg",
+      "/images/sairu-room-4.jpeg",
+      "/images/sairu-room-5.jpeg"
+    ]
   },
   {
     "id": "sangu",

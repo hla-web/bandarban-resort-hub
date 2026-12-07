@@ -3,7 +3,31 @@ import bcrypt from 'bcryptjs';
 import { seedMapPlaces } from './map-places.mjs';
 export async function seedDemo(db) {
   await seedMapPlaces(db);
-  if (await db.get('SELECT id FROM users LIMIT 1')) return;
+  const resorts = JSON.parse(fs.readFileSync(new URL('../../shared/resorts.json', import.meta.url), 'utf8'));
+  if (await db.get('SELECT id FROM users LIMIT 1')) {
+    if (await db.get("SELECT id FROM users WHERE id='demo-admin'") && await db.get("SELECT id FROM users WHERE id='demo-owner'")) {
+      await db.transaction(async (tx) => {
+        for (const resort of resorts) {
+          const existing = await tx.get('SELECT id FROM resorts WHERE id=? AND owner_id=?', [resort.id, 'demo-owner']);
+          if (existing) {
+            await tx.run('UPDATE resorts SET name=? WHERE id=?', [resort.name, resort.id]);
+            if (resort.roomImages?.length) {
+              const room = await tx.get('SELECT id, metadata FROM rooms WHERE id=?', [`${resort.id}-standard`]);
+              if (room) {
+                const metadata = JSON.parse(room.metadata);
+                await tx.run('UPDATE rooms SET metadata=? WHERE id=?', [JSON.stringify({...metadata,image:resort.roomImages[0],images:resort.roomImages}), room.id]);
+              }
+            }
+            continue;
+          }
+          if (await tx.get('SELECT id FROM resorts WHERE id=?', [resort.id])) continue;
+          await tx.run('INSERT INTO resorts (id, owner_id, name, area, location, price, status, metadata) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', [resort.id,'demo-owner',resort.name,resort.area,resort.location,resort.price,'published',JSON.stringify(resort)]);
+          await tx.run('INSERT INTO rooms (id, resort_id, name, price, capacity, inventory, metadata) VALUES (?, ?, ?, ?, ?, ?, ?)', [`${resort.id}-standard`,resort.id,resort.room,resort.price,resort.capacity,5,JSON.stringify({type:'Standard',description:resort.description,amenities:resort.amenities,image:resort.roomImages?.[0]||'/images/room.jpg',images:resort.roomImages||['/images/room.jpg']})]);
+        }
+      });
+    }
+    return;
+  }
   const hash = await bcrypt.hash('Bandarban123!', 12);
   await db.transaction(async (tx) => {
     for (const [id, name, email, role] of [
@@ -11,10 +35,9 @@ export async function seedDemo(db) {
       ['demo-owner', 'Ayesha Rahman', 'owner@bandarban.demo', 'owner'],
       ['demo-tourist', 'Shahriar Ahmed', 'traveler@bandarban.demo', 'tourist'],
     ]) await tx.run('INSERT INTO users (id, name, email, password_hash, role, created_at) VALUES (?, ?, ?, ?, ?, ?)', [id,name,email,hash,role,new Date().toISOString()]);
-    const resorts = JSON.parse(fs.readFileSync(new URL('../../shared/resorts.json', import.meta.url), 'utf8'));
     for (const resort of resorts) {
       await tx.run('INSERT INTO resorts (id, owner_id, name, area, location, price, status, metadata) VALUES (?, ?, ?, ?, ?, ?, ?, ?)', [resort.id,'demo-owner',resort.name,resort.area,resort.location,resort.price,'published',JSON.stringify(resort)]);
-      await tx.run('INSERT INTO rooms (id, resort_id, name, price, capacity, inventory, metadata) VALUES (?, ?, ?, ?, ?, ?, ?)', [`${resort.id}-standard`,resort.id,resort.room,resort.price,resort.capacity,5,JSON.stringify({type:'Standard',description:resort.description,amenities:resort.amenities,image:'/images/room.jpg'})]);
+      await tx.run('INSERT INTO rooms (id, resort_id, name, price, capacity, inventory, metadata) VALUES (?, ?, ?, ?, ?, ?, ?)', [`${resort.id}-standard`,resort.id,resort.room,resort.price,resort.capacity,5,JSON.stringify({type:'Standard',description:resort.description,amenities:resort.amenities,image:resort.roomImages?.[0]||'/images/room.jpg',images:resort.roomImages||['/images/room.jpg']})]);
     }
   });
 }
