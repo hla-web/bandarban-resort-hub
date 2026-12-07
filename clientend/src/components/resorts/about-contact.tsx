@@ -1,6 +1,6 @@
 "use client";
 
-import { BookOpen, CalendarDays, Clock3, Compass, Facebook, Instagram, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
+import { BookOpen, CalendarDays, Clock3, Compass, ExternalLink, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { siteContact } from "@/lib/site-info";
 
 export function AboutUs() {
@@ -27,12 +27,15 @@ export function ContactUs({ onTrips, onResorts }: { onTrips: () => void; onResor
     <p className="dialog-intro">Questions about a stay or using the website? Use the contact channels below, or find help for your booking.</p>
     {hasContact ? <div className="contact-channel-grid">
       {siteContact.email&&<a className="contact-channel" href={`mailto:${siteContact.email}`}><Mail size={20}/><span><strong>Email</strong><small>{siteContact.email}</small></span></a>}
+      {siteContact.secondaryEmail&&<a className="contact-channel" href={`mailto:${siteContact.secondaryEmail}`}><Mail size={20}/><span><strong>Alternate email</strong><small>{siteContact.secondaryEmail}</small></span></a>}
       {siteContact.phone&&<a className="contact-channel" href={`tel:${siteContact.phone.replace(/[^\d+]/g, "")}`}><Phone size={20}/><span><strong>Call</strong><small>{siteContact.phone}</small></span></a>}
+      {siteContact.secondaryPhone&&<a className="contact-channel" href={`tel:${siteContact.secondaryPhone.replace(/[^\d+]/g, "")}`}><Phone size={20}/><span><strong>Alternate phone</strong><small>{siteContact.secondaryPhone}</small></span></a>}
       {whatsapp&&<a className="contact-channel" href={`https://wa.me/${whatsapp}`} target="_blank" rel="noreferrer"><Phone size={20}/><span><strong>WhatsApp</strong><small>{siteContact.whatsapp}</small></span></a>}
       {siteContact.address&&<div className="contact-channel"><MapPin size={20}/><span><strong>Office</strong><small>{siteContact.address}</small></span></div>}
       {siteContact.hours&&<div className="contact-channel"><Clock3 size={20}/><span><strong>Support hours</strong><small>{siteContact.hours}</small></span></div>}
-      {siteContact.facebook&&<a className="contact-channel" href={siteContact.facebook} target="_blank" rel="noreferrer"><Facebook size={20}/><span><strong>Facebook</strong><small>Visit our page</small></span></a>}
-      {siteContact.instagram&&<a className="contact-channel" href={siteContact.instagram} target="_blank" rel="noreferrer"><Instagram size={20}/><span><strong>Instagram</strong><small>Visit our profile</small></span></a>}
+      {siteContact.facebook&&<a className="contact-channel" href={siteContact.facebook} target="_blank" rel="noreferrer"><ExternalLink size={20}/><span><strong>Facebook</strong><small>Visit our page</small></span></a>}
+      {siteContact.secondaryFacebook&&<a className="contact-channel" href={siteContact.secondaryFacebook} target="_blank" rel="noreferrer"><ExternalLink size={20}/><span><strong>Facebook profile</strong><small>Visit our profile</small></span></a>}
+      {siteContact.instagram&&<a className="contact-channel" href={siteContact.instagram} target="_blank" rel="noreferrer"><ExternalLink size={20}/><span><strong>Instagram</strong><small>Visit our profile</small></span></a>}
     </div> : <div className="contact-pending"><p>Our public support contact details are being prepared. Add your support email, phone, office address, and social links before publishing the site.</p><small>Contact details can be set in the customer app’s .env.local file.</small></div>}
     <section className="info-section contact-help"><h3>What do you need help with?</h3><ul><li><strong>Booking status or cancellation:</strong> open My Trips while signed in. Hotels review booking requests in their partner portal.</li><li><strong>Room details, prices, or facilities:</strong> these are maintained by each hotel partner. Check the resort listing and confirm details with the property before travel.</li><li><strong>Hotel partner access:</strong> hotel accounts are created by the platform administrator.</li></ul></section>
     <div className="dialog-footer"><button className="outline-button" onClick={onResorts}>Browse resorts</button><button className="button" onClick={onTrips}>Open My Trips</button></div>
