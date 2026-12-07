@@ -8,7 +8,7 @@ import type {LiveRoom} from './live-rooms';
 type DetailTab='Overview'|'Rooms'|'Facilities'|'Location';
 type Props={resort:Resort;dates:{checkIn:string;checkOut:string};onDates:(dates:{checkIn:string;checkOut:string})=>void;guests:number;onGuests:(n:number)=>void;onBook:(roomId:string)=>void;saved:boolean;onSave:()=>void;onBack:()=>void;activeTab:DetailTab;onTabChange:(tab:DetailTab)=>void};
 const localRoomPhotos:Record<string,string[]>={meghla:["/images/sairu-room-1.jpeg","/images/sairu-room-2.jpeg","/images/sairu-room-3.jpeg","/images/sairu-room-4.jpeg","/images/sairu-room-5.jpeg"]};
-const localFacilityPhotos:Record<string,Record<string,string[]>>={meghla:{Pool:["/images/sairu-pool.jpeg"],Restaurant:["/images/sairu-restaurant-1.jpeg","/images/sairu-restaurant-2.jpeg"]}};
+const localFacilityPhotos:Record<string,Record<string,string[]>>={meghla:{Pool:["/images/sairu-pool.jpeg"],Restaurant:["/images/sairu-restaurant-1.jpeg","/images/sairu-restaurant-2.jpeg"],"Mountain view":["/images/sairu-mountain-1.jpeg","/images/sairu-mountain-2.jpeg","/images/sairu-mountain-3.jpeg"]}};
 export default function ResortDetail({resort,dates,onDates,guests,onGuests,onBook,saved,onSave,onBack,activeTab,onTabChange}:Props){
   const [rooms,setRooms]=useState<LiveRoom[]>([]),[roomId,setRoomId]=useState(''),[photo,setPhoto]=useState(resort.image),[error,setError]=useState(''),[loading,setLoading]=useState(true);
   useEffect(()=>{let active=true;api<{rooms:LiveRoom[]}>(`/resorts/${resort.id}`).then(data=>{if(active){setRooms(data.rooms);setRoomId(data.rooms[0]?.id||'');}}).catch(error=>{if(active)setError(error.message);}).finally(()=>{if(active)setLoading(false);});return()=>{active=false;};},[resort.id]);
