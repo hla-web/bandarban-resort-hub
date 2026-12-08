@@ -19,6 +19,7 @@ Commit history for Bandarban Resort Hub, newest first. The journal number is the
 | 11 | `19521ee` | sumaya-khoundker | 2026-12-08T10:46:01+06:00 | Fixed About and Contact panel rendering. |
 | 12 | `2a4efde` | sumaya-khoundker | 2026-12-08T10:37:03+06:00 | Merged the latest master branch changes. |
 | 13 | `dff1842` | sumaya-khoundker | 2026-12-08T10:36:04+06:00 | Updated the project journal. |
+| 14 | `7ab8aad` | Mst. Sumaya Khoundker | 2026-12-08T10:35:35+06:00 | Deleted NOTES.md. |
 | 15 | `61b8b0f` | sumaya-khoundker | 2026-12-08T09:12:22+06:00 | Fixed the webstie map access issues |
 | 16 | `bb570ea` | sumaya-khoundker | 2026-12-08T09:06:56+06:00 | Fixing the map issue |
 | 17 | `b259e07` | sumaya-khoundker | 2026-12-08T08:49:46+06:00 | Fixed the error in map view |
