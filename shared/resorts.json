@@ -61,7 +61,12 @@
     ],
     "description": "Tucked into a canopy of trees, this quiet retreat is made for long conversations, slow cups of tea, and days without an itinerary.",
     "capacity": 3,
-    "room": "Forest View Cottage"
+    "room": "Forest View Cottage",
+    "rooms": [
+      {"id":"standard","name":"Forest View Cottage","type":"Cottage","price":4200,"capacity":3,"inventory":5},
+      {"id":"deluxe","name":"Mountain Deluxe Room","type":"Deluxe","price":5200,"capacity":3,"inventory":3},
+      {"id":"family","name":"Family Forest Suite","type":"Family","price":6800,"capacity":5,"inventory":2}
+    ]
   },
   {
     "id": "cloud-nine",
@@ -81,7 +86,12 @@
     ],
     "description": "A simple, comfortable cottage with a view worth waking up for. Bring a book, find your favorite spot on the veranda, and stay a little longer.",
     "capacity": 2,
-    "room": "Hillside Double Cottage"
+    "room": "Hillside Double Cottage",
+    "rooms": [
+      {"id":"standard","name":"Hillside Double Cottage","type":"Cottage","price":2800,"capacity":2,"inventory":5},
+      {"id":"deluxe","name":"Nilachol Deluxe Room","type":"Deluxe","price":3800,"capacity":3,"inventory":3},
+      {"id":"family","name":"Panorama Family Suite","type":"Family","price":5200,"capacity":5,"inventory":2}
+    ]
   },
   {
     "id": "aranya",
@@ -101,7 +111,12 @@
     ],
     "description": "Natural textures, leafy paths, and warm hospitality. A thoughtful hideaway for travelers who like their holidays a little closer to the earth.",
     "capacity": 4,
-    "room": "Garden Family Lodge"
+    "room": "Garden Family Lodge",
+    "rooms": [
+      {"id":"standard","name":"Garden Family Lodge","type":"Family","price":3500,"capacity":4,"inventory":5},
+      {"id":"deluxe","name":"Garden Deluxe Room","type":"Deluxe","price":4200,"capacity":3,"inventory":3},
+      {"id":"cottage","name":"Premium Garden Cottage","type":"Cottage","price":5500,"capacity":5,"inventory":2}
+    ]
   },
   {
     "id": "nilachal",
@@ -124,7 +139,12 @@
     ],
     "description": "Wide-open valley views meet thoughtful comforts. Enjoy a spacious suite, a refreshing pool, and beautiful golden-hour evenings.",
     "capacity": 4,
-    "room": "Panorama Premium Suite"
+    "room": "Panorama Premium Suite",
+    "rooms": [
+      {"id":"standard","name":"Panorama Premium Suite","type":"Suite","price":8500,"capacity":4,"inventory":5},
+      {"id":"deluxe","name":"Valley Deluxe Room","type":"Deluxe","price":6800,"capacity":3,"inventory":3},
+      {"id":"villa","name":"Family Panorama Villa","type":"Villa","price":11000,"capacity":6,"inventory":2}
+    ]
   },
   {
     "id": "bamboo",
@@ -144,7 +164,12 @@
     ],
     "description": "A welcoming hillside base for your next adventure. Simple rooms and peaceful surroundings make it easy to focus on the moments that matter.",
     "capacity": 2,
-    "room": "Bamboo Double Room"
+    "room": "Bamboo Double Room",
+    "rooms": [
+      {"id":"standard","name":"Bamboo Double Room","type":"Standard","price":1800,"capacity":2,"inventory":5},
+      {"id":"deluxe","name":"Lama Deluxe Room","type":"Deluxe","price":2600,"capacity":3,"inventory":3},
+      {"id":"cottage","name":"Family Hill Cottage","type":"Cottage","price":3800,"capacity":5,"inventory":2}
+    ]
   },
   {
     "id": "3596a04c-7eef-4228-a0e4-27478cbe02a5",
@@ -160,7 +185,12 @@
     "amenities": ["Parking"],
     "description": "Listing details are being updated by the resort manager.",
     "capacity": 2,
-    "room": "Standard Double"
+    "room": "Standard Double",
+    "rooms": [
+      {"id":"standard","name":"Standard Double","type":"Standard","price":2500,"capacity":2,"inventory":5},
+      {"id":"deluxe","name":"Deluxe View Room","type":"Deluxe","price":3500,"capacity":3,"inventory":3},
+      {"id":"cottage","name":"Family Cottage","type":"Cottage","price":4800,"capacity":5,"inventory":2}
+    ]
   },
   {
     "id": "11d0b851-5eb9-41e2-9dfe-d2ac57a1edbd",
