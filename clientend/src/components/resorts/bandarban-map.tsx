@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import type { LeafletMap } from "leaflet";
 import type { Resort } from "@/lib/resorts";
 import { api } from "@/lib/api";
 import { areaCoordinates } from "@/lib/locations";
-import { createMapMarker, createSatelliteMap, type SavedMapView } from "@/lib/satellite-map";
 import fallbackMapPlaces from "../../../../shared/map-places.json";
 import fallbackMapGuidance from "../../../../shared/map-guidance.json";
 
@@ -75,8 +75,8 @@ function popupContent(place: MapPlace, kind: "resort" | "attraction", onSelect: 
 export default function BandarbanMap({ listings, onSelect }: { listings: Resort[]; onSelect: (resort: Resort) => void }) {
   const host = useRef<HTMLDivElement>(null);
   const onSelectRef = useRef(onSelect);
-  const savedView = useRef<SavedMapView | null>(null);
-  const [mapError, setMapError] = useState("");
+  const savedView = useRef<{ center: [number, number]; zoom: number } | null>(null);
+  const [mapError, setMapError] = useState(false);
   const [guidePlaces, setGuidePlaces] = useState<MapPlace[]>(fallbackMapPlaces as unknown as MapPlace[]);
   const [guidance, setGuidance] = useState<MapGuidance>(fallbackMapGuidance as unknown as MapGuidance);
   onSelectRef.current = onSelect;
@@ -90,16 +90,15 @@ export default function BandarbanMap({ listings, onSelect }: { listings: Resort[
   const listingKey = JSON.stringify(listings.map(({ id, name, location, latitude, longitude }) => [id, name, location, latitude, longitude]));
 
   useEffect(() => {
-    if (!host.current) return;
     let cancelled = false;
-    let map: import("maplibre-gl").Map | undefined;
-    const mapHost = host.current;
-    createSatelliteMap(mapHost, [92.31, 21.99], 9, savedView.current).then(async (createdMap) => {
-      if (cancelled) { createdMap.remove(); return; }
-      map = createdMap;
-      map.on("error", () => { if (!cancelled) setMapError("Satellite imagery could not load. Check your MapTiler key and internet connection."); });
-      const maplibregl = await import("maplibre-gl");
-      if (cancelled) return;
+    let map: LeafletMap | undefined;
+    import("leaflet").then(({ LeafletMap: Map, TileLayer, Marker, DivIcon }) => {
+      if (cancelled || !host.current) return;
+      map = new Map(host.current, { center: savedView.current?.center || [21.99, 92.31], zoom: savedView.current?.zoom || 9, minZoom: 7, maxZoom: 17, scrollWheelZoom: false });
+      new TileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        maxZoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      }).addTo(map);
 
       const normalizedGuide = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, "");
       const guideResorts = guidePlaces.filter((place) => place.kind === "guide-resort");
@@ -119,25 +118,30 @@ export default function BandarbanMap({ listings, onSelect }: { listings: Resort[
 
       const addPlaces = (places: MapPlace[], kind: "resort" | "attraction") => {
         places.forEach((place) => {
-          const popup = new maplibregl.Popup({ offset: 19, maxWidth: "310px" })
-            .setDOMContent(popupContent(place, kind, (resort) => onSelectRef.current(resort)));
-          new maplibregl.Marker({ element: createMapMarker(`bandarban-marker-shell ${kind}`, kind === "resort" ? "⌂" : "✦"), anchor: "bottom" })
-            .setLngLat([place.longitude, place.latitude]).setPopup(popup).addTo(map!);
+          const icon = new DivIcon({
+            className: `bandarban-marker-shell ${kind}`,
+            html: `<span aria-hidden="true">${kind === "resort" ? "⌂" : "✦"}</span>`,
+            iconSize: [34, 34],
+            iconAnchor: [17, 17],
+          });
+          new Marker([place.latitude, place.longitude], { icon, title: `${place.name} — ${place.area}` })
+            .bindPopup(popupContent(place, kind, (resort) => onSelectRef.current(resort)), { maxWidth: 310 })
+            .addTo(map!);
         });
       };
       addPlaces([...linkedGuide, ...additionalListings], "resort");
       addPlaces(attractions, "attraction");
-    }).catch((error: Error) => { if (!cancelled) setMapError(error.message); });
+    }).catch(() => { if (!cancelled) setMapError(true); });
 
     return () => {
       cancelled = true;
-      if (map) savedView.current = { center: [map.getCenter().lng, map.getCenter().lat], zoom: map.getZoom(), pitch: map.getPitch(), bearing: map.getBearing() };
+      if (map) savedView.current = { center: [map.getCenter().lat, map.getCenter().lng], zoom: map.getZoom() };
       map?.remove();
     };
   }, [listingKey, guidePlaces]);
 
   return <div className="bandarban-map-frame">
-    {mapError ? <div className="bandarban-map-error" role="status">{mapError}</div> : <div ref={host} className="bandarban-map" aria-label="Interactive 3D satellite map of Bandarban resorts and tourist attractions" />}
+    {mapError ? <div className="bandarban-map-error" role="status">The map could not load. Check your connection and try again.</div> : <div ref={host} className="bandarban-map" aria-label="Interactive map of Bandarban resorts and tourist attractions" />}
     <div className="bandarban-map-legend" aria-label="Map marker legend"><span><i className="resort-key">⌂</i> Guide resorts & current stays</span><span><i className="attraction-key">✦</i> Tourist spots</span></div>
     <p className="bandarban-map-note">Current stays follow your resort search and filters; opening a stay marker takes you to its details. Pins without manager-supplied coordinates are approximate area placements. {guidance.coverage} {guidance.travel} {guidance.imageNote} Image themes in the guide include {guidance.representativeImageTopics.join(", ")}.</p>
   </div>;
