@@ -33,11 +33,11 @@ export default function ResortLocation({ resort, showMap = false }: { resort: Re
   }, []);
 
   useEffect(() => {
-    if (!showMap || !mapHost.current) return;
+    const mapHostElement = mapHost.current;
+    if (!showMap || !mapHostElement) return;
     let cancelled = false;
     let map: import("maplibre-gl").Map | undefined;
-    const mapHost = mapHost.current;
-    createSatelliteMap(mapHost, [destination[1], destination[0]], 13).then(async (createdMap) => {
+    createSatelliteMap(mapHostElement, [destination[1], destination[0]], 13).then(async (createdMap) => {
       if (cancelled) { createdMap.remove(); return; }
       map = createdMap;
       map.on("error", () => { if (!cancelled) setMapError("Satellite imagery could not load. Check your MapTiler key and internet connection."); });
