@@ -1,0 +1,4898 @@
+[
+    {
+        "English":  "You are very beautiful",
+        "standard bangla":  "তুমি খুব সুন্দর",
+        "marma":  "",
+        "chakma":  "তুই ভারী দোল"
+    },
+    {
+        "English":  "What is your name?",
+        "standard bangla":  "তোমার নাম কি?",
+        "marma":  "",
+        "chakma":  "ত নাঙান হি?"
+    },
+    {
+        "English":  "How are you?",
+        "standard bangla":  "তুমি কেমন আছো?",
+        "marma":  "",
+        "chakma":  "তুই হেজান আগজ"
+    },
+    {
+        "English":  "I am fine",
+        "standard bangla":  "আমি ভালো আছি",
+        "marma":  "",
+        "chakma":  "মুই গম আগং"
+    },
+    {
+        "English":  "Where do you live?",
+        "standard bangla":  "তুমি কোথায় থাকো",
+        "marma":  "",
+        "chakma":  "তুই হুদু থাছ"
+    },
+    {
+        "English":  "I am going to my uncle\u0027s house.",
+        "standard bangla":  "আমার মামার বাড়ি যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই মামু ঘরত যাঙত্তে"
+    },
+    {
+        "English":  "Have you eaten rice?",
+        "standard bangla":  "তুমি ভাত খেয়েছ?",
+        "marma":  "",
+        "chakma":  "তুই ভাত হিয়স"
+    },
+    {
+        "English":  "Where is your house?",
+        "standard bangla":  "তোমার বাসা কোথায়?",
+        "marma":  "",
+        "chakma":  "ত ঘরান হুদু"
+    },
+    {
+        "English":  "How is everyone at your house?",
+        "standard bangla":  "তোমার বাসায় সবাই কেমন আছে।?",
+        "marma":  "",
+        "chakma":  "তমা ঘরত বেক্কুন হেজান আগন"
+    },
+    {
+        "English":  "Come visit our house.",
+        "standard bangla":  "আমাদের বাড়িতে বেড়াতে এসো।",
+        "marma":  "",
+        "chakma":  "আমা ঘরত বেরেচ্ছি"
+    },
+    {
+        "English":  "When will you return home?",
+        "standard bangla":  "তুমি কখন বাড়ি ফিরবে",
+        "marma":  "",
+        "chakma":  "তুই হক্কে ঘরত ফিরিবে"
+    },
+    {
+        "English":  "I will return in a while.",
+        "standard bangla":  "কিছুক্ষণ পরে ফিরব",
+        "marma":  "",
+        "chakma":  "হাক্ষন পরে ফিরিম"
+    },
+    {
+        "English":  "Will you have tea?",
+        "standard bangla":  "তুমি চা খাবে?",
+        "marma":  "",
+        "chakma":  "তুই চা হেবে?"
+    },
+    {
+        "English":  "I eat rice.",
+        "standard bangla":  "আমি ভাত খাই।",
+        "marma":  "",
+        "chakma":  "মুই হাঙ"
+    },
+    {
+        "English":  "We eat.",
+        "standard bangla":  "আমরা খাই।",
+        "marma":  "",
+        "chakma":  "আমি হেই"
+    },
+    {
+        "English":  "You eat.",
+        "standard bangla":  "তুমি খাও।",
+        "marma":  "",
+        "chakma":  "তুই হা"
+    },
+    {
+        "English":  "You eat.",
+        "standard bangla":  "তোমরা খাও।",
+        "marma":  "",
+        "chakma":  "তুমি হো"
+    },
+    {
+        "English":  "I hate you.",
+        "standard bangla":  "আমি আপনাকে ঘৃণা করি",
+        "marma":  "ঙা কোগো মুংরে",
+        "chakma":  "মুই তরে বিজ দেগঙ"
+    },
+    {
+        "English":  "I love you.",
+        "standard bangla":  "আমি তোমায় ভালোবাসি",
+        "marma":  "ঙা নাক্ কো ক্রতে",
+        "chakma":  "মুই তোরে হোস পাঙ"
+    },
+    {
+        "English":  "I am in love.",
+        "standard bangla":  "আমি প্রেমে পড়েছি",
+        "marma":  "চুই মা আখ্য রউরে",
+        "chakma":  "মুই প্রেমট পুজ্জং"
+    },
+    {
+        "English":  "I am sorry.",
+        "standard bangla":  "আমি দুঃখিত",
+        "marma":  "ঙা গো খোয়ং হ্রুওয়ে",
+        "chakma":  "মুই দুঃখিত"
+    },
+    {
+        "English":  "I am very sorry.",
+        "standard bangla":  "আমি খুবই দুঃখিত",
+        "marma":  "ঙা গা খোয়ং হ্রুওয়ে",
+        "chakma":  "মুই খুব দুঃখিত"
+    },
+    {
+        "English":  "How are you?",
+        "standard bangla":  "আপনি কেমন আছেন",
+        "marma":  "আকং হিঃরিল?",
+        "chakma":  "তুই হেজান আগজ"
+    },
+    {
+        "English":  "I am fine.",
+        "standard bangla":  "আমি ভালো আছি",
+        "marma":  "ঙা আকং হিরি",
+        "chakma":  "মুই গম আগঙ"
+    },
+    {
+        "English":  "I miss you.",
+        "standard bangla":  "আমার আপনাকে মনে পরছে",
+        "marma":  "ঙা কোগো তোওড়ারেয়",
+        "chakma":  "মর তরে মনত পরের"
+    },
+    {
+        "English":  "That is very bad.",
+        "standard bangla":  "ওটা খুব খারাপ",
+        "marma":  "য়াচা তিফিবাং ম্কং",
+        "chakma":  "উবন অনেক হারাপ"
+    },
+    {
+        "English":  "Get well soon.",
+        "standard bangla":  "শীঘ্রই সুস্থ হয়ে উঠুন",
+        "marma":  "আয়াং কেন্থা আকং ফ্রপ থা",
+        "chakma":  "যাদি গম গজ"
+    },
+    {
+        "English":  "I can\u0027t stop.",
+        "standard bangla":  "আমি থামতে পারি না",
+        "marma":  "ঙা টেংহো ম্টে",
+        "chakma":  "মুই থামি নোয়ারং"
+    },
+    {
+        "English":  "I can\u0027t hear you.",
+        "standard bangla":  "আমি তোমাকে শুনতে পাচ্ছি না",
+        "marma":  "ঙা নাাং প্রচাগো ম্ক্রা",
+        "chakma":  "মুই তোরে শুনি নোপাঙ অর"
+    },
+    {
+        "English":  "You are late.",
+        "standard bangla":  "তুমি দেরী কোরেছো",
+        "marma":  "নাং ক্রাফাব্যা",
+        "chakma":  "তুই দেরি গুচ্ছস"
+    },
+    {
+        "English":  "Who is that man?",
+        "standard bangla":  "ঐ লোকটি কে?",
+        "marma":  "থো্চা আসুলেই",
+        "chakma":  "সিবি হোন্না"
+    },
+    {
+        "English":  "Who built that?",
+        "standard bangla":  "ঐটা কে নির্মাণ করেছিলো?",
+        "marma":  "ইচা আসু লুচা লেই?",
+        "chakma":  "সিবি হোন্না বানেয়ি"
+    },
+    {
+        "English":  "They hit.",
+        "standard bangla":  "তারা আঘাত করেছিল",
+        "marma":  "আসু বুড়েয় লে?",
+        "chakma":  "ওতারা মাজ্জন"
+    },
+    {
+        "English":  "She got angry.",
+        "standard bangla":  "সে রেগে গেল",
+        "marma":  "য়াসু মেং তাউব্যা",
+        "chakma":  "উবো রাগি জিয়ি"
+    },
+    {
+        "English":  "She is a teacher.",
+        "standard bangla":  "সে একজন শিক্ষিকা",
+        "marma":  "য়াসুু ত্যঃ ছ্রামা/চাখ্যাসা মা",
+        "chakma":  "তে ইক্কু মিলি মাস্টর"
+    },
+    {
+        "English":  "Don\u0027t worry.",
+        "standard bangla":  "কোন চিন্তা করো না",
+        "marma":  "নাং ওউই ম্ছাগ্যে",
+        "chakma":  "হনো চিদে নগুরিজ"
+    },
+    {
+        "English":  "I am very happy.",
+        "standard bangla":  "আমি অত্যন্ত খুশি",
+        "marma":  "ঙা আমা প্য় রেয়",
+        "chakma":  "মুই হুব হুজি"
+    },
+    {
+        "English":  "I can swim.",
+        "standard bangla":  "আমি সাঁতার কাটতে পারি",
+        "marma":  "ঙা র্গু খেহো তেতি",
+        "chakma":  "মুই সাজুরি জানঙ"
+    },
+    {
+        "English":  "I can run.",
+        "standard bangla":  "আমি চালাতে সক্ষম",
+        "marma":  "ঙা সালে ন্হেং রেয়",
+        "chakma":  "মুই চালে পারিম"
+    },
+    {
+        "English":  "I can\u0027t come.",
+        "standard bangla":  "আমি আসতে পারব না",
+        "marma":  "ঙা ম্লেন্হেং/ ঙা লেহো ম্নংই",
+        "chakma":  "মুই এই নোপারিম"
+    },
+    {
+        "English":  "She was alone.",
+        "standard bangla":  "তিনি একা ছিলেন",
+        "marma":  "য়াঃসু নুং খ্যাং হিঃরেলেয়",
+        "chakma":  "তে গাই এলো"
+    },
+    {
+        "English":  "She was brave.",
+        "standard bangla":  "তিনি সাহসী ছিল",
+        "marma":  "য়াসু ম্ক্র ম্লেং হিঃরেলেয়",
+        "chakma":  "তে সাহসী এলো"
+    },
+    {
+        "English":  "She likes swimming.",
+        "standard bangla":  "তিনি সাঁতার কাটতে পছন্দ করেন",
+        "marma":  "য়াঃসু র্গু খেহো আমা সায়ারেয়",
+        "chakma":  "তে সাজুরদে গম পাই"
+    },
+    {
+        "English":  "Don\u0027t be angry.",
+        "standard bangla":  "রাগ করো না",
+        "marma":  "মেং ম্তাঃক্যে",
+        "chakma":  "রাগ নগুরিজ"
+    },
+    {
+        "English":  "Don\u0027t be sad.",
+        "standard bangla":  "দু: খিত হবেন না",
+        "marma":  "অউ ম্স্যুক্যে",
+        "chakma":  "দুকখো নগুরিজ"
+    },
+    {
+        "English":  "Can you come?",
+        "standard bangla":  "তুমি কি আসতে পারবে?",
+        "marma":  "নাং লেনহেং হোলঃ?",
+        "chakma":  "তুই এ পারিবি?"
+    },
+    {
+        "English":  "Can I help you?",
+        "standard bangla":  "আমি কি সাহায্য করতে পারি?",
+        "marma":  "ঙা কুহু নুইং হোলঃ?",
+        "chakma":  "মুই সাহায্য গুরি পারিম?"
+    },
+    {
+        "English":  "Are you hungry?",
+        "standard bangla":  "তুমি কী ক্ষুধার্ত?",
+        "marma":  "ঙা মওয়ে্প ল?",
+        "chakma":  "তর পেট পুরের?"
+    },
+    {
+        "English":  "Are you going?",
+        "standard bangla":  "তুমি কি যাচ্ছ?",
+        "marma":  "নাং লারেয় ব্যা ল",
+        "chakma":  "তুই যট্টে নাহি?"
+    },
+    {
+        "English":  "Are you crazy?",
+        "standard bangla":  "তুমি কি পাগল?",
+        "marma":  "নাং আরোউ ল",
+        "chakma":  "তুই পাগল নাহি?"
+    },
+    {
+        "English":  "Are you serious?",
+        "standard bangla":  "তুমি কি সিরিয়াস?",
+        "marma":  "নাং আম্হেং ল?",
+        "chakma":  "তুই কি সিরিয়াস আগজ?"
+    },
+    {
+        "English":  "Can I help you?",
+        "standard bangla":  "আমি কি তোমাকে সাহায্য করতে পারি?",
+        "marma":  "ঙা নাঃকো কুহু নুইং হোলঃ?",
+        "chakma":  "মুই হি তরে সাহায্য গুরি পারিম?"
+    },
+    {
+        "English":  "Can you tell me?",
+        "standard bangla":  "আপনি কি আমাকে বলতে পারেন?",
+        "marma":  "কো ঙা গো ফ্র ন্হেংরেয় ল?",
+        "chakma":  "তুই মরে হোই পারিবি?"
+    },
+    {
+        "English":  "Can you hear me?",
+        "standard bangla":  "তুমি কি আমার কথা শুনতে পাচ্ছ?",
+        "marma":  "নাং ঙা চাগা ক্রারেয় ল?",
+        "chakma":  "তুই মো হদা শুনি পারব?"
+    },
+    {
+        "English":  "Do you smoke?",
+        "standard bangla":  "তুমি কি ধুমপান কর",
+        "marma":  "নাং ছুঁইলি সউতে ল?",
+        "chakma":  "তুই হি ধুয়ো হজ?"
+    },
+    {
+        "English":  "Have you eaten?",
+        "standard bangla":  "তুমি কি খেয়েছ?",
+        "marma":  "নাং চা ব্যা ল?",
+        "chakma":  "তুই হি হিয়োজ?"
+    },
+    {
+        "English":  "Can she run fast?",
+        "standard bangla":  "সে দ্রুত দৌড়াতে পারে",
+        "marma":  "য়াসু অম্ ব্রি নহেং রেয়",
+        "chakma":  "তে যাদি দাবা দিহ"
+    },
+    {
+        "English":  "Have you finished?",
+        "standard bangla":  "তুমি কি শেষ করেছ?",
+        "marma":  "নাঃমা টুংব্যা ল?",
+        "chakma":  "তুই হি হামান শেজ গুচ্ছস?"
+    },
+    {
+        "English":  "She started running.",
+        "standard bangla":  "সে দৌড়াতে শুরু করল",
+        "marma":  "য়াসু ব্রিইহো চাঃব্যা",
+        "chakma":  "তে ধাবা দি শুরু গুচ্ছি"
+    },
+    {
+        "English":  "She didn\u0027t speak.",
+        "standard bangla":  "তিনি কথা বলেননি",
+        "marma":  "য়াসু চাগা ম্প্রলি",
+        "chakma":  "তে হদা নোহই"
+    },
+    {
+        "English":  "Her eyes were blue.",
+        "standard bangla":  "তার চোখ নীল",
+        "marma":  "য়াসু মা ক্রোং ম্ক্রযাচি",
+        "chakma":  "তা চোকখান নিল"
+    },
+    {
+        "English":  "Her smile was good.",
+        "standard bangla":  "তার হাসি ভাল ছিল",
+        "marma":  "য়াসু রেছা হ্লারে",
+        "chakma":  "তা আজি আন দোল এলো"
+    },
+    {
+        "English":  "How is your life going?",
+        "standard bangla":  "আপনার জীবন কেমন চলছে?",
+        "marma":  "কো মা আঃসা ম্জং লারে লে?",
+        "chakma":  "ত জীবন আন হেজান চলের?"
+    },
+    {
+        "English":  "How is everyone at your house?",
+        "standard bangla":  "তোমার বাসার সবাই কেমন আছে?",
+        "marma":  "নাং রোমা ইংসা রোনা ম্জং লে?",
+        "chakma":  "ত গরত বেক্কুন হেজান আগন"
+    },
+    {
+        "English":  "I am a student.",
+        "standard bangla":  "আমি একজন ছাত্র",
+        "marma":  "ঙা ত্য চা ফেসা",
+        "chakma":  "মুই ইজ্ঞু ছাত্র"
+    },
+    {
+        "English":  "I am going to study.",
+        "standard bangla":  "আমি পড়াশোনা করতে যাচ্ছি",
+        "marma":  "ঙা চা ফেচং লারেয়",
+        "chakma":  "মুই পুরিবার যাঙঅর"
+    },
+    {
+        "English":  "I am not a teacher.",
+        "standard bangla":  "আমি একজন শিক্ষক নই",
+        "marma":  "ঙা ত্যউ চা খ্যাসা ম্হ",
+        "chakma":  "মুই ইজ্ঞু মাস্টর নয়"
+    },
+    {
+        "English":  "I trust you.",
+        "standard bangla":  "আমি তোমাকে বিশ্বাস করি",
+        "marma":  "ঙা না্ক কো ক্যুং রে",
+        "chakma":  "মুই তরে বিচ্ছেস যাঙ"
+    },
+    {
+        "English":  "I can do this.",
+        "standard bangla":  "আমি এই কাজ করতে পারি",
+        "marma":  "ঙা ই অ্লুঃ লু ন্হেংরে",
+        "chakma":  "মুই এই হামান গুরি পারিস"
+    },
+    {
+        "English":  "I can run fast.",
+        "standard bangla":  "আমি দ্রুত দৌড়াতে পারি",
+        "marma":  "ঙা অ্মঃ ব্রি ন্হেং রে",
+        "chakma":  "মুই যাদি ধাবা দি পারঙ"
+    },
+    {
+        "English":  "I can\u0027t believe it.",
+        "standard bangla":  "আমি এটা বিশ্বাস করতে পারছি না",
+        "marma":  "ঙা ইচা ম্ক্যুং ন্হেং ",
+        "chakma":  "মুই ইয়ান বিচ্ছেস যে নোপারঙ অয়"
+    },
+    {
+        "English":  "It\u0027s a long story.",
+        "standard bangla":  "এটি একটি দীর্ঘ গল্প",
+        "marma":  "ইচা ত্খু অ্হ্রিথং  ওয়েথু",
+        "chakma":  "ইয়ান দি দাঙ অর গল্প"
+    },
+    {
+        "English":  "It looks like a bird.",
+        "standard bangla":  "এটা একটি পাখির মত দেখায়",
+        "marma":  "ইচা ন্হাক্ ন্ঞং ম্রাংরারে",
+        "chakma":  "ইয়া ইজ্ঞু পেক অ দঙ দেগায়"
+    },
+    {
+        "English":  "It really takes time.",
+        "standard bangla":  "এটা সত্যিই সময় লাগে",
+        "marma":  "ইচা অ্কংকং আখ্যিং লুরেয়",
+        "chakma":  "ইয়ান গিচ্ছি সময় লাগে"
+    },
+    {
+        "English":  "It was really cheap.",
+        "standard bangla":  "এটা সত্যিই সস্তা ছিল",
+        "marma":  "ইচা অ্কংকং এ্তেং হিলিরে ",
+        "chakma":  "ইয়ান গিচ্ছি হম দাম এলো"
+    },
+    {
+        "English":  "It was so noisy.",
+        "standard bangla":  "এটা তাই কোলাহলপূর্ণ ছিল",
+        "marma":  "ইচা য়জং কিজু ক্যক্যছাব হি্লিরে",
+        "chakma":  "সেনতটাই ইয়ান জ্যাম এলো"
+    },
+    {
+        "English":  "It was very difficult.",
+        "standard bangla":  "এটা খুব কঠিন ছিল",
+        "marma":  "ইচা আমা খাঃখ্যে লিরে",
+        "chakma":  "ইয়ান অনেক হুঠিন এলো"
+    },
+    {
+        "English":  "It wasn\u0027t expensive.",
+        "standard bangla":  "এটা ব্যয়বহুল ছিল না",
+        "marma":  "ইচা আতেং মি্হিলি",
+        "chakma":  "ইয়ান বেজ দাম ন এলো"
+    },
+    {
+        "English":  "It wasn\u0027t necessary.",
+        "standard bangla":  "এটা প্রয়োজন ছিল না",
+        "marma":  "ইচা আ্লো ম্হিলি",
+        "chakma":  "ইয়ান দরকার ন এলো"
+    },
+    {
+        "English":  "Let me check.",
+        "standard bangla":  "যাচাই করতে দাও",
+        "marma":  "ক্রিহো পি",
+        "chakma":  "যাচাই গুরিবার দে"
+    },
+    {
+        "English":  "Let me see.",
+        "standard bangla":  "আমাকে দেখতে দাও",
+        "marma":  "ঙা গো ক্রিহো পি",
+        "chakma":  "মরে দিগিবার দে"
+    },
+    {
+        "English":  "Can I join you?",
+        "standard bangla":  "আমি আপনাকে যোগ দিতে পারি?",
+        "marma":  "ঙা কোগো থি ন্হেং হোলঃ?",
+        "chakma":  "মুই তরে যোগ দি পারিম?"
+    },
+    {
+        "English":  "What can I say?",
+        "standard bangla":  "আমি কি বলতে পারি?",
+        "marma":  "ঙা প্র ন্হেং হোলঃ?",
+        "chakma":  "মুই হি হোই পারিম?"
+    },
+    {
+        "English":  "Can I eat this?",
+        "standard bangla":  "আমি কি এটা খেতে পারি?",
+        "marma":  "ঙা ইচা চা ন্হেং হোলঃ?",
+        "chakma":  "মুই হি ইয়ান হে পারিম?"
+    },
+    {
+        "English":  "My father is tall.",
+        "standard bangla":  "আমার বাবা লম্বা",
+        "marma":  "ঙো বাবা আ্হ্রিঠং",
+        "chakma":  "মো বা ওজল"
+    },
+    {
+        "English":  "My sister has a job.",
+        "standard bangla":  "আমার বোনের চাকরি আছে",
+        "marma":  "ঙো মিমি মা সাগ্রি হিঃরে",
+        "chakma":  "মো বোন্নুর চাগুরি আগে"
+    },
+    {
+        "English":  "My sister is famous.",
+        "standard bangla":  "আমার বোন বিখ্যাত",
+        "marma":  "",
+        "chakma":  "মো বোন্নু নামকরা আগে"
+    },
+    {
+        "English":  "My wife is a doctor.",
+        "standard bangla":  "আমার স্ত্রী একজন ডাক্তার",
+        "marma":  "ঙা ম্যা ছিক্রিসামা/ডাওঃতমা",
+        "chakma":  "মো মোক্কু ইজ্ঞু ডক্টর"
+    },
+    {
+        "English":  "No, I will eat later.",
+        "standard bangla":  "না, আমি পরে খাব",
+        "marma":  "ইন্হি, ঙা নঃউকা চাহো",
+        "chakma":  "নাদে মুই পরে হেম"
+    },
+    {
+        "English":  "Please come in.",
+        "standard bangla":  "অনুগ্রহ করে ভিতরে আসুন",
+        "marma":  "আঠিদো ওয়ংলেমে",
+        "chakma":  "হুজুলি গুরি ডিদিরি আই"
+    },
+    {
+        "English":  "Please do that again.",
+        "standard bangla":  "দয়া করে সেটা আবার করুন",
+        "marma":  "য়াচা ত্খ্যাঃ অরঃ ত্ব্রেং প্যাংলঃ মে",
+        "chakma":  "হুজুলি গোরঙ অর আরেগ বার গর"
+    },
+    {
+        "English":  "Please give it to me.",
+        "standard bangla":  "দয়া করে আমাকে দিন",
+        "marma":  "য়াচা ত্খ্যাঃ ঙাগো পি",
+        "chakma":  "হুজুলি গোরঙ অর মরে দে"
+    },
+    {
+        "English":  "He praised him.",
+        "standard bangla":  "সে তাকে তারিফ করেছিল",
+        "marma":  "য়াসু ঠুসুগো অ্কং প্রবঃয়ে",
+        "chakma":  "তে তারে প্রশংসা গুচ্ছি"
+    },
+    {
+        "English":  "He avoided me.",
+        "standard bangla":  "সে আমাকে এড়িয়ে চলে",
+        "marma":  "য়াসুু ঙাগো ম্রাং প্যাংব লারে",
+        "chakma":  "তে মরে এড়িয়ে চলে"
+    },
+    {
+        "English":  "He came last.",
+        "standard bangla":  "সে শেষ এসেছিল",
+        "marma":  "য়াসু লেলিবঃ",
+        "chakma":  "চে সেজবার ইচ্ছি"
+    },
+    {
+        "English":  "He goes to school.",
+        "standard bangla":  "সে স্কুলে যায়",
+        "marma":  "য়াসু চাক্যংদো লারে",
+        "chakma":  "যে সকুলট যায়"
+    },
+    {
+        "English":  "It\u0027s a good decision.",
+        "standard bangla":  "এটা একটা ভাল সিদ্ধান্ত",
+        "marma":  "ইচা ত্খোঃ আ্কং আ্ত্যগ্",
+        "chakma":  "ইয়ান এক্কান গোম চিন্তা"
+    },
+    {
+        "English":  "That\u0027s my book.",
+        "standard bangla":  "যে আমার বই",
+        "marma":  "য়াচা ঙা চা ঊঃ",
+        "chakma":  "ইয়ান মো বিদ্যা"
+    },
+    {
+        "English":  "That\u0027s my son.",
+        "standard bangla":  "যে আমার ছেলে",
+        "marma":  "য়াচা ঙা সাঃ",
+        "chakma":  "সিবি মোর পো"
+    },
+    {
+        "English":  "The dog is dead",
+        "standard bangla":  "কুকুরটি মারা গেছে",
+        "marma":  "য়া খুই সিই ফাব্যা",
+        "chakma":  "হুগুরবু মুজ্জি"
+    },
+    {
+        "English":  "No doubt",
+        "standard bangla":  "কোন সন্দেহ নেই",
+        "marma":  "",
+        "chakma":  "হন সন্দেহ নেই"
+    },
+    {
+        "English":  "They got married",
+        "standard bangla":  "তারা বিয়ে করেছে",
+        "marma":  "য়াস্রো ম্জেকেব্যা",
+        "chakma":  "তারা লোলি উয়োন"
+    },
+    {
+        "English":  "They have some books",
+        "standard bangla":  "তাদের কিছু বই আছে",
+        "marma":  "য়াস্রোু মা চাঊঃ ল্য়ংক্খো হিরি",
+        "chakma":  "তারার হিজু বোই আগে"
+    },
+    {
+        "English":  "They stopped talking",
+        "standard bangla":  "তাদের কথা বলা বন্ধ",
+        "marma":  "য়াসু মা চ্গা তুংব্যা",
+        "chakma":  "তারার হদা হোনা বন্ধ"
+    },
+    {
+        "English":  "This is my friend",
+        "standard bangla":  "এই আমার বন্ধু",
+        "marma":  "ইচা ঙা আফাসা",
+        "chakma":  "ইবি মোর সমাজ্জি"
+    },
+    {
+        "English":  "This bird can\u0027t fly",
+        "standard bangla":  "এই পাখি উড়তে পারে না",
+        "marma":  "ই ন্হাক্ ম্প্যেংন্হেং",
+        "chakma":  "এই পেকঘু উরি নোপারে"
+    },
+    {
+        "English":  "This decision is final",
+        "standard bangla":  "এই সিদ্ধান্ত চূড়ান্ত",
+        "marma":  "ইচা আটুং চা্গা",
+        "chakma":  "এই বুদ্ধিমান চূড়ান্ত"
+    },
+    {
+        "English":  "This is my book",
+        "standard bangla":  "এটা আমার বই",
+        "marma":  "ইচা ঙা চা ঊঃ",
+        "chakma":  "ইয়ান ম বোই"
+    },
+    {
+        "English":  "This is my brother",
+        "standard bangla":  "এই আমার ভাই",
+        "marma":  "ইচা ঙা আকোসে/ন্ঙ্যিং",
+        "chakma":  "ইবি ম ডেই"
+    },
+    {
+        "English":  "This is my daughter",
+        "standard bangla":  "এই আমার মেয়ে",
+        "marma":  "ইচা ঙা স্মিং",
+        "chakma":  "ইবি ম জি"
+    },
+    {
+        "English":  "This is not a joke",
+        "standard bangla":  "এটি তামাশা না",
+        "marma":  "ইচা স্যইংচা ম্হক্",
+        "chakma":  "ইয়ান মশকারি নয়"
+    },
+    {
+        "English":  "This river is beautiful",
+        "standard bangla":  "এই নদী সুন্দর",
+        "marma":  "ই খ্যং হ্লারে",
+        "chakma":  "এই নদীয়ান দোল আগে"
+    },
+    {
+        "English":  "This story is true",
+        "standard bangla":  "এই গল্প সত্য",
+        "marma":  "ইচা আ্কং ওয়েঠু",
+        "chakma":  "এই কাহিনীয়ান সত্য আগে"
+    },
+    {
+        "English":  "Will it rain today?",
+        "standard bangla":  "আজ কি বৃষ্টি হবে?",
+        "marma":  "গ্নি মোঃ ওয়রাহলঃ",
+        "chakma":  "ইচ্ছি হি ঝড় দিবু?"
+    },
+    {
+        "English":  "Will you go for a walk?",
+        "standard bangla":  "তুমি কি বেড়াতে যাবে?",
+        "marma":  "নাং লিজং লাহো ল",
+        "chakma":  "তুই হি বেরেবার যেবে?"
+    },
+    {
+        "English":  "Will he come?",
+        "standard bangla":  "সে কি আসবে?",
+        "marma":  "য়া সু লেহুঁ ল",
+        "chakma":  "তে হি এবো?"
+    },
+    {
+        "English":  "Will you kill me?",
+        "standard bangla":  "তুমি কি আমাকে মেরে ফেলবে?",
+        "marma":  "য়াসু ঙাগো সেব্ল হব্যা ল?",
+        "chakma":  "তুই হি মরে মারি ফেলেবে নাহি?"
+    },
+    {
+        "English":  "Will you love me?",
+        "standard bangla":  "তুমি কি আমাকে ভালোবাসবে?",
+        "marma":  "নাং ঙা গো ক্র হো ল?",
+        "chakma":  "তুই হি মরে হোজ পেরে?"
+    },
+    {
+        "English":  "Will you come here?",
+        "standard bangla":  "তুমি কি এখানে আসবে",
+        "marma":  "নাং ইদু লেহো ল?",
+        "chakma":  "তুই হি ইয়োট এবে?"
+    },
+    {
+        "English":  "You are so beautiful",
+        "standard bangla":  "আপনি খুব সুন্দর",
+        "marma":  "কো কগং হ্লাবারে",
+        "chakma":  "তুই অনেক দোল"
+    },
+    {
+        "English":  "You are so brave",
+        "standard bangla":  "আপনি খুব সাহসী",
+        "marma":  "নাং ত্ফি ব্যাং ম্ক্রক্",
+        "chakma":  "তুই অনেক সাহসী"
+    },
+    {
+        "English":  "You broke the rules",
+        "standard bangla":  "আপনি নিয়ম ভঙ্গ করেছেন",
+        "marma":  "",
+        "chakma":  "তি নিয়ম আন ভাঙগোজ করেছেন"
+    },
+    {
+        "English":  "Do you love me or not?",
+        "standard bangla":  "তুমি আমাকে ভালোবাসো কি না",
+        "marma":  "নাং ঙা গো ক্রোতি ল ম্ক্র ল",
+        "chakma":  "তুই মোরে হোজ পাস নাহি?"
+    },
+    {
+        "English":  "You made me happy",
+        "standard bangla":  "তুমি আমাকে খুশি করেছো",
+        "marma":  "নাং ঙা গো অপ্য পিরে",
+        "chakma":  "তুই মরে হুজি গুচ্ছস"
+    },
+    {
+        "English":  "You can go",
+        "standard bangla":  "তুমি যেতে পার",
+        "marma":  "নাং লা ন্হেং মি ব্যা",
+        "chakma":  "তুই যে পারস"
+    },
+    {
+        "English":  "You should sleep",
+        "standard bangla":  "তোমার তো ঘুমানো উচিত",
+        "marma":  "নাং গা ওউই রাহো টেং রে ব্যা",
+        "chakma":  "তর ঘুম জানা দরকার"
+    },
+    {
+        "English":  "I\u0027m not bothering you",
+        "standard bangla":  "আমি তোমাকে বিরক্ত করছি না",
+        "marma":  "ঙা নাক্ কো ম্জালে",
+        "chakma":  "মুই তরে বিরক্ত নগরঙ অর"
+    },
+    {
+        "English":  "Whose idea is this?",
+        "standard bangla":  "এটা কার ধারণা?",
+        "marma":  "ইচা আসু ত্য়ওচা লে",
+        "chakma":  "ইহান হার ধারনা?"
+    },
+    {
+        "English":  "Thanks for your help",
+        "standard bangla":  "আপনার সাহায্যের জন্য ধন্যবাদ",
+        "marma":  "কোউরে কিজু কোগো কিজুতাংবারে",
+        "chakma":  "মরে সাহায্য গুরিবার লাই তরে জু জু"
+    },
+    {
+        "English":  "Thank you for coming",
+        "standard bangla":  "আসার জন্য আপনাকে ধন্যবাদ",
+        "marma":  "লেটিঃ কিজু কোগো কিজুতাংবারে",
+        "chakma":  "এবার লাই তরে জু জু"
+    },
+    {
+        "English":  "How are you?",
+        "standard bangla":  "তোমার কী অবস্থা",
+        "marma":  "নাং ম্জংহীরে লে",
+        "chakma":  "তর হি অবস্থা?"
+    },
+    {
+        "English":  "How is everyone at your house?",
+        "standard bangla":  "তোমার বাসার সবাই কেমন আছে",
+        "marma":  "নাং রো ইংসারো ম্জং হিরিলে ",
+        "chakma":  "তর বাসাত বেক্কুন হেজান আগন?"
+    },
+    {
+        "English":  "It\u0027s nice to see you",
+        "standard bangla":  "তোমাকে দেখে ভাল লাগলো",
+        "marma":  "নাক্ কো ম্রাং ব প্যহারে",
+        "chakma":  "তরে সেনেই গম লাগিলু "
+    },
+    {
+        "English":  "I don\u0027t like it",
+        "standard bangla":  "আমি এটা পছন্দ করি না",
+        "marma":  "ইচা ঙা মা্সায়া",
+        "chakma":  "মুই ইয়াান গম নোপাঙ"
+    },
+    {
+        "English":  "I have no idea",
+        "standard bangla":  "আমার কোন ধারণা নাই",
+        "marma":  "ঙা ত্খোবাং মি্সি",
+        "chakma":  "মোর হনো ধারনা নাই"
+    },
+    {
+        "English":  "Thank you very much",
+        "standard bangla":  "তোমাকে অনেক ধন্যবাদ",
+        "marma":  "নাক্ কো আ্মা কিজুটাং রে",
+        "chakma":  "তরে অনেক ধন্যবাদ"
+    },
+    {
+        "English":  "See you next week",
+        "standard bangla":  "পরের সপ্তাহে দেখা হবে",
+        "marma":  "লেমি খালেয় মা আ্তুই ক্যামে",
+        "chakma":  "পরে সাপ্তাত দেগা অব"
+    },
+    {
+        "English":  "See you next year",
+        "standard bangla":  "সামনের বছর দেখা হবে",
+        "marma":  "লেমে ন্হক্ মা আ্তুই ক্যামে",
+        "chakma":  "পরে বজর দেগা অব"
+    },
+    {
+        "English":  "See you soon",
+        "standard bangla":  "শীঘ্রই আবার দেখা হবে",
+        "marma":  "আয়ং প্রেংব আতুই ক্যামে",
+        "chakma":  "যদি আরো দেগা অব"
+    },
+    {
+        "English":  "See you tomorrow",
+        "standard bangla":  "আগামীকাল দেখা হবে",
+        "marma":  "ন্হাক্ ফ্রেং আতুই ক্যামে",
+        "chakma":  "হিলি দেগা অব"
+    },
+    {
+        "English":  "I\u0027m crazy about you",
+        "standard bangla":  "আমি তোমার সম্পর্কে পাগল",
+        "marma":  "ঙা নাাক্ মা রুউ রে",
+        "chakma":  "মুই তরলাই পাগল"
+    },
+    {
+        "English":  "I\u0027m crazy with you.",
+        "standard bangla":  "আমি তোমার সাথে পাগল",
+        "marma":  "ঙা নাক্ লা ব রুউরে",
+        "chakma":  "মুই তরলাই পাগল"
+    },
+    {
+        "English":  "It\u0027s nice to meet you",
+        "standard bangla":  "তোমার সাথে দেখা করে ভালো লাগলো",
+        "marma":  "নাং লা আতুই খেংব কংহারে",
+        "chakma":  "তর লোই দেগা ওনেই গম লাক্কি"
+    },
+    {
+        "English":  "It\u0027s so cheap",
+        "standard bangla":  "এটা খুব সস্তা",
+        "marma":  "ইচা এর্মা আঁটেং",
+        "chakma":  "ইয়ান অনেেক দাম হম"
+    },
+    {
+        "English":  "Just a moment",
+        "standard bangla":  "শুধু একটা মুহূর্ত",
+        "marma":  "ত্ছংস্যে ব্যা/ ত্খ্যাঃসে",
+        "chakma":  "বানা এক্কান মুহুর্ত"
+    },
+    {
+        "English":  "You\u0027re so nice",
+        "standard bangla":  "আপনি খুব চমৎকার",
+        "marma":  "কো আমা আ্স্যাক্যারে",
+        "chakma":  "তুই অনেক চমৎকার"
+    },
+    {
+        "English":  "I really appreciate it",
+        "standard bangla":  "আমি সত্যিই এটার প্রশংসা করছি",
+        "marma":  "",
+        "chakma":  "মুই গিচ্ছি ইহান নাম গুচ্ছোং"
+    },
+    {
+        "English":  "You\u0027re so smart",
+        "standard bangla":  "আপনি খুব স্মার্ট",
+        "marma":  "কো আ্মা পইংঞাস্যাং ",
+        "chakma":  "তুই অনেক স্মার্ট"
+    },
+    {
+        "English":  "I really miss you",
+        "standard bangla":  "আমি তোমাকে সত্যি মিস করছি",
+        "marma":  "ঙা নাক্ কো অ্কংকং অউমিংরে",
+        "chakma":  "মুই গিছি তরে অনেক মিস গরঙওর"
+    },
+    {
+        "English":  "Will you help me?",
+        "standard bangla":  "আপনি কি আমাকে সাহায্য করবেন?",
+        "marma":  "কো ঙাগো ত্খ্যাক্ কু ন্হেং হো ল?",
+        "chakma":  "তুই হি মরে সাহায্য গুরিবি?"
+    },
+    {
+        "English":  "Will you stay home?",
+        "standard bangla":  "তুমি কি বাড়িতে থাকবে",
+        "marma":  "নাং ইংমা নিং হো ল?",
+        "chakma":  "তুই হি গরত থেবে"
+    },
+    {
+        "English":  "Do you need anything?",
+        "standard bangla":  "তোমার কোন কিছু দরকার?",
+        "marma":  "নাক্ মা ত্খুক্ ম্সা লু হো ল?",
+        "chakma":  "তোর হিচ্ছু লাগিবু?"
+    },
+    {
+        "English":  "Do you need this book?",
+        "standard bangla":  "তোমার কি এই বইটা দরকার?",
+        "marma":  "নাক্ মা ই চাক্উঃ লু হো ল?",
+        "chakma":  "তর হি এই বিদ্যা আন দরকার?"
+    },
+    {
+        "English":  "Are you feeling better?",
+        "standard bangla":  "আপনি ভাল অনুভব করছেন?",
+        "marma":  "কো মা কং রে তুইরে ল?",
+        "chakma":  "তুই গম অনুভব গরর?"
+    },
+    {
+        "English":  "Come and see me now",
+        "standard bangla":  "এসো এবং এখন আমাকে দেখতে",
+        "marma":  "ঙা গো আ্গু ক্রিজং ল্লে",
+        "chakma":  "আই মরে সে জা"
+    },
+    {
+        "English":  "Come with your family",
+        "standard bangla":  "আপনার পরিবারের সাথে আসুন",
+        "marma":  "কো ইংসা লা ল্লে",
+        "chakma":  "ত পরিবার সুদ্ধো এজো"
+    },
+    {
+        "English":  "I\u0027m very busy this week",
+        "standard bangla":  "আমি এই সপ্তাহে খুব ব্যস্ত",
+        "marma":  "ঙামা ই খাঃলে মা আ্মা আ্লু হীরে",
+        "chakma":  "মুই এই সাপ্তাত অনেক ব্যস্ত"
+    },
+    {
+        "English":  "Have a lot of money",
+        "standard bangla":  "অনেক টাকা আছে",
+        "marma":  "এর্মা টেঙা হীরে",
+        "chakma":  "বেজ টেঙা আগন"
+    },
+    {
+        "English":  "They\u0027re good people",
+        "standard bangla":  "তারা ভালো মানুষ",
+        "marma":  "য়াস্রু আ্মা আঁকং লু",
+        "chakma":  "তারা গম মানুজ"
+    },
+    {
+        "English":  "We need some money",
+        "standard bangla":  "আমাদের কিছু টাকা দরকার",
+        "marma":  "ঙ্গমা টেঙা তে্কে লুরে",
+        "chakma":  "আমার হিজু টেঙা লাগিবাক"
+    },
+    {
+        "English":  "What are you doing today?",
+        "standard bangla":  "তুমি আজ কি করছ?",
+        "marma":  "নাং গি্নি আ্চ্যা প্যাংরেলে ",
+        "chakma":  "তুই ইচ্ছি হি গরর?"
+    },
+    {
+        "English":  "What can I do for you?",
+        "standard bangla":  "আমি আপনার জন্য কি করতে পারি?",
+        "marma":  "ঙা কো কিজু আ্চা প্যাংন্হেং হুলে",
+        "chakma":  "মুই তর লাই হি গরি পারঙ?"
+    },
+    {
+        "English":  "What was the word for?",
+        "standard bangla":  "শব্দটা কিসের ছিল?",
+        "marma":  "য়াচা আ্চা আ্সেং লে?",
+        "chakma":  "হিয়ো শব্দ?"
+    },
+    {
+        "English":  "When can we eat?",
+        "standard bangla":  "আমরা কখন খেতে পারি?",
+        "marma":  "ঙো জা্খা চা হুলে",
+        "chakma":  "আমি হক্কেনে হেবং?"
+    },
+    {
+        "English":  "When do you study?",
+        "standard bangla":  "আপনি কখন পড়াশোনা করেন?",
+        "marma":  "কো জ্খা চা ফেটে লে",
+        "chakma":  "তুই হক্কেনে বিদ্যা শিক্কোস?"
+    },
+    {
+        "English":  "When did it end?",
+        "standard bangla":  "এটা কখন শেষ হয়েছিল?",
+        "marma":  "ইচা জা্খা টুংলি রে লে",
+        "chakma":  "ইয়ান হক্কেনে সেজ অল?"
+    },
+    {
+        "English":  "Tell me something about your family",
+        "standard bangla":  "আপনার পরিবার সম্পর্কে কিছু বলেন",
+        "marma":  "কো রো ইংসা গো ইউব  তখুমসা প্র",
+        "chakma":  "তু পরিবার সম্বন্ধে হিচ্ছু হ?"
+    },
+    {
+        "English":  "Do you understand?",
+        "standard bangla":  "তুমি কি বুঝতে পেরেছো?",
+        "marma":  "নালেরি ল নাং?",
+        "chakma":  "তুই হি বুজি পাজ্জোস"
+    },
+    {
+        "English":  "Do you love me?",
+        "standard bangla":  "তুমি কি আমাকে ভালোবাসো?",
+        "marma":  "নাং ঙা গো ক্রতে ল?",
+        "chakma":  "তুই হি মরে হোজ পাস?"
+    },
+    {
+        "English":  "Don\u0027t talk about work",
+        "standard bangla":  "কাজের কথা বলবেন না",
+        "marma":  "অ্লু চ্গাগো ম্প্রগ্যে",
+        "chakma":  "হামো হদা নোহোজ"
+    },
+    {
+        "English":  "How can I help you?",
+        "standard bangla":  "আপনাকে কিভাবে সাহায্য করতে পারি?",
+        "marma":  "কোগো ম্জং প্য়াংব কোওন্হেং হোলে?",
+        "chakma":  "মুই তরে হেঙোরি সাহায্য গুরিম?"
+    },
+    {
+        "English":  "How deep is the lake?",
+        "standard bangla":  "লেকের গভীরতা কত?",
+        "marma":  "য়াক্ ওয়েই ম্নহ আ্নাক্ লে?",
+        "chakma":  "লেক্কানোর গভীর হিদিক্কিন"
+    },
+    {
+        "English":  "I\u0027m proud of my son",
+        "standard bangla":  "আমি আমার ছেলের জন্য গর্বিত",
+        "marma":  "ঙা ঙা সা কিজু ম্যান্হা ঠংব নিং রে",
+        "chakma":  "মুুই মো পবুর লাই গর্বিত"
+    },
+    {
+        "English":  "I\u0027m sorry to bother you",
+        "standard bangla":  "আমি আপনাকে বিরক্ত করার জন্য দুঃখিত",
+        "marma":  "ঙা কোগো জালেরে কিজু খোওং হ্রুওয়ে",
+        "chakma":  "মুই তরেে বেজাল গুরিবার লাই দুঃখিত"
+    },
+    {
+        "English":  "Can I open the door?",
+        "standard bangla":  "আমি কি দরজা খুলতে পারি?",
+        "marma":  "ঙা তৈংখা ল্হন্হেং হ ল?",
+        "chakma":  "মুই হি দোর আন হুলি পারিম?"
+    },
+    {
+        "English":  "Thank you for everything",
+        "standard bangla":  "সবকিছুর জন্য ধন্যবাদ",
+        "marma":  "আ্কুংজুং কিজু কিজুতাংরে",
+        "chakma":  "বেক্কানির লাই জু জু"
+    },
+    {
+        "English":  "Do you have any ideas about this?",
+        "standard bangla":  "আপনার কোন ধারণা আছে এই ব্যাপারে?",
+        "marma":  "কো য়াছাগো য়ুব ত্খুমসা সিক্ড়ি ল",
+        "chakma":  "তর হনো ধারনা আগে এই ব্যাপারে?"
+    },
+    {
+        "English":  "Where are you from?",
+        "standard bangla":  "তুমি কোথা থেকে আসছো",
+        "marma":  "নাং আ্চগা লেটে লে?",
+        "chakma":  "তুই হট্টুন ইচ্ছোস?"
+    },
+    {
+        "English":  "Let me think about it",
+        "standard bangla":  "আমাকে এটা সম্পর্কে চিন্তা করতে দিন",
+        "marma":  "ঙাগো ইচাগো য়ুব ছাংখ্রাহো পি",
+        "chakma":  "মরে এই সম্পর্কে চিদে গুরি দে"
+    },
+    {
+        "English":  "Will you stop talking?",
+        "standard bangla":  "তুমি কি কথা বলা বন্ধ করবে?",
+        "marma":  "নাং ইংচা প্রহো তেংহো ল",
+        "chakma":  "তুই হি হদা হনা থামেবে?"
+    },
+    {
+        "English":  "Do you want to go?",
+        "standard bangla":  "আপনি কি যেতে চান?",
+        "marma":  "কো লা খ্যাংরে ল?",
+        "chakma":  "তুই হি যেবার চাস?"
+    },
+    {
+        "English":  "Will you teach me?",
+        "standard bangla":  "তুমি কি আমাকে শেখাবে?",
+        "marma":  "নাং ঙা গো সাং হো ল?",
+        "chakma":  "তুই হি মোরে সেগেবে?"
+    },
+    {
+        "English":  "Close the door",
+        "standard bangla":  "দরজা বন্ধ করুন",
+        "marma":  "তৈংখা ত্খ্যাক পুঁই ল মে",
+        "chakma":  "দোর আন বান"
+    },
+    {
+        "English":  "It was a very big room",
+        "standard bangla":  "এটি একটি খুব বড় রুম ছিল",
+        "marma":  "য়াচা এর্মা ত আ্সেং হিলিরে ",
+        "chakma":  "ইহান এক্কান দাঙর ঘর এলো"
+    },
+    {
+        "English":  "He agreed with me",
+        "standard bangla":  "তিনি আমার সাথে একমত",
+        "marma":  "য়াসু ঙালা চ্গা তখৈংব্যা",
+        "chakma":  "তে মর লোই সহমত"
+    },
+    {
+        "English":  "We started walking",
+        "standard bangla":  "আমরা হাঁটতে শুরু করলাম",
+        "marma":  "ঙো সোওয়ারেব্যা",
+        "chakma":  "আমিি আদানা শুরু গুচ্ছি"
+    },
+    {
+        "English":  "We can change",
+        "standard bangla":  "আমরা পরিবর্তন করতে পারি",
+        "marma":  "ঙো ল্হি ন্হেং রে",
+        "chakma":  "আমি পরিবর্তন গুরি পারি"
+    },
+    {
+        "English":  "We cook every day",
+        "standard bangla":  "আমরা প্রতিদিন রান্না করি",
+        "marma":  "ঙো নিংদৈং খ্যাক্ তে",
+        "chakma":  "আমি নিততো রানি"
+    },
+    {
+        "English":  "Where does it hurt?",
+        "standard bangla":  "এটা কোথায় ব্যাথা করে?",
+        "marma":  "জা আড়া মা নাড়ে লে?",
+        "chakma":  "ইয়াান হুবোত পিরি গরে?"
+    },
+    {
+        "English":  "When was he born?",
+        "standard bangla":  "সে কখন জন্মেছিল?",
+        "marma":  "য়াসু জা্খা মুইংরে লে?",
+        "chakma":  "তে হক্কেনে জন্মেয়ি?"
+    },
+    {
+        "English":  "I can\u0027t see anything",
+        "standard bangla":  "আমি কিছুই দেখতে পাচ্ছি না",
+        "marma":  "ঙা ত্খু্বাং ম্রাং ",
+        "chakma":  "মুই হিচ্ছু সে নোপারঙ অর"
+    },
+    {
+        "English":  "I don\u0027t agree with you",
+        "standard bangla":  "আমি আপনার সাথে একমত নই",
+        "marma":  "ঙা কো লা চ্গা ত্খৈং ম্হক্",
+        "chakma":  "মুই তর লেই সহমত নই"
+    },
+    {
+        "English":  "How do you get to school?",
+        "standard bangla":  "তুমি কিভাবে স্কুলে আস?",
+        "marma":  "নাং ম্জং প্যাংব চাক্যং দো লেটে লে? ",
+        "chakma":  "তুই হেঙোরি স্কুলত এজজ?"
+    },
+    {
+        "English":  "If I had money, I could buy it",
+        "standard bangla":  "আমার কাছে টাকা থাকলে আমি কিনতে পারতাম",
+        "marma":  "ঙা মা টেঙা হিগ্যি ঙা লিসউ ওউইন্হেং লি হো",
+        "chakma":  "ম ইদু টেঙা যেলে মুই হিনি পারিদুঙ"
+    },
+    {
+        "English":  "If he comes, tell him to wait",
+        "standard bangla":  "যদি তিনি আসেন, তাকে অপেক্ষা করতে বলুন",
+        "marma":  "য়াসু লেহো ছুগ্যে য়াসু গো চং ছু ল",
+        "chakma":  "তে যদি এজে, তারে বাচ্ছে যেবার হোজ"
+    },
+    {
+        "English":  "If it rains, we will get wet",
+        "standard bangla":  "যদি বৃষ্টি হয়, আমরা ভিজে যাব",
+        "marma":  "মু রু্ওয়ারে ছুগ্যে, ঙো মু চু্ওয়েকেহো ব্যা",
+        "chakma":  "যুদি ঝড় দে, আমি বিজি জেবং"
+    },
+    {
+        "English":  "My hair has grown very long",
+        "standard bangla":  "আমার চুল অনেক লম্বা হয়েছে",
+        "marma":  "ঙা মা ছেংবাং এর্মা হ্রীব্যা",
+        "chakma":  "মো হেচ্ছানি দাঙ আর উয়ি"
+    },
+    {
+        "English":  "My mother is always at home",
+        "standard bangla":  "আমার মা সবসময় বাড়িতে থাকে",
+        "marma":  "ঙো দদ/অ্ম্মি/অ্দঃ খ্যাংখাফ্র ইংমা নিংড়ে",
+        "chakma":  "মো মা সবসময় গরত থাই।"
+    },
+    {
+        "English":  "There are many fish in this lake",
+        "standard bangla":  "এই হ্রদে অনেক মাছ আছে",
+        "marma":  "ই ওয়েইং মা এর্মা ঙাঃ হিরিরে",
+        "chakma":  "এই হ্রদতানত বালুক্কুন মাজ আগে"
+    },
+    {
+        "English":  "There are many problems to solve",
+        "standard bangla":  "সমাধান করার জন্য অনেক সমস্যা আছে",
+        "marma":  "আওকং প্যাংহো কিজু এর্মা সমস্যা হীরে",
+        "chakma":  "সমাধান গুরিবাল্লাই বালোক্কানি সমস্যা আগে"
+    },
+    {
+        "English":  "There is nothing wrong with him",
+        "standard bangla":  "তার সাথে কোন ভুল নেই",
+        "marma":  "য়াসুলা ব ত্খুবাং আম্হা মিহি",
+        "chakma":  "তা লঙে হোনো ভুল নেই"
+    },
+    {
+        "English":  "There was a sudden change in the weather",
+        "standard bangla":  "আবহাওয়ার হঠাৎ পরিবর্তন ছিল",
+        "marma":  "মো লি প্পপাং পয়াংব হ্লিরি",
+        "chakma":  "হঠাৎ গুরি দেবা আন বুদুলি গেলো"
+    },
+    {
+        "English":  "No one was in the garden",
+        "standard bangla":  "বাগানে কেউ ছিল না",
+        "marma":  "য়ইং মা ত্যক্পাং মিহিলিই",
+        "chakma":  "বাগান আনত হেয়ো নয়েলাক"
+    },
+    {
+        "English":  "There was no one there",
+        "standard bangla":  "সেখানে কেউ ছিল না",
+        "marma":  "য়াদে ত্যক্পাং মিহিলি",
+        "chakma":  "সিওত হেয়োজন নয়েলাক"
+    },
+    {
+        "English":  "There have been five murders this month",
+        "standard bangla":  "এই মাসে পাঁচটি খুনের ঘটনা ঘটেছে",
+        "marma":  "ইলামা ঙাখ্ক এসেএওয়ব্যে ফ্রকেরে",
+        "chakma":  "এই মাজই পাচ্চু হুন উয়ি"
+    },
+    {
+        "English":  "They praise each other",
+        "standard bangla":  "তারা একে অপরের প্রশংসা করে",
+        "marma":  "ইয়াস্রু ত্যক্কো  ত্যক আকং প্রগেতে",
+        "chakma":  "অ তারা যে যারে নাম গরন"
+    },
+    {
+        "English":  "They agree to work together",
+        "standard bangla":  "তারা একসঙ্গে কাজ করতে রাজি হয়েছে",
+        "marma":  "ইয়াসরু ত্লামা অ্যালুলুকেহু মনে গেড়ে",
+        "chakma":  "তারা এক লঙে হাম গুরিবার রাজি উয়োন"
+    },
+    {
+        "English":  "They are both good teachers",
+        "standard bangla":  "তারা দুজনেই ভালো শিক্ষক",
+        "marma":  "ইয়াস্রু নহইয়ক চুং অকং চাখ্যা ছ্ড়া",
+        "chakma":  "তারা দুঅবু গম মাস্টর"
+    },
+    {
+        "English":  "We want something new",
+        "standard bangla":  "আমরা নতুন কিছু চাই",
+        "marma":  "ঙো অস টখুমসা লুরে",
+        "chakma":  "আমি নুয়ো হিচ্ছু সেই"
+    },
+    {
+        "English":  "We should be very careful",
+        "standard bangla":  "আমাদের খুব সতর্ক হওয়া উচিত",
+        "marma":  "ঙো আমা স্দি ফ্রোরাহু",
+        "chakma":  "আমার বেক্কুনের সতর্ক অনা দরকার"
+    },
+    {
+        "English":  "When can we meet next time?",
+        "standard bangla":  "পরের বার কখন দেখা করতে পারি?",
+        "marma":  "নৌকা যখা আটুই খেং নহেং হোলে?",
+        "chakma":  "পরে বার হক্কেনে দেগা গুরিবং"
+    },
+    {
+        "English":  "When will you finish your work?",
+        "standard bangla":  "আপনি কখন কাজ শেষ করেছেন?",
+        "marma":  "কোমা জ্খা আলু তুংরে লে?",
+        "chakma":  "তুই হক্কেনে হাম পুরিয়জ?"
+    },
+    {
+        "English":  "When will you cut your wheat?",
+        "standard bangla":  "তুমি কখন তোমার গম কাটবে?",
+        "marma":  "নং জ্যখা গং রুইহুলে?",
+        "chakma":  "তুই হক্কেনে ত গম হাবিবি?"
+    },
+    {
+        "English":  "Where is the beautiful girl?",
+        "standard bangla":  "সুন্দরী মেয়েটি কোথায়?",
+        "marma":  "আহ্লামা জামালেই?",
+        "chakma":  "দোল মিলিবু হুদু?"
+    },
+    {
+        "English":  "Where is my lungi?",
+        "standard bangla":  "আমার লুঙ্গি কোথায়?",
+        "marma":  "ঙা্ক লঙ্গি জামালে?",
+        "chakma":  "ত ধুতি আন হুদু"
+    },
+    {
+        "English":  "What is your destination?",
+        "standard bangla":  "আপনার গন্তব্য কি?",
+        "marma":  "কো আদো লারে লে?",
+        "chakma":  "ত গন্তব্য আন হি?"
+    },
+    {
+        "English":  "You don\u0027t understand me",
+        "standard bangla":  "তুমি আমাকে বোঝো না",
+        "marma":  "নং ঙাগো ম্নালে",
+        "chakma":  "তুই মরে নবুঝছ?"
+    },
+    {
+        "English":  "How can I help you?",
+        "standard bangla":  "আমি কীভাবে তোমাকে সাহায্য করতে পারি?",
+        "marma":  "ঙা নাকো মজং প্যাংবো কুনহেং হোলে?",
+        "chakma":  "মুই হেগেরি তরে সাহায্য গুরি পারিম?"
+    },
+    {
+        "English":  "I don\u0027t understand",
+        "standard bangla":  "আমি বুঝতে পারছি না।",
+        "marma":  "ঙা ম্নালে",
+        "chakma":  "মুুই বুজি নোয়ারঙ অর"
+    },
+    {
+        "English":  "Please give me the bill",
+        "standard bangla":  "দয়া করে বিল দিন।",
+        "marma":  "বিল ট্খ্যা পিন্হেং হুলো?",
+        "chakma":  "হুজুলি গুরি দাম আন দে?"
+    },
+    {
+        "English":  "How much will it cost?",
+        "standard bangla":  "এটা কত খরচ হবে?",
+        "marma":  "ইচা ম্নহ খ্র ফ্রহুলে?",
+        "chakma":  "ইয়ান হট্টমান হরচ অব?"
+    },
+    {
+        "English":  "Excuse my mistake",
+        "standard bangla":  "আমার ভুল মাফ করবেন।",
+        "marma":  "ঙা ম্হারে খোয়ং হ্রুওয়ে",
+        "chakma":  "মো ভূল আন মাফ গুরিছ"
+    },
+    {
+        "English":  "Have a nice day!",
+        "standard bangla":  "একটি ভালো দিন কাটুক!",
+        "marma":  "ত্রা্ক আহ্লাপা নিং বে চি",
+        "chakma":  "ইজ্ঞু দিন গম হাদক"
+    },
+    {
+        "English":  "It was nice to meet you",
+        "standard bangla":  "তোমার সাথে দেখা হয়ে ভালো লাগলো।",
+        "marma":  "না্ক লে আতুই ক্যাব কং হারে ",
+        "chakma":  "ত লগে দেগা অনেই গম লাগিলু"
+    },
+    {
+        "English":  "I am lost",
+        "standard bangla":  "আমি হারিয়ে গিয়েছি।",
+        "marma":  "ঙা প্তগক ফাব্যা ",
+        "chakma":  "মুই আরি জিয়োঙ্গোই"
+    },
+    {
+        "English":  "Can you help me?",
+        "standard bangla":  "আপনি আমাকে সাহায্য করতে পারবেন কি?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে সাহায্য গুরি পারিরি?"
+    },
+    {
+        "English":  "Where is the nearest hospital?",
+        "standard bangla":  "সবচেয়ে কাছের হাসপাতাল কোথায়?",
+        "marma":  "",
+        "chakma":  "বেগ হায়ো হাস্পাতাল আন হুদু?"
+    },
+    {
+        "English":  "I need a doctor",
+        "standard bangla":  "আমার একজন ডাক্তার দরকার।",
+        "marma":  "",
+        "chakma":  "মোর ইক্কু ডক্তর লাগিবু"
+    },
+    {
+        "English":  "What is your favorite food?",
+        "standard bangla":  "তোমার প্রিয় খাবার কি?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় হাবার হি?"
+    },
+    {
+        "English":  "How is it spelled?",
+        "standard bangla":  "তার বানান কীভাবে?",
+        "marma":  "",
+        "chakma":  "তার বানান আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Where do you live?",
+        "standard bangla":  "তুমি কোথায় থাকো?",
+        "marma":  "",
+        "chakma":  "তুই হুদু থাস?"
+    },
+    {
+        "English":  "Can I get a glass of water?",
+        "standard bangla":  "আমি একটি গ্লাস পানি পাবো?",
+        "marma":  "",
+        "chakma":  "মুই হি এক গ্লাস পানি পেম?"
+    },
+    {
+        "English":  "How is the weather today?",
+        "standard bangla":  "আজকে আবহাওয়া কেমন?",
+        "marma":  "",
+        "chakma":  "ইচ্ছি দেবা আন হিদিক্কিন?"
+    },
+    {
+        "English":  "I need to buy groceries",
+        "standard bangla":  "আমাকে মুদিখানা কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মোর মুদি হানা আন হিনা পুরিবু?"
+    },
+    {
+        "English":  "Could you please pass me the salt?",
+        "standard bangla":  "আপনি দয়া করে আমাকে লবণ এগিয়ে দিতে পারবেন ?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি নুন আন দি পারিবি?"
+    },
+    {
+        "English":  "I have a headache",
+        "standard bangla":  "আমি মাথা ব্যাথা পাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই মাদা আনত পিরি পাঙ অর"
+    },
+    {
+        "English":  "Where is the nearest pharmacy?",
+        "standard bangla":  "সবচেয়ে কাছের ফার্মেসি কোথায়?",
+        "marma":  "",
+        "chakma":  "বেগ হায়োত ফার্মেসি বু হুদু?"
+    },
+    {
+        "English":  "How was your day?",
+        "standard bangla":  "তোমার দিন কেমন ছিল?",
+        "marma":  "",
+        "chakma":  "ত দিন আন হেজান হাদিলু?"
+    },
+    {
+        "English":  "Please give me a menu",
+        "standard bangla":  "দয়া করে আমাকে একটি মেনু দিন।",
+        "marma":  "",
+        "chakma":  "হুজুুলি গুরি মরে হাবার ও মেনু আন দে"
+    },
+    {
+        "English":  "What is your favorite color?",
+        "standard bangla":  "তোমার প্রিয় রঙ কি?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় রঙ আন হি?"
+    },
+    {
+        "English":  "Do you have any siblings?",
+        "standard bangla":  "তোমার কোন ভাই-বোন আছে?",
+        "marma":  "",
+        "chakma":  "তর হি হনো ভেই-বোন আগন?"
+    },
+    {
+        "English":  "I have a meeting at 3 o\u0027clock",
+        "standard bangla":  "আমার ৩টায় একটি মিটিং আছে।",
+        "marma":  "",
+        "chakma":  "মরে ৩টায় ইক্কু সভা আগে"
+    },
+    {
+        "English":  "Where did you go last week?",
+        "standard bangla":  "তুমি গত সপ্তাহে কোথায় গিয়েছিলে?",
+        "marma":  "",
+        "chakma":  "তুই গত সাপ্তাত হুদু যিয়োজ?"
+    },
+    {
+        "English":  "What is your favorite movie?",
+        "standard bangla":  "তোমার প্রিয় চলচ্চিত্র কি?",
+        "marma":  "",
+        "chakma":  "তর প্রিয় চলচিত্র হি?"
+    },
+    {
+        "English":  "I need a coffee to wake me up",
+        "standard bangla":  "আমার উঠতে একটি কফি দরকার।",
+        "marma":  "",
+        "chakma":  "মোর উদদে ইক্কু হফি লাগিবু "
+    },
+    {
+        "English":  "Where is the nearest ATM?",
+        "standard bangla":  "সবচেয়ে কাছের এটিএম কোথায়?",
+        "marma":  "",
+        "chakma":  "বেগো হায়োর এটিএম আন হুদু?"
+    },
+    {
+        "English":  "My phone is not working",
+        "standard bangla":  "আমার ফোন কাজ করছে না।",
+        "marma":  "",
+        "chakma":  "মো ফোন আন হাম নগরের?"
+    },
+    {
+        "English":  "I will be back in a little while",
+        "standard bangla":  "আমি একটু পরে ফিরবো।",
+        "marma":  "",
+        "chakma":  "মুই এক্কা হাক্কে ফিরিম"
+    },
+    {
+        "English":  "Do you like to travel?",
+        "standard bangla":  "তোমার ভ্রমণ করতে ভালো লাগে?",
+        "marma":  "",
+        "chakma":  "তোর বেড়াদে গম লাগে?"
+    },
+    {
+        "English":  "Please give me a pen",
+        "standard bangla":  "দয়া করে আমাকে একটি কলম দিন।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুুরি মরে এক্কান হলম দিজ"
+    },
+    {
+        "English":  "What is your phone number?",
+        "standard bangla":  "তোমার ফোন নাম্বার কি?",
+        "marma":  "",
+        "chakma":  "ত ফোন নাম্বার আন হি?"
+    },
+    {
+        "English":  "Can I get the Wi-Fi password?",
+        "standard bangla":  "আমি কি ওয়াই-ফাই পাসওয়ার্ড পাবো?",
+        "marma":  "",
+        "chakma":  "মই হি ওয়াই ফাই পাসওয়ার্ড আন পেম?"
+    },
+    {
+        "English":  "Where did you learn to cook so well?",
+        "standard bangla":  "তুমি কোথায় এত ভালো রান্না শেখেছো?",
+        "marma":  "",
+        "chakma":  "তুই হুদুু এদক গম বানানা শিক্কোস?"
+    },
+    {
+        "English":  "Let\u0027s walk",
+        "standard bangla":  "চলো হেঁটে যাই।",
+        "marma":  "",
+        "chakma":  "যেই আদি ইজি"
+    },
+    {
+        "English":  "Can I borrow your book?",
+        "standard bangla":  "আমি কি তোমার বই ধার করতে পারি?",
+        "marma":  "",
+        "chakma":  "মুই হি ত বিদ্যা আন ধার লোই পারিম?"
+    },
+    {
+        "English":  "I have a day off tomorrow",
+        "standard bangla":  "আমার কাল একদিনের ছুটি আছে।",
+        "marma":  "",
+        "chakma":  "মরে হিল্লি ইজ্ঞু দিনোর ছুটি আগে"
+    },
+    {
+        "English":  "Don\u0027t worry, everything will be fine",
+        "standard bangla":  "চিন্তা করো না, সব ঠিক হবে।",
+        "marma":  "",
+        "chakma":  "চিদে নগুরিস, বেক ঠিক অব"
+    },
+    {
+        "English":  "I have a pet dog",
+        "standard bangla":  "আমার একটি প্রাণি কুকুর আছে।",
+        "marma":  "",
+        "chakma":  "মর ইজ্ঞু হুগুর আগে"
+    },
+    {
+        "English":  "I have a job interview today",
+        "standard bangla":  "আমার আজ একটি চাকরির ইন্টারভিউ আছে।",
+        "marma":  "",
+        "chakma":  "মোর ইচ্ছি ইজ্ঞু চাকরির ইন্টারভিউ আগে"
+    },
+    {
+        "English":  "What is your favorite season?",
+        "standard bangla":  "তোমার প্রিয় ঋতু কি?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় ঋতু আন হুবু?"
+    },
+    {
+        "English":  "Do you have any plans for the weekend?",
+        "standard bangla":  "তোমার সপ্তাহান্তের কোন পরিকল্পনা আছে?",
+        "marma":  "",
+        "chakma":  "তর এই সাপ্তাত হনো পরিকল্পনা আগে?"
+    },
+    {
+        "English":  "Can you recommend a good restaurant?",
+        "standard bangla":  "আপনি একটি ভালো রেস্তোরাঁ সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি হনো গম রেস্টুরেন্টোর সুপারিস গুরি পারিবি?"
+    },
+    {
+        "English":  "How do you commute to work?",
+        "standard bangla":  "আপনি কিভাবে কাজে যাওয়ার জন্য যান?",
+        "marma":  "",
+        "chakma":  "তুই হেঙোরি হামত যাস"
+    },
+    {
+        "English":  "I am learning Bengali",
+        "standard bangla":  "আমি বাঙালি শেখছি।",
+        "marma":  "",
+        "chakma":  "মুই বাংলা শিক্কোঙ"
+    },
+    {
+        "English":  "What is your favorite book?",
+        "standard bangla":  "তোমার প্রিয় বই কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় বই আন হি।"
+    },
+    {
+        "English":  "Can I have some time with you?",
+        "standard bangla":  "আমি কি তোমার একটু সময় পেতে পারি?",
+        "marma":  "",
+        "chakma":  "মুই হি তত্তুন এক্কা সময় পেম ? "
+    },
+    {
+        "English":  "I have a cold",
+        "standard bangla":  "আমার ঠান্ডা হয়েছে।",
+        "marma":  "",
+        "chakma":  "মর জুরো উয়ে। "
+    },
+    {
+        "English":  "Where did you spend your childhood?",
+        "standard bangla":  "তুমি কোথায় তোমার শিশুত্ব কাটিয়েছিলে?",
+        "marma":  "",
+        "chakma":  "তুই ত শিগনহাল আন হুদু এলে"
+    },
+    {
+        "English":  "What animals do you have?",
+        "standard bangla":  "তোমার কোন প্রাণি আছে?",
+        "marma":  "",
+        "chakma":  "তর হন এমান ও আগে? "
+    },
+    {
+        "English":  "It is a beautiful day today",
+        "standard bangla":  "এটি আজ একটি সুন্দর দিন।",
+        "marma":  "",
+        "chakma":  "ইচ্চে এক্কো দোল দিন "
+    },
+    {
+        "English":  "Could you please pass me the newspaper?",
+        "standard bangla":  "তুমি দয়া করে আমাকে সংবাদপত্র পাস করতে পারো?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি সংবাদপত্র আন দি পারিবি?"
+    },
+    {
+        "English":  "I am going to the market",
+        "standard bangla":  "আমি বাজারে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই বাজারত জাংঅর"
+    },
+    {
+        "English":  "Do you like dancing?",
+        "standard bangla":  "তোমার নাচতে ভালো লাগে?",
+        "marma":  "",
+        "chakma":  "তর নাজদে গম লাগে?  "
+    },
+    {
+        "English":  "I need a new pair of shoes",
+        "standard bangla":  "আমার একটি নতুন জুতা দরকার।",
+        "marma":  "",
+        "chakma":  "মর একজুর নো চপ্পল লাইবো"
+    },
+    {
+        "English":  "I need to see a dentist today",
+        "standard bangla":  "আমার আজকে একজন দাঁতের ডাক্তারকে দেখানো লাগবে।",
+        "marma":  "",
+        "chakma":  "মর ইচ্চে ইক্কো দাদ ও ডাক্তর দেগা পুরিবো"
+    },
+    {
+        "English":  "The nearest bus is",
+        "standard bangla":  "সবচেয়ে কাছের বাস",
+        "marma":  "",
+        "chakma":  "বেগো হায় বাস"
+    },
+    {
+        "English":  "Can I have a piece of cake?",
+        "standard bangla":  "আমি একটি টুকরা কেক পাবো?",
+        "marma":  "",
+        "chakma":  "মুই এগ হত্তা কেক পেম"
+    },
+    {
+        "English":  "I love to listen to music",
+        "standard bangla":  "আমি সুরের শোনা অভিজ্ঞান করতে ভালোবাসি।",
+        "marma":  "",
+        "chakma":  "মুই গান ও সুর চুনদে গম পাং"
+    },
+    {
+        "English":  "I am going to visit my grandparents",
+        "standard bangla":  "আমি আমার দাদা-দাদি দেখতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ম আজু নানুরে চা জাংঅর "
+    },
+    {
+        "English":  "Where did you go on your last vacation?",
+        "standard bangla":  "তুমি তোমার শেষ ছুটিতে কোথায় গিয়েছিলে?",
+        "marma":  "",
+        "chakma":  "তুই ত শেজ চুটিত হুদু জিওচ?"
+    },
+    {
+        "English":  "Can you teach me how to cook?",
+        "standard bangla":  "আপনি কি আমাকে তার কোকিং শেখাতে পারবেন?",
+        "marma":  "",
+        "chakma":  ""
+    },
+    {
+        "English":  "I\u0027m going to the library",
+        "standard bangla":  "আমি লাইব্রেরিতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই লাইব্রেরিত জাংঅর"
+    },
+    {
+        "English":  "What is the capital of Bangladesh?",
+        "standard bangla":  "বাংলাদেশের রাজধানী কী?",
+        "marma":  "",
+        "chakma":  "বাংলাদেজর রাজধানী হী?"
+    },
+    {
+        "English":  "I like to take a nap in the afternoon",
+        "standard bangla":  "আমি অপরাহ্ণে একটি ঘুম নেওয়া পছন্দ করি।",
+        "marma":  "",
+        "chakma":  "মুই সাজন্নে মাদান গুম জাদে গম পাং"
+    },
+    {
+        "English":  "Do you have any allergies?",
+        "standard bangla":  "তোমার কোন অ্যালার্জি আছে?",
+        "marma":  "",
+        "chakma":  "তর হন এ্যালার্জি আগন?"
+    },
+    {
+        "English":  "I don\u0027t like spicy food",
+        "standard bangla":  "আমি তীক্ষ্ণ খাবার পছন্দ করি না।",
+        "marma":  "",
+        "chakma":  "মুই তীক্ষ্ম হানা গম নোপাঙ"
+    },
+    {
+        "English":  "What is the purpose of your visit?",
+        "standard bangla":  "আপনার আগমনের উদ্দেশ্য কি?",
+        "marma":  "",
+        "chakma":  "তর ইদু এজানা হারন হি?"
+    },
+    {
+        "English":  "Can you recommend a good movie?",
+        "standard bangla":  "আপনি কি একটি ভালো চলচ্চিত্র সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই ইক্কো গম বই ও নাম হই পারিবে?"
+    },
+    {
+        "English":  "I\u0027m going to a wedding tomorrow",
+        "standard bangla":  "আমি আগামীকাল একটি বিয়েতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই হিল্লে এক্কান মেলাত জাংঅর"
+    },
+    {
+        "English":  "Do you prefer tea or coffee?",
+        "standard bangla":  "আপনি কি চা না কফি পছন্দ করেন?",
+        "marma":  "",
+        "chakma":  "তর চা নাহি কফি হুবান গম লাগে? "
+    },
+    {
+        "English":  "I like to exercise in the morning",
+        "standard bangla":  "আমি সকালে ব্যায়াম করতে পছন্দ করি।",
+        "marma":  "",
+        "chakma":  "মুই বিন্নে বেয়াম গত্তে গম পাং"
+    },
+    {
+        "English":  "Can I get some more?",
+        "standard bangla":  "আমি কি আর থোড় পাবো?",
+        "marma":  "",
+        "chakma":  ""
+    },
+    {
+        "English":  "A friend of mine is from Bangladesh",
+        "standard bangla":  "আমার একজন বন্ধু বাংলাদেশ থেকে এসেছে",
+        "marma":  "",
+        "chakma":  "মর ইক্কো সমাজ্জে বাংলাদেজত্তুন ইচ্চে "
+    },
+    {
+        "English":  "I like to read books before bed",
+        "standard bangla":  "আমি ঘুমের আগে বই পড়তে পছন্দ করি।",
+        "marma":  "",
+        "chakma":  "মর গুম জেবার আগে বই পরদে গম লাগে "
+    },
+    {
+        "English":  "Can you recommend a good restaurant?",
+        "standard bangla":  "আপনি কি ভালো একটি রেস্তোরাঁ সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই মরে এক্কান গম হোটেল দেগে দি পারিবে? "
+    },
+    {
+        "English":  "I\u0027m going to watch a movie tonight",
+        "standard bangla":  "আমি আজ রাতে একটি চলচ্চিত্র দেখতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইচ্চে রেদত ইক্কো বই সা জাংঅর "
+    },
+    {
+        "English":  "What is your favorite type of music?",
+        "standard bangla":  "তোমার প্রিয় সঙ্গীতের ধরণ কি?",
+        "marma":  "",
+        "chakma":  "তুই হিদিক্কে গীত গম পাচ?"
+    },
+    {
+        "English":  "I need to buy a birthday present",
+        "standard bangla":  "আমার একটি জন্মদিনের উপহার কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মর এক্কান জন্মদিনো বকশিস হিনা পুরিবো"
+    },
+    {
+        "English":  "May I have your email address?",
+        "standard bangla":  "আমি কি তোমার ইমেইল ঠিকানা পাবো?",
+        "marma":  "",
+        "chakma":  "মরে ত ই-মেইল ঠিকানা আন পেম?"
+    },
+    {
+        "English":  "It\u0027s time to go to bed.",
+        "standard bangla":  "ঘুমাতে যাওয়ার সময় হয়েছে।",
+        "marma":  "",
+        "chakma":  "গুম জেবার সময় উয়ে "
+    },
+    {
+        "English":  "What date is it today?",
+        "standard bangla":  "আজ কি তারিখ?",
+        "marma":  "",
+        "chakma":  "ইচ্চে হয় তারিখ? "
+    },
+    {
+        "English":  "I have a lot of work to do.",
+        "standard bangla":  "আমার অনেক কাজ করতে হবে।",
+        "marma":  "",
+        "chakma":  "মর বহুত হাম গরা পুরিবো"
+    },
+    {
+        "English":  "My favorite color is blue.",
+        "standard bangla":  "আমার প্রিয় রঙ নীল।",
+        "marma":  "",
+        "chakma":  "মর এ্যল রং দোল দেগং"
+    },
+    {
+        "English":  "Can you please repeat that?",
+        "standard bangla":  "আপনি কি দয়া করে এটা পুনরায় বলতে পারেন?",
+        "marma":  "",
+        "chakma":  "তুই এ হদা আন মরে আর অ্যাকবার হই পারিবে?"
+    },
+    {
+        "English":  "Let\u0027s go for a drive.",
+        "standard bangla":  "চলো ড্রাইভে যাই।",
+        "marma":  "",
+        "chakma":  "ড্রাইব ওত যেই"
+    },
+    {
+        "English":  "I need to make a phone call.",
+        "standard bangla":  "আমার ফোন কল করতে হবে।",
+        "marma":  "",
+        "chakma":  "মর  ফোন গরা পুরিবো"
+    },
+    {
+        "English":  "My birthday is in June.",
+        "standard bangla":  "আমার জন্মদিন জুনে।",
+        "marma":  "",
+        "chakma":  "মর জনমদিন জুনত"
+    },
+    {
+        "English":  "Could you please turn off the light?",
+        "standard bangla":  "আপনি কি দয়া করে আলোক বন্ধ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হচ্ত গুরি লাইত্তো মারে দি পারিবে? "
+    },
+    {
+        "English":  "I\u0027m looking for a new job.",
+        "standard bangla":  "আমি একটি নতুন চাকরি খুঁজছি।",
+        "marma":  "",
+        "chakma":  "মুই এক্কান নো চাগুরি তোগাংঅর "
+    },
+    {
+        "English":  "How are you feeling right now?",
+        "standard bangla":  "তুমি এখন কেমন অনুভব করছো?",
+        "marma":  "",
+        "chakma":  "তর ইক্কু হিদিক্কে লাগের? "
+    },
+    {
+        "English":  "I don\u0027t like spicy food.",
+        "standard bangla":  "আমি তীক্ষ্ণ খাবার খেতে পছন্দ করি না।",
+        "marma":  "",
+        "chakma":  "মুই তীক্ষ্ম হানা হাদে গম নোপাঙ"
+    },
+    {
+        "English":  "Can you teach me how to drive?",
+        "standard bangla":  "আপনি কি আমাকে গাড়ি চালানো শেখাতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই মরে গারি চালানা চেগে পারিবে? "
+    },
+    {
+        "English":  "What is your favorite sport?",
+        "standard bangla":  "তোমার প্রিয় খেলা কী?",
+        "marma":  "",
+        "chakma":  "তুই হন হেলা আন গম পাজ?"
+    },
+    {
+        "English":  "Please close the door behind you.",
+        "standard bangla":  "দয়া করে তোমার পিছনে দরজা বন্ধ করো।",
+        "marma":  "",
+        "chakma":  "হচ্ত গুরি পিচ্চেন্দি দরজা আন বন্ধ গুরি পারিবে? "
+    },
+    {
+        "English":  "How do you get to work every day?",
+        "standard bangla":  "আপনি কীভাবে প্রতিদিন কাজে যাওয়া হয়?",
+        "marma":  "",
+        "chakma":  "তুই নিত্য হিং ইরি হামত যাজ?"
+    },
+    {
+        "English":  "My favorite animal is a dog.",
+        "standard bangla":  "আমার প্রিয় প্রাণী একটি কুকুর।",
+        "marma":  "",
+        "chakma":  "মুই হুগুর গম পাং"
+    },
+    {
+        "English":  "I\u0027m thinking of going on vacation.",
+        "standard bangla":  "আমি ছুটিতে যাবো ভাবছি।",
+        "marma":  "",
+        "chakma":  "মুই চুটিত জেম্বোই মনে অয়"
+    },
+    {
+        "English":  "Can you please speak more slowly?",
+        "standard bangla":  "আপনি কি দয়া করে ধীরে ধীরে কথা বলতে পারেন?",
+        "marma":  "",
+        "chakma":  "তুই এক্কা লারে লারে হদা হ"
+    },
+    {
+        "English":  "How was your weekend?",
+        "standard bangla":  "তোমার সপ্তাহান্ত কেমন ছিল?",
+        "marma":  "",
+        "chakma":  "ত সাপ্তাবো হিদিক্কে জিয়ে"
+    },
+    {
+        "English":  "I need to be picked up at the airport.",
+        "standard bangla":  "আমাকে বিমানবন্দরে যাতে হবে।",
+        "marma":  "",
+        "chakma":  "মর বিমান বন্দরত যা পুরিবো"
+    },
+    {
+        "English":  "What is your favorite hobby?",
+        "standard bangla":  "তোমার প্রিয় শখ কী?",
+        "marma":  "",
+        "chakma":  "তর শখ হি?"
+    },
+    {
+        "English":  "Please wait here for me.",
+        "standard bangla":  "দয়া করে আমার এখানে অপেক্ষা করুন।",
+        "marma":  "",
+        "chakma":  "হচ্ত গুরি মরে এক্কা ইওদ বাচ্চে তাক"
+    },
+    {
+        "English":  "I need to buy a new phone.",
+        "standard bangla":  "আমার একটি নতুন ফোন কিনতে হবে",
+        "marma":  "",
+        "chakma":  "মর এক্কান নো ফোন হিনা পুরিবো"
+    },
+    {
+        "English":  "What is your favorite food?",
+        "standard bangla":  "তোমার প্রিয় রকমের খাবার কী?",
+        "marma":  "",
+        "chakma":  "তর হন হানা আন গম লাগে? "
+    },
+    {
+        "English":  "I\u0027m going to the gym.",
+        "standard bangla":  "আমি জিমে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই জিমত জাংঅর"
+    },
+    {
+        "English":  "Can I have more coffee?",
+        "standard bangla":  "আমি কি আর কফি পাবো?",
+        "marma":  "",
+        "chakma":  "মুই হি আর এক্কা কফি পেম"
+    },
+    {
+        "English":  "How do you spend your evenings?",
+        "standard bangla":  "তুমি কীভাবে তোমার সন্ধ্যায় সময় কাটাও?",
+        "marma":  "",
+        "chakma":  "ত সাজন্নে সময় আন হিং ইরি হাদাস? "
+    },
+    {
+        "English":  "I love watching Twilight.",
+        "standard bangla":  "আমি গোধূলি দেখতে ভালোবাসি।",
+        "marma":  "",
+        "chakma":  "মর সাজন্নে মাদান গম লাগে"
+    },
+    {
+        "English":  "Can you recommend a good book to read?",
+        "standard bangla":  "আপনি কি একটি ভালো বই পড়ার জন্য সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "মরে ইক্কো গম বই ও নাম হই দে "
+    },
+    {
+        "English":  "I need a vacation.",
+        "standard bangla":  "আমার একটি ছুটি দরকার।",
+        "marma":  "",
+        "chakma":  "মর ইক্কো ছুটি দরকার"
+    },
+    {
+        "English":  "My favorite subject is science.",
+        "standard bangla":  "আমার প্রিয় বিষয় বিজ্ঞান।",
+        "marma":  "",
+        "chakma":  "মর বিজ্ঞান সাবজেক্ট  ও গম লাগে "
+    },
+    {
+        "English":  "Can you help me with my homework?",
+        "standard bangla":  "আপনি কি আমার বাড়ির কাজে সাহায্য করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি ম গর হামত বল দি পারিবে? "
+    },
+    {
+        "English":  "I don\u0027t like getting up early.",
+        "standard bangla":  "আমি ভোরে উঠতে পছন্দ করি না।",
+        "marma":  "",
+        "chakma":  "মুই বিন্নে পুত্তে উদদে গম পাং"
+    },
+    {
+        "English":  "I\u0027m going to a concert tonight.",
+        "standard bangla":  "আমি আজ রাতে একটি সঙ্গীতানুষ্ঠানে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইচ্ছে এক্কান কনসার্ট ওত জাংঅর"
+    },
+    {
+        "English":  "Where did you go on your last vacation?",
+        "standard bangla":  "তুমি তোমার শেষ ছুটিতে কোথায় গিয়েছিলে?",
+        "marma":  "",
+        "chakma":  "তুই ত শেষ ছুটি আনত হুদু যিয়োজ?"
+    },
+    {
+        "English":  "What\u0027s your favorite movie?",
+        "standard bangla":  "তোমার প্রিয় চলচ্চিত্রের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় চলচিত্র আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Can you recommend a good place to eat?",
+        "standard bangla":  "আপনি কি ভালো খাওয়ার জন্য একটি ভালো স্থান সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "মরে গম হানা দোগান একক্কান দেগা"
+    },
+    {
+        "English":  "I have an appointment with a dentist tomorrow.",
+        "standard bangla":  "আমার আগামীকাল একজন দাঁতের ডাক্তারের সাথে দেখা করার কথা।",
+        "marma":  "",
+        "chakma":  "মর হিল্লে ইক্কো দাদ ও ডাক্তর লই দেগা গুরিবার হদা "
+    },
+    {
+        "English":  "Can I get a glass of water?",
+        "standard bangla":  "আমি কি একটি গ্লাস পানি পাবো?",
+        "marma":  "",
+        "chakma":  "মুই এক গ্লাচ পানি পেম"
+    },
+    {
+        "English":  "I\u0027m going to see my family next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে আমার পরিবার দেখতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই এজেত্তে সাপ্তাত ম পরিবার সা জাংঅর"
+    },
+    {
+        "English":  "Do you have any plans for the evening?",
+        "standard bangla":  "তোমার সন্ধ্যায় কোন পরিকল্পনা আছে?",
+        "marma":  "",
+        "chakma":  "তর সাজন্নে হন হাম আগে? "
+    },
+    {
+        "English":  "What\u0027s your favorite weather?",
+        "standard bangla":  "তোমার প্রিয় আবহাওয়ার ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় দেবা আন হি?"
+    },
+    {
+        "English":  "Please consider me your relative.",
+        "standard bangla":  "দয়া করে আমাকে তোমার স্বজন মনে করো।",
+        "marma":  "",
+        "chakma":  "তুই মরে ত সদর মানুজ মনে গুরিজ "
+    },
+    {
+        "English":  "Will I get the bill?",
+        "standard bangla":  "আমি কি বিল পাবো?",
+        "marma":  "",
+        "chakma":  "মুই হি বিল পেম?"
+    },
+    {
+        "English":  "I\u0027m going to the theater tonight.",
+        "standard bangla":  "আমি আজ রাতে নাট্যশালাতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "ইচ্চে রেদত নাট্যশালাত জাংঅর"
+    },
+    {
+        "English":  "What\u0027s your favorite holiday?",
+        "standard bangla":  "তোমার প্রিয় ছুটি কী?",
+        "marma":  "",
+        "chakma":  "তর হন বন্ধ বো গম লাগে?"
+    },
+    {
+        "English":  "I\u0027m going to a party tomorrow.",
+        "standard bangla":  "আমি আগামীকাল একটি পার্টিতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই হিল্লে ইক্কো পর্টিত জাংঅর"
+    },
+    {
+        "English":  "What do you like to cook?",
+        "standard bangla":  "তুমি কী রান্না করতে পছন্দ করো?",
+        "marma":  "",
+        "chakma":  "তুই হি রানদে গম পাচ?"
+    },
+    {
+        "English":  "I\u0027m going to the beach this week.",
+        "standard bangla":  "আমি এই সপ্তাহে সৈকতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই এ সাপ্তাত সাগরত জাংঅর"
+    },
+    {
+        "English":  "I need to do some shopping.",
+        "standard bangla":  "আমার কিছু কেনাকাটা করতে হবে।",
+        "marma":  "",
+        "chakma":  "মর হিজু হিনা পুরিবো"
+    },
+    {
+        "English":  "What\u0027s your favorite music?",
+        "standard bangla":  "তোমার প্রিয় সঙ্গীতের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় গান আন হিদিক্কিন?"
+    },
+    {
+        "English":  "I\u0027m going to a wedding next month.",
+        "standard bangla":  "আমি পরের মাসে একটি বিয়েতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "সামনে মাজত মুই এক্কান মেলাত জংঅর"
+    },
+    {
+        "English":  "Can you recommend a good place to visit?",
+        "standard bangla":  "আপনি কি একটি ভালো দর্শনীয় স্থান সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "মরে এক্কান দোল বেরেবার জাগা দেগে দে"
+    },
+    {
+        "English":  "I need to buy a new laptop.",
+        "standard bangla":  "আমার একটি নতুন ল্যাপটপ কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মর এক্কান নো ল্যাপটপ লাগিবো"
+    },
+    {
+        "English":  "What\u0027s your favorite type of dessert?",
+        "standard bangla":  "তোমার প্রিয় মিষ্টান্নের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "তুই হন মিষ্টি বো গম পাজ"
+    },
+    {
+        "English":  "Could you please try turning up the volume?",
+        "standard bangla":  "আপনি কি দয়া করে ভলিউম বাড়ানোর চেষ্টা করতে পারেন?",
+        "marma":  "",
+        "chakma":  "তুই এক্কা সাউন্ড ও বারা "
+    },
+    {
+        "English":  "I have a job interview next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি চাকরির ইন্টারভিউ দিতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই সামনে মাজত এক্কান ইন্টারভিউ দে জাংঅর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of exercise?",
+        "standard bangla":  "তোমার প্রিয় ব্যায়ামের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "তর হন ব্যায়াম আন গম লাগে?"
+    },
+    {
+        "English":  "Please make a reservation for two.",
+        "standard bangla":  "দয়া করে দুইটির জন্য রিজার্ভেশন করুন।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুরি হংঅর দিবে রিজার্ব গুরি দে"
+    },
+    {
+        "English":  "I\u0027m going to a business meeting tomorrow.",
+        "standard bangla":  "আমি আগামীকাল একটি ব্যবসায়িক মিটিংয়ে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই হিল্লে এক্কান ব্যবসা মিটিং ওত জাংঅর"
+    },
+    {
+        "English":  "Can you hold my bag for me?",
+        "standard bangla":  "আপনি কি আমার সাথে আমার ব্যাগ ধরতে পারবেন?",
+        "marma":  "",
+        "chakma":  "ম লগে বেক্কো এক্কা দরি পারিবে"
+    },
+    {
+        "English":  "What\u0027s your favorite type of fruit?",
+        "standard bangla":  "তোমার প্রিয় ফলের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "তুই হন ফল্লো গম পাজ?"
+    },
+    {
+        "English":  "I\u0027m going to the park with my friends.",
+        "standard bangla":  "আমি আমার বন্ধুদের সাথে পার্কে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "ম সমাজ্জে উনো লগে পার্কত জাংঅর "
+    },
+    {
+        "English":  "Could you please pass me the menu?",
+        "standard bangla":  "আপনি কি দয়া করে আমাকে মেনু পাস করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "মরে ইন্দি মেনু আন বাগে দে "
+    },
+    {
+        "English":  "I\u0027m going to a music concert next month.",
+        "standard bangla":  "আমি পরের মাসে একটি সঙ্গীত কনসার্টে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু গানো কন্সার্টত যাঙর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of flower?",
+        "standard bangla":  "তোমার প্রিয় ফুলের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "তর হন ফুল্ল গম লাগে? "
+    },
+    {
+        "English":  "Please take off your shoes before you enter.",
+        "standard bangla":  "দয়া করে ঢুকার আগে আপনার জুতা খুলুন।",
+        "marma":  "",
+        "chakma":  "গরত সুমিবার আগে চপ্পল আনি হুল"
+    },
+    {
+        "English":  "I\u0027m going to a comedy show tonight.",
+        "standard bangla":  "আমি আজ রাতে একটি কমেডি শোয়ে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "ইচ্চে রেদোত কমেডি শো সা জাংঅর"
+    },
+    {
+        "English":  "I need to buy a new shirt.",
+        "standard bangla":  "আমার একটি নতুন জামা কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মর ইক্কো নো সুলুম হিনা পুরিবো"
+    },
+    {
+        "English":  "What\u0027s your favorite type of art?",
+        "standard bangla":  "তোমার প্রিয় শিল্পের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় শিল্প আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Can you please help me with my computer?",
+        "standard bangla":  "আপনি কি দয়া করে আমার কম্পিউটারে সাহায্য করতে পারেন?",
+        "marma":  "",
+        "chakma":  "মরে এক্কা কম্পিউটার ওত বল দে"
+    },
+    {
+        "English":  "I\u0027m going to a museum next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি জাদুঘরে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "সামনে সাপ্তাদ জাদুগরত জেম"
+    },
+    {
+        "English":  "Please take a seat and make yourself happy.",
+        "standard bangla":  "দয়া করে একটি সীট নিন এবং নিজেকে সুখী করুন।",
+        "marma":  "",
+        "chakma":  ""
+    },
+    {
+        "English":  "I\u0027m going hiking in the mountains.",
+        "standard bangla":  "আমি পাহাড়ে হাইকিং করতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই মুরত উদিবার যাঙর।"
+    },
+    {
+        "English":  "Could you please pass me the remote control?",
+        "standard bangla":  "আপনি কি দয়া করে আমাকে রিমোট কন্ট্রোল পাস করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি রিমোট কন্ট্রোল আন দি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a dance performance next month.",
+        "standard bangla":  "আমি পরের মাসে একটি নৃত্য প্রদর্শনে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু নাজিয়ে অনুষ্ঠান চেবার যাঙর।"
+    },
+    {
+        "English":  "What\u0027s your favorite type of drink?",
+        "standard bangla":  "তোমার প্রিয় পানের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় পান আন হিদিক্কিন?"
+    },
+    {
+        "English":  "I\u0027m going to a seminar on effective learning apps.",
+        "standard bangla":  "আমি একটি কার্যকর শেখা অ্যাপস নিয়ে একটি সেমিনারে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু কার্যকর শিগিবার এপস লোনেলই ইজ্ঞু সেমিনারঙ যাঙর"
+    },
+    {
+        "English":  "I\u0027m going to a sporting event this week.",
+        "standard bangla":  "আমি এই সপ্তাহে একটি খেলার ঘটনায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই এই সাপ্তাত ইজ্ঞু হিলিবায় ঘটনাত যাঙর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of bread?",
+        "standard bangla":  "তোমার প্রিয় রকমের রুটি কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় রুটি আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Please don\u0027t be late.",
+        "standard bangla":  "দয়া করে দেরি করবেন না।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুরি দেরি নগুরিজ"
+    },
+    {
+        "English":  "I\u0027m going to a film screening next month.",
+        "standard bangla":  "আমি পরের মাসে একটি ছবির প্রদর্শনীতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু ছবি প্রদর্শনীত যাঙর"
+    },
+    {
+        "English":  "Could you please pass me the salad?",
+        "standard bangla":  "আপনি কি দয়া করে আমাকে সালাদ পাস করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি ইজ্ঞু সালাত দি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a comedy club tonight.",
+        "standard bangla":  "আমি আজ রাতে একটি কমেডি ক্লাবে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইচ্ছি রেডত ইজ্ঞু কমেডি ক্লাবত যাঙর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of pasta?",
+        "standard bangla":  "তোমার প্রিয় রকমের পাস্তা কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় পাস্তা আন হিদিক্কিন?"
+    },
+    {
+        "English":  "What\u0027s your favorite language learning app?",
+        "standard bangla":  "তোমার প্রিয় ভাষা শেখার জন্য অধ্যয়ন অ্যাপ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় ভাষা শিগিবার হনো এপস আগে?"
+    },
+    {
+        "English":  "I\u0027m going to a cooking class next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি রান্নার ক্লাসে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর সাপ্তাত ইজ্ঞু তোন রানানা শিগিবার ক্লাসত যাঙর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of vegetable?",
+        "standard bangla":  "তোমার প্রিয় সবজির ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় সবজি আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Please stay calm, I\u0027m concentrating.",
+        "standard bangla":  "দয়া করে শান্ত থাকুন, আমি মনোনিবেশ করছি।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুরি জুরো থাক, মুই মনোসংযোগ গরঙর"
+    },
+    {
+        "English":  "I\u0027m going to a film festival next month.",
+        "standard bangla":  "আমি পরের মাসে একটি চলচ্চিত্র উৎসবে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু চলচিত্র উৎসবত যাঙর "
+    },
+    {
+        "English":  "I\u0027m going to a charity event next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি চ্যারিটি ইভেন্টে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর সাপ্তাত ইজ্ঞু চ্যারিটি ইভেন্ট যাঙর "
+    },
+    {
+        "English":  "What\u0027s your favorite type of chocolate?",
+        "standard bangla":  "তোমার প্রিয় চকোলেটের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় চগলেট আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Can you recommend a good place to have a chat?",
+        "standard bangla":  "আপনি কি একটি ভালো স্থান সুপারিশ করতে পারেন একটি চক্রান্তন করার জন্য?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে ইজ্ঞু গম যাগা সুপারিশ গুরি পারিবি ইজ্ঞু চক্রান্ত  গুরিবার লাই"
+    },
+    {
+        "English":  "Turn off your phone during the meeting.",
+        "standard bangla":  "মিটিং সময়ে আপনার ফোন বন্ধ করুন।",
+        "marma":  "",
+        "chakma":  "মিটিং ও সময়ত ত ফোন আন বন্ধ গুরিস"
+    },
+    {
+        "English":  "I\u0027m going to a fashion show next month.",
+        "standard bangla":  "আমি পরের মাসে একটি ফ্যাশন শোয়ে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু ফ্যাশন শোত যাঙর"
+    },
+    {
+        "English":  "What\u0027s your favorite kind of soup?",
+        "standard bangla":  "তোমার প্রিয় সুপের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় সুপ আন হিদিক্কিন"
+    },
+    {
+        "English":  "Can you please pass me the butter?",
+        "standard bangla":  "আপনি কি দয়া করে আমাকে মাখন পাস করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি, মাখন আন দি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a technology conference next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি প্রযুক্তি কনফারেন্সে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পরে সাপ্তাত ইজ্ঞু প্রযুক্তি কনফারেন্স ওত যাঙর"
+    },
+    {
+        "English":  "What\u0027s your favorite kind of sandwich?",
+        "standard bangla":  "তোমার প্রিয় স্যান্ডউইচের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় স্যান্ডউইচ আন হিদিক্কিন? "
+    },
+    {
+        "English":  "Please don\u0027t leave me alone, I\u0027m working.",
+        "standard bangla":  " দয়া করে আমাকে বিচ্ছেদ করবেন না, আমি কাজ করছি।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুরি মরে বিচ্ছেদ নগুরিস, মুই হাম গরঙর"
+    },
+    {
+        "English":  "I\u0027m going to a poetry reading event next month.",
+        "standard bangla":  "আমি পরের মাসে একটি কবিতা পড়ার ইভেন্টে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু কবিতা পুড়িবার ইভেন্ট যাঙর। "
+    },
+    {
+        "English":  "What\u0027s your favorite kind of ice cream?",
+        "standard bangla":  "তোমার প্রিয় আইস ক্রিমের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় আইস্ক্রিম আন হিদিক্কিন? "
+    },
+    {
+        "English":  "Please remember to hold the door open.",
+        "standard bangla":  "দয়া করে দরজা তুলে রাখতে ভুলবেন না।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুরি দরজা আন তুলি রাগদে নোভুলিজ"
+    },
+    {
+        "English":  "I\u0027m going to a wine tasting event next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি মদ চেষ্টা করার ইভেন্টে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পরে সাপ্তাত ইজ্ঞু মদ চেষ্টা গুরিবার ইভেন্ট যাঙর।"
+    },
+    {
+        "English":  "I\u0027m going to a meditation retreat next month.",
+        "standard bangla":  "আমি পরের মাসে একটি ধ্যান অবস্থানে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু ধ্যানত যাঙর"
+    },
+    {
+        "English":  "Can you please pass me the ketchup?",
+        "standard bangla":  "আপনি কি দয়া করে আমাকে কেচাপ পাস করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি ইজ্ঞু কেচ আপ দি পারিবি? "
+    },
+    {
+        "English":  "Can you please pass me the napkin?",
+        "standard bangla":  "আপনি কি দয়া করে আমাকে ন্যাপকিন পাস করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি ইজ্ঞু ন্যাপকিন দি পারিবি? "
+    },
+    {
+        "English":  "I\u0027m going to a book club meeting next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি বই ক্লাব মিটিংয়ে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পরে সাপ্তাত ইজ্ঞু বই ক্লাবর মিটিং ওত যাঙর "
+    },
+    {
+        "English":  "What\u0027s your favorite kind of juice?",
+        "standard bangla":  "তোমার প্রিয় রসের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় রস আন হিদিক্কিন? "
+    },
+    {
+        "English":  "Please, I\u0027m talking and you\u0027re listening.",
+        "standard bangla":  "দয়া করে আমি কথা বলছি এবং আপনি আমার কথা বুঝতে দেখছেন।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুরি মুই হদা হঙর আর তুই ম হদা আন বুঝিবার চর"
+    },
+    {
+        "English":  "I\u0027m going to a gardening workshop next month.",
+        "standard bangla":  "আমি পরের মাসে একটি বাগান করার কারখানা যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু বাগান গুরিবার কারখানাত যাঙর"
+    },
+    {
+        "English":  "What\u0027s your favorite kind of cake?",
+        "standard bangla":  "তোমার প্রিয় কেকের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় কেক আন হিদিক্কিন? "
+    },
+    {
+        "English":  "Can you recommend a good place to have a picnic?",
+        "standard bangla":  "আপনি কি একটি ভালো স্থান সুপারিশ করতে পারেন একটি পিকনিক করার জন্য?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে ইজ্ঞু গম যাগা সুপারিশ গুরি পারিবি পিনিকর লাই"
+    },
+    {
+        "English":  "I\u0027m going to a technology expo next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি প্রযুক্তি এক্সপোতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর সাপ্তাত ইজ্ঞু প্রযুক্তি এক্সপোত যাঙর"
+    },
+    {
+        "English":  "What is your favorite type of wine?",
+        "standard bangla":  "তোমার প্রিয় মদের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় মদ আন হিদিক্কিন "
+    },
+    {
+        "English":  "Can you please pass me the salt and pepper?",
+        "standard bangla":  "আপনি কি দয়া করে আমাকে লবণ এবং মরিচ পাস করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি মরিচ আর নুন আন দি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a movie premiere next month.",
+        "standard bangla":  "আমি পরের মাসে একটি চলচ্চিত্র প্রিমিয়ারে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু চলচিত্র প্রিমিয়ারত যাঙর।"
+    },
+    {
+        "English":  "What is your favorite type of biscuit?",
+        "standard bangla":  "তোমার প্রিয় বিস্কুটের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় বিস্কুট আন হিদিক্কন ?"
+    },
+    {
+        "English":  "What is your favorite type of vegetable?",
+        "standard bangla":  "তোমার প্রিয় সবজির ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় সবজি আন হিদিক্কন?"
+    },
+    {
+        "English":  "Can you recommend a good place to go hiking?",
+        "standard bangla":  "আপনি কি একটি ভালো স্থান সুপারিশ করতে পারেন একটি হাইকিং করার জন্য?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে ইজ্ঞু গম যাগা সুপারিশ গুরি পারিবি হাইকিং অর লাই।"
+    },
+    {
+        "English":  "I\u0027m going to a comedy movie tonight.",
+        "standard bangla":  "আমি আজ রাতে একটি কমেডি চলচ্চিত্রে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইচ্ছি রেডত ইজ্ঞু কমেডি চলচিত্র যাঙর।"
+    },
+    {
+        "English":  "What is your favorite type of sauce?",
+        "standard bangla":  "তোমার প্রিয় সসের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় সস আন হিদিক্কন?"
+    },
+    {
+        "English":  "What is your favorite type of juice?",
+        "standard bangla":  "তোমার প্রিয় রসের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় রস আন হিদিক্কিন? "
+    },
+    {
+        "English":  "Could you please make a photocopy of this document?",
+        "standard bangla":  "আপনি কি দয়া করে এই দস্তাবেজের একটি ফটোকপি তৈরি করতে পারেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি এই দস্তাবেজর ইজ্ঞু ফটোকপি দি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a poetry slam tonight.",
+        "standard bangla":  "আমি আজ রাতে একটি কবিতা স্ল্যামে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইচ্ছি রেডট ইজ্ঞু কবিতা স্লামত যাঙর।"
+    },
+    {
+        "English":  "What is your favorite type of coffee?",
+        "standard bangla":  "তোমার প্রিয় কফির ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় কফি আন হিদিক্কন?"
+    },
+    {
+        "English":  "I need to buy a new phone charger.",
+        "standard bangla":  "আমার একটি নতুন ফোন চার্জার কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মর ইজ্ঞু নুয়ো ফনো চার্জার হিনা পুরিবু।"
+    },
+    {
+        "English":  "I need to buy a new phone charger.",
+        "standard bangla":  "আমার একটি নতুন ফোন চার্জার কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মর ইজ্ঞু নুয়ো ফনো চার্জার হিনা পুরিবু।"
+    },
+    {
+        "English":  "What is your favorite type of sport?",
+        "standard bangla":  "তোমার প্রিয় খেলার ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় হারা আন হিদিক্কন?"
+    },
+    {
+        "English":  "Could you please close the window?",
+        "standard bangla":  "আপনি কি দয়া করে জানালাটি বন্ধ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি হুজুলি গুরি জানালা  আন বন্ধ গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a comedy club next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি কমেডি ক্লাবে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর সাপ্তাত কমেডি ক্লাবত যাঙর।"
+    },
+    {
+        "English":  "What is your favorite type of pizza?",
+        "standard bangla":  "তোমার প্রিয় পিজার ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় পিজা আন হিদিক্কন।"
+    },
+    {
+        "English":  "I\u0027m going to a dance performance next month.",
+        "standard bangla":  "আমি পরের মাসে একটি নৃত্য প্রদর্শনে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইগু নৃত্য প্রদর্শনীত যাঙর।"
+    },
+    {
+        "English":  "What is your favorite type of dessert?",
+        "standard bangla":  "তোমার প্রিয় ডিজার্টের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় ডিজার্ত আন হিদিক্কন?"
+    },
+    {
+        "English":  "Please make a reservation for two.",
+        "standard bangla":  "দয়া করে দুইটির জন্য রিজার্ভেশন করুন।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুরি দি আনোর লাই বিজার্ভ গুরিজ।"
+    },
+    {
+        "English":  "I\u0027m going to the park with my friends.",
+        "standard bangla":  "আমি আমার বন্ধুদের সাথে পার্কে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ম সমাজ্জি উন লোই পার্কত যাঙর।"
+    },
+    {
+        "English":  "I\u0027m going to a music concert next month.",
+        "standard bangla":  "আমি পরের মাসে একটি সঙ্গীত কনসার্টে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু গানর কনসার্টত যাঙর।"
+    },
+    {
+        "English":  "What is your favorite type of flower?",
+        "standard bangla":  "তোমার প্রিয় ফুলের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় ফুল আন হিদিক্কন?"
+    },
+    {
+        "English":  "Can you recommend a good place to have a picnic?",
+        "standard bangla":  "আপনি কি একটি ভালো স্থান সুপারিশ করতে পারেন একটি পিকনিক করার জন্য?",
+        "marma":  "",
+        "chakma":  "তুই হি ইজ্ঞু গম যাগা সুপারিশ গুরি পারিবি পিকনিকর লাই।"
+    },
+    {
+        "English":  "What is your favorite type of book?",
+        "standard bangla":  "তোমার প্রিয় বইর ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় বিদ্যা আন হিদিক্কন?"
+    },
+    {
+        "English":  "I\u0027m going to a science fair next month.",
+        "standard bangla":  "আমি পরের মাসে একটি বিজ্ঞান প্রদর্শনীতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু বিজ্ঞান প্রদর্শনীত যাঙর।"
+    },
+    {
+        "English":  "Could you please pass me the salt?",
+        "standard bangla":  "আপনি কি দয়া করে আমাকে লবণ পাস করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি নুন আন দি পারিবি?"
+    },
+    {
+        "English":  "I need to buy a new pair of shoes.",
+        "standard bangla":  "আমার একটি নতুন জুতা কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু নুয়ো জুতা হিনিবার চাঙ।"
+    },
+    {
+        "English":  "Can you recommend a good place to go for a walk?",
+        "standard bangla":  "আপনি কি হেঁটে যাওয়ার জন্য একটি ভালো স্থান সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি আদি যেবার ইজ্ঞু গম যাগা সুপারিশ গুরি পারিবি?"
+    },
+    {
+        "English":  "What is your favorite type of tea?",
+        "standard bangla":  "তোমার প্রিয় চা ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় চা আন হিদিক্কন ?"
+    },
+    {
+        "English":  "Please bring your ID if you\u0027re not mistaken.",
+        "standard bangla":  "দয়া করে আপনি যদি ভুল না করেন আপনার আইডি নিয়ে আসুন।",
+        "marma":  "",
+        "chakma":  "তু হুজুলি গুরি তুই ভুল গুরি নোথাস ই অয় সালে ত আইডি আন আনিজ।"
+    },
+    {
+        "English":  "I need to buy a new shirt for my party.",
+        "standard bangla":  "আমার পার্টিতে একটি নতুন শার্ট কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মর পার্টিত ইজ্ঞু নুয়ো শার্ট লাগি।"
+    },
+    {
+        "English":  "What is your favorite type of movie?",
+        "standard bangla":  "তোমার প্রিয় চলচ্চিত্রের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় চলচিত্র আন হিদিক্কন?"
+    },
+    {
+        "English":  "Can you recommend a good place to go for a swim?",
+        "standard bangla":  "আপনি কি একটি ভালো স্থান সুপারিশ করতে পারেন একটি সাঁতার দিতে?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে সাজুরি বার লাই ইজ্ঞু গম যাগা সুপারিশ গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a beach party next month.",
+        "standard bangla":  "আমি পরের মাসে একটি সৈকত পার্টিতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞ্য সৈকতর পার্টিত যাঙর।"
+    },
+    {
+        "English":  "What is your favorite type of hat?",
+        "standard bangla":  "তোমার প্রিয় টোপির ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় টপি আন হিদিক্কন?"
+    },
+    {
+        "English":  "Please don\u0027t be late for the meeting.",
+        "standard bangla":  "দয়া করে মিটিং এর জন্য দেরি করবেন না।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুরি মিটিং অর দেরি নগুরিজ।"
+    },
+    {
+        "English":  "I\u0027m going to a technology expo next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে একটি প্রযুক্তি এক্সপোতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পরে সাপ্তাত ইজ্ঞু প্রযুক্তি এক্সপোত যাঙর।"
+    },
+    {
+        "English":  "I have to finish my homework tonight.",
+        "standard bangla":  "আমার আজ রাতে হোমওয়ার্ক শেষ করতে হবে।",
+        "marma":  "",
+        "chakma":  "মরে ইচ্চি রেডত হোমআর্ক শেজ গরা পুরিবু।"
+    },
+    {
+        "English":  "Please bring your umbrella without making a mistake.",
+        "standard bangla":  "দয়া করে ভুল না করে আপনার ছাতা নিয়ে আসুন।",
+        "marma":  "",
+        "chakma":  "হুজুলি গুরি ভুল নগুরিনেই ইজ্ঞু ছাতা আন।"
+    },
+    {
+        "English":  "Can you help me with my math problem?",
+        "standard bangla":  "আপনি কি আমার গণিতের সমস্যা সহায় করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে গনিত আনত সাহায্য গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to the library to study.",
+        "standard bangla":  "আমি অধ্যয়নের জন্য লাইব্রেরি যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পুড়িবার লাই লাইব্রেরিত যাঙর।"
+    },
+    {
+        "English":  "What is your favorite subject at school?",
+        "standard bangla":  "তোমার প্রিয় বিষয় কী স্কুলে?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় বিষয় আন হি স্কুলত?"
+    },
+    {
+        "English":  "Can you explain this concept to me?",
+        "standard bangla":  "আপনি কি এই ধারণাটি আমাকে ব্যাখ্যা করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে এই ধারনা আন ব্যাখ্যা দি পারিবি?"
+    },
+    {
+        "English":  "I need to study for a test.",
+        "standard bangla":  "আমার পরীক্ষা প্রস্তুতি করতে হবে।",
+        "marma":  "",
+        "chakma":  "মর পরীক্ষা প্রস্তুতি লই পুরিবু।"
+    },
+    {
+        "English":  "What is the deadline for submitting an assignment?",
+        "standard bangla":  "অ্যাসাইনমেন্ট জমা দেওয়ার শেষ তারিখ কত?",
+        "marma":  "",
+        "chakma":  "অ্যাসাইনমেন্ট জমা দিবার লাস্ট ডেট হদক?"
+    },
+    {
+        "English":  "I\u0027m going to a study group tomorrow.",
+        "standard bangla":  "আমি আগামীকাল একটি অধ্যয়ন গোষ্ঠীতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই হিল্লি ইজ্ঞু পুড়িবার গোষ্ঠীত যাঙর।"
+    },
+    {
+        "English":  "Can you recommend a good book for me?",
+        "standard bangla":  "আপনি কি আমার জন্য একটি ভালো বই সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মর লাই ইজ্ঞু বিদ্যা সুপারিশ গুরি পারিবি?"
+    },
+    {
+        "English":  "I need to buy some stationery for school.",
+        "standard bangla":  "আমার স্কুলের জন্য কিছু স্টেশনারি কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মর ইস্কুলর লাই ইজ্ঞু স্টেশনারি হিনা পুরিবু।"
+    },
+    {
+        "English":  "What is your favorite type of pen?",
+        "standard bangla":  "তোমার প্রিয় কলমের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় হলম আন হিদিক্কন?"
+    },
+    {
+        "English":  "I\u0027m going to a science fair next month.",
+        "standard bangla":  "আমি পরের মাসে একটি বিজ্ঞান মেলায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই পর মাজত ইজ্ঞু বিজ্ঞান মেলায যাঙর।"
+    },
+    {
+        "English":  "Can you please explain this theorem to me?",
+        "standard bangla":  "আপনি কি দয়া করে এই উপপাদ্যটি আমাকে ব্যাখ্যা করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "মরে হুজুলি গুরি এই উপপাদ্য আন মরে ব্যাকখা গুরি পারিবি?"
+    },
+    {
+        "English":  "I need to write a research paper for my class.",
+        "standard bangla":  "আমার ক্লাসের জন্য একটি গবেষণা পত্র লিখতে হবে।",
+        "marma":  "",
+        "chakma":  "মরে ক্লাস অর লাই ইজ্ঞু গবেষনা পত্র লিগা পরিবু"
+    },
+    {
+        "English":  "What is your favorite type of notebook?",
+        "standard bangla":  "তোমার প্রিয় নোটবুকের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় নোটবুক আন দি হিদিক্কিন"
+    },
+    {
+        "English":  "Can you help with my science project?",
+        "standard bangla":  "আপনি কি আমার বিজ্ঞান প্রকল্পে সাহায্য করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি ম বিজ্ঞান প্রকল্পট সাহায্য গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a literature lecture.",
+        "standard bangla":  "আমি সাহিত্যের একটি লেকচারে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই সাহিত্যের ইজ্ঞু লেকচারট যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite type of ruler?",
+        "standard bangla":  "তোমার প্রিয় রুলারের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় রুলার আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Can you recommend a good website to study for?",
+        "standard bangla":  "আপনি কি একটি ভালো ওয়েবসাইট সুপারিশ করতে পারবেন অধ্যয়নের জন্য?",
+        "marma":  "",
+        "chakma":  "তুই হি ইজ্ঞু গম ওয়েবসাইট সুপারিশ গুরি পারিবি মরে পুরিবার লাই?"
+    },
+    {
+        "English":  "I\u0027m going to a history seminar.",
+        "standard bangla":  "আমি ইতিহাসের একটি সেমিনারে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইতিহাসের ইজ্ঞু সেমিনারট যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite subject to study?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়নের বিষয় কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় পুরিবার বিষ্য আন হি?"
+    },
+    {
+        "English":  "I\u0027m going to a factory to improve my writing skills.",
+        "standard bangla":  "আমি লেখা দক্ষতা নিয়ে একটি কারখানায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই লিগিবার দক্ষতা লনেলই ইজ্ঞু কারখানাত যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite type of backpack?",
+        "standard bangla":  "তোমার প্রিয় ব্যাকপ্যাকের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় বুগিবার ব্যাগ আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Can you help me with my English essay?",
+        "standard bangla":  "আপনি কি আমার ইংরাজি প্রবন্ধে সাহায্য করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে মর ইংরেজি প্রবন্ধ আনট সাহায্য গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a language learning seminar.",
+        "standard bangla":  "আমি একটি ভাষা শেখার সেমিনারে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু ভাষা শিখিবার সেমিনারৎ যাঙ অর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of highlighter?",
+        "standard bangla":  "তোমার প্রিয় হাইলাইটারের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় হাইলাইটার আন হিদিক্কিন"
+    },
+    {
+        "English":  "Can you recommend a good dictionary for me?",
+        "standard bangla":  "আপনি কি আমার জন্য একটি ভালো অভিধান সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে ইজ্ঞু গম অভিধান সুপারিশ গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a debate competition.",
+        "standard bangla":  "আমি একটি বিতর্ক প্রতিযোগিতায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু্ বিতর্ক প্রতিযোগিতাত যাঙ অর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of calculator?",
+        "standard bangla":  "তোমার প্রিয় ক্যালকুলেটরের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় ক্যাল্কুলেটর আন হিদিক্কিন?"
+    },
+    {
+        "English":  "What\u0027s the date today?",
+        "standard bangla":  "আজ কি তারিখ?",
+        "marma":  "",
+        "chakma":  "ইচ্ছি হি তারিখ?"
+    },
+    {
+        "English":  "I\u0027m going to a computer programming exhibition.",
+        "standard bangla":  "আমি একটি কম্পিউটার প্রোগ্রামিং প্রদর্শনীতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু কম্পিউটার প্রোগ্রামের প্রদর্শনীত যাঙ অর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of eraser?",
+        "standard bangla":  "তোমার প্রিয় মুছার ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় মুজিবার আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Can you recommend a good app for learning languages?",
+        "standard bangla":  "আপনি কি ভাষা শেখার জন্য একটি ভালো অ্যাপ সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি ভাষা শিগিবার লাই ইজ্ঞু আপ সুপারিশ গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to an environmental science lecture.",
+        "standard bangla":  "আমি একটি পরিবেশ বিজ্ঞান লেকচারে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু পরিবেজ বিজ্ঞানের লেকচারট যাঙ অর"
+    },
+    {
+        "English":  "What\u0027s your favorite laptop for studying?",
+        "standard bangla":  "তোমার প্রিয় ল্যাপটপ অধ্যয়নের জন্য কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় ল্যাপ্টপ আন হি শিগিবার লাই?"
+    },
+    {
+        "English":  "Can you help me with my history project?",
+        "standard bangla":  "আপনি কি আমার ইতিহাস প্রকল্পে সাহায্য করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে ইতিহাস প্রকল্পট সাহায্য গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a time management workshop.",
+        "standard bangla":  "আমি একটি সময় ব্যবস্থাপনা করার কারখানায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু সময় বযাবস্থাপনা কারখানাট যাঙ অর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of textbook?",
+        "standard bangla":  "তোমার প্রিয় টেক্সটবুকের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় তেক্সট বুক আন হিদিক্কিন?"
+    },
+    {
+        "English":  "I\u0027m looking for a new job.",
+        "standard bangla":  "আমি একটি নতুন চাকরি খুঁজছি",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু নুয়ো চাগুরি টোগাঙ অর"
+    },
+    {
+        "English":  "I\u0027m going to an effective study interior workshop.",
+        "standard bangla":  "আমি একটি কার্যকর অধ্যয়ন অভ্যন্তর করার কারখানায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু কার্যকর অধ্যয়ন ঢুগিবার কারখানাত যাঙ অর"
+    },
+    {
+        "English":  "What\u0027s your favorite type of study music?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়নের সঙ্গীতের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় অধ্যয়নর গান ন হিদিক্কিন"
+    },
+    {
+        "English":  "Can you please give me some tips for concentration?",
+        "standard bangla":  "আপনি কি দয়া করে আমাকে কিছু মনোনিবেশের জন্য টিপস দিতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে হুজুলি গুরি হিজু টিপস দিবি নাহি মন আন একাগ্র গুরিবার লাই"
+    },
+    {
+        "English":  "What\u0027s your favorite type of study snack?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়ন স্ন্যাকসের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "পুরিবার সময়ত কি নাস্তা গরজ?"
+    },
+    {
+        "English":  "I don\u0027t like spicy food.",
+        "standard bangla":  "আমি তীক্ষ্ণ খাবার খেতে পছন্দ করি না",
+        "marma":  "",
+        "chakma":  "মুই বেজ ঝাল হাবার হে নোপারঙ"
+    },
+    {
+        "English":  "I\u0027m going to an effective essay writing workshop.",
+        "standard bangla":  "আমি একটি কার্যকর প্রবন্ধ লেখার কারখানায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুুই ইজ্ঞু কার্যকর প্রবন্ধ লিগিবার কারখানাত যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite type of study environment?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়ন পরিবেশের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় সিগিবার পরিবেজ আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Can you teach me how to drive?",
+        "standard bangla":  "আপনি কি আমাকে গাড়ি চালানো শেখাতে পারবেন",
+        "marma":  "",
+        "chakma":  "তুই জি মরে গাড়ি চালানা সেগেবে "
+    },
+    {
+        "English":  "I\u0027m going to a seminar on effective time management for students.",
+        "standard bangla":  "আমি একটি ছাত্রদের জন্য কার্যকর সময় ব্যবস্থাপনা করার সেমিনারে যাচ্ছি",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু ছাত্রর লাই জুরুরি সময় ব্যবস্থা গুরিবার লাই সেমিনারত যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite type of study method?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়ন পদ্ধতির ধরণ কী?",
+        "marma":  "",
+        "chakma":  "তর প্রিয় পুরিবার পদ্ধতি আন হি?"
+    },
+    {
+        "English":  "I\u0027m thinking about going on vacation.",
+        "standard bangla":  "আমি ছুটিতে যেতে ভাবছি।",
+        "marma":  "",
+        "chakma":  "মুই ছুটিত যেম ভাবঙ্গর"
+    },
+    {
+        "English":  "I\u0027m going to a factory with an effective study strategy.",
+        "standard bangla":  "আমি একটি কার্যকর পঠন কৌশল নিয়ে একটি কারখানায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু্ঞু জরুরি পঠন হৌশল নিনোনি ইজ্ঞু কারখানাত যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite study group activity?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়ন গোষ্ঠী কার্যকলাপ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় পুরিবার গুষ্ঠি আন অর আলোচনা হি?"
+    },
+    {
+        "English":  "I need to buy a new phone.",
+        "standard bangla":  "আমার একটি নতুন ফোন কিনতে হবে।",
+        "marma":  "",
+        "chakma":  "মর ইজ্ঞু নুয়ো ফোন হিনা পুরিবু"
+    },
+    {
+        "English":  "I\u0027m going to an effective learning method.",
+        "standard bangla":  "আমি একটি কার্যকর শেখা পদ্ধতিতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু হাম পদ্ধতি সিগিবার যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite type of study app?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়ন অ্যাপের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "তর প্রিয় পুুরিবার অ্যাপ আন হি?"
+    },
+    {
+        "English":  "I\u0027m going to an effective memory method.",
+        "standard bangla":  "আমি একটি কার্যকর মেমোরি পদ্ধতিতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু কার্যকর শিগিবার পদ্ধতি আনত যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite study skill?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়ন কম্পটেন কী?",
+        "marma":  "",
+        "chakma":  "তর প্রিয় পুরিবার কম্পটেন হি?"
+    },
+    {
+        "English":  "Can I get more coffee?",
+        "standard bangla":  "আমি কি আর কফি পাবো",
+        "marma":  "",
+        "chakma":  "মুই হি আরো কফি পেম?"
+    },
+    {
+        "English":  "I\u0027m going to a seminar on effective problem-solving skills.",
+        "standard bangla":  "আমি একটি কার্যকর সমস্যা সমাধান দক্ষতা নিয়ে একটি সেমিনারে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু হাাম সমস্যা সমাধানের দক্ষতা সিগিবার ইজ্ঞু সেমিনারট যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite study routine?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়ন রুটিন কী?",
+        "marma":  "",
+        "chakma":  "তর প্রিয় পুরিবার রুটিন হি?"
+    },
+    {
+        "English":  "Can you recommend a good study partner for me?",
+        "standard bangla":  "আপনি কি আমার জন্য একটি ভালো অধ্যয়ন সঙ্গী সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে ইজ্ঞু গম পুরিবার সঙ্গী সুপারিশ গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a factory to meet one.",
+        "standard bangla":  "আমি একজন এর সাথে  যোগাযোগ করার জন্যে একটি কারখানায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই এগজন লগে যোগাযোগ গুরিবার লাই কারখানা যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite study motivation?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়ন উৎসাহ কী?",
+        "marma":  "",
+        "chakma":  "তর প্রিয় পুরিবার উৎসাহ আন হি?"
+    },
+    {
+        "English":  "Can you recommend a good study method for memorization?",
+        "standard bangla":  "আপনি কি মুখস্থ করার জন্য একটি ভালো অধ্যয়ন পদ্ধতি সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি মরে ইজ্ঞু্ঞু পড়া মনত রগেবার লাই গম পুরিবার পদ্ধতি সুপারিশ গুরি পারিবি?"
+    },
+    {
+        "English":  "I\u0027m going to a seminar on the art of effective test-taking.",
+        "standard bangla":  "আমি একটি কার্যকর পরীক্ষা নেওয়ার কলায় একটি আলোচনাসভায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু কার্যকর পরীক্ষে লবার লায় ইজ্ঞু আলোচনা সভাত যাঙর"
+    },
+    {
+        "English":  "What is your favorite study chore?",
+        "standard bangla":  "তোমার প্রিয় অধ্যয়ন বিরাট কাজ কী?",
+        "marma":  "",
+        "chakma":  ""
+    },
+    {
+        "English":  "How do you spend your evenings?",
+        "standard bangla":  "তুমি কীভাবে তোমার সন্ধ্যায় সময় কাটাও?",
+        "marma":  "",
+        "chakma":  "তুই হেঙোরি ৎ সন্ধ্যা সময় আন হাদাচ?"
+    },
+    {
+        "English":  "I am going to a factory with an effective group study method.",
+        "standard bangla":  "আমি একটি কার্যকর গোষ্ঠী অধ্যয়ন পদ্ধতি নিয়ে একটি কারখানায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু কার্যকর গোষ্ঠি পুরিবার লই ইজ্ঞু কারখানাত যাঙ অর।"
+    },
+    {
+        "English":  "My favorite subject is science.",
+        "standard bangla":  "আমার প্রিয় বিষয় বিজ্ঞান।",
+        "marma":  "",
+        "chakma":  "মর প্রিয় বিষয় আন বিজ্ঞেন?"
+    },
+    {
+        "English":  "I am going to visit my family next week.",
+        "standard bangla":  "আমি পরের সপ্তাহে আমার পরিবারকে দেখতে যাচ্ছি",
+        "marma":  "",
+        "chakma":  "মুই পরে সাপ্তাত মর পরিবারের চেবার যাঙ অর"
+    },
+    {
+        "English":  "What are your plans for the evening?",
+        "standard bangla":  "তোমার সন্ধ্যায় কোন পরিকল্পনা আছে",
+        "marma":  "",
+        "chakma":  "তর সন্ধ্যাত হন পরিকল্পনা আগে।"
+    },
+    {
+        "English":  "What is your favorite type of weather?",
+        "standard bangla":  "তোমার প্রিয় আবহাওয়ার ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় দেবা আন হি?"
+    },
+    {
+        "English":  "What do you like to cook?",
+        "standard bangla":  "তুমি কী রান্না করতে পছন্দ করো",
+        "marma":  "",
+        "chakma":  "তুই হি রানিবার গম পাছ?"
+    },
+    {
+        "English":  "I need to do some shopping.",
+        "standard bangla":  "আমার কিছু কেনাকাটা করতে হবে",
+        "marma":  "",
+        "chakma":  "মর হিজু হিনা হিনা আগে"
+    },
+    {
+        "English":  "I need to buy a new laptop.",
+        "standard bangla":  "আমার একটি নতুন ল্যাপটপ কিনতে হবে",
+        "marma":  "",
+        "chakma":  "মর ইজ্ঞু্ নুয়ো ল্যাপ্টপ হিনা পুরিবু"
+    },
+    {
+        "English":  "What is your favorite type of flower?",
+        "standard bangla":  "তোমার প্রিয় ফুলের ধরণ কী",
+        "marma":  "",
+        "chakma":  "তর প্রিয় ফুললু হি?"
+    },
+    {
+        "English":  "What is your favorite type of research project?",
+        "standard bangla":  "তোমার প্রিয় গবেষণা প্রকল্পের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় গবেষনা আন হি?"
+    },
+    {
+        "English":  "I am going to an effective research preparation exhibition.",
+        "standard bangla":  "আমি একটি কার্যকর গবেষণা প্রস্তুতি প্রদর্শনীতে যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু কার্যকর গবেষনা প্রস্তুতিতে প্রদর্শন যাঙ অর "
+    },
+    {
+        "English":  "I am going to a seminar on effective data interpretation.",
+        "standard bangla":  "আমি কার্যকর তথ্য ব্যাখ্যার উপর একটি আলচনাসভায় যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু কার্যকর তথ্য ব্যাখ্যার উরি ইজ্ঞু আলোচনা সভাত যাঙ অর"
+    },
+    {
+        "English":  "What is your favorite type of software for research?",
+        "standard bangla":  "গবেষণার জন্য তোমার কোন ধরনের  সফটওয়্যার  প্রিয়?",
+        "marma":  "",
+        "chakma":  "গবেষনা গুরিবার লাই তর হিদিক্কিন সফটওয়্যার পছন্দ"
+    },
+    {
+        "English":  "What is your favorite type of programming language?",
+        "standard bangla":  "তোমার প্রিয় প্রোগ্রামিং ভাষার ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় প্রোগ্রামিং ভাষা আন হিদিক্কিন?"
+    },
+    {
+        "English":  "I am going to a seminar.",
+        "standard bangla":  "একটি আলোচনাসভায়  যাচ্ছি।",
+        "marma":  "",
+        "chakma":  "ইজ্ঞু আলোচনা সভাত যাং অর"
+    },
+    {
+        "English":  "What is your favorite type of programming project?",
+        "standard bangla":  "তোমার প্রিয় প্রোগ্রামিং প্রকল্পের ধরণ কী?",
+        "marma":  "",
+        "chakma":  "ত প্রিয় প্রোগ্রামিং প্রকল্প হিদিক্কিন"
+    },
+    {
+        "English":  "I want to go shopping.",
+        "standard bangla":  "আমি কেনাকাটা করতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই হিনিবার চাঙ?"
+    },
+    {
+        "English":  "I want to buy a new dress.",
+        "standard bangla":  "আমি একটি নতুন পোষাক কেনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু নুয়ো সুলুম হিনিবার সাঙ"
+    },
+    {
+        "English":  "I want to buy a smartphone.",
+        "standard bangla":  "আমি একটি স্মার্টফোন কেনতে চাই",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু স্মার্টওয়াচ হিনিবার চাঙ"
+    },
+    {
+        "English":  "I want to buy a new watch.",
+        "standard bangla":  "আমি একটি নতুন  ঘড়ি কেনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু নুয়ো ঘুড়ি হিনিবার সাঙ"
+    },
+    {
+        "English":  "Does this store have a roof?",
+        "standard bangla":  "এই দোকানে কোন ছাদ আছে কি",
+        "marma":  "",
+        "chakma":  "এই দোয়ান আনত হলো ছাদ আগে নি?"
+    },
+    {
+        "English":  "I need it.",
+        "standard bangla":  "আমি এটা প্রয়োজন",
+        "marma":  "",
+        "chakma":  "মর ইবি লাগিবু"
+    },
+    {
+        "English":  "How can I buy it?",
+        "standard bangla":  "আমি এটি কেমন কেনতে পারি?",
+        "marma":  "",
+        "chakma":  "মুই ইয়ান হেঙোরি হিনি পারিম?"
+    },
+    {
+        "English":  "How much does this cloth cost?",
+        "standard bangla":  "এই কাপড়টির মূল্য কত?",
+        "marma":  "",
+        "chakma":  "এই হাবর আনর দাম হদক?"
+    },
+    {
+        "English":  "I am willing to buy it.",
+        "standard bangla":  "আমি এটি কেনতে ইচ্ছুক।",
+        "marma":  "",
+        "chakma":  "মুই ইবি হিনিবার চাঙ"
+    },
+    {
+        "English":  "Can you show me these shoes?",
+        "standard bangla":  "আপনি এই জুতা গুলি দেখাতে পারেন কি?",
+        "marma":  "",
+        "chakma":  "তুই এই জুতা আনি দেগে পারিবি"
+    },
+    {
+        "English":  "Are these boots in my size?",
+        "standard bangla":  "এই বুটগুলি আমার সাইজের আছে কি?",
+        "marma":  "",
+        "chakma":  "এই বুট আনি ম সাইজর আগে?"
+    },
+    {
+        "English":  "I want to see this chest.",
+        "standard bangla":  "এই বুকে আমি দেখতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই এই বুক আনট চেবার সাঙ।"
+    },
+    {
+        "English":  "I want to buy it as a gift.",
+        "standard bangla":  "আমি এটি একটি উপহার হিসেবে কিনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই ইয়ান এক্কান উপহার ইজেরে লোবার চাঙ"
+    },
+    {
+        "English":  "I want to buy this jacket.",
+        "standard bangla":  "আমি এই জাকেটটি কিনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই এই জেকেট আন হিনিবার চাঙ"
+    },
+    {
+        "English":  "I want to buy it for my friend.",
+        "standard bangla":  "আমি এটি আমার বন্ধুর জন্য কিনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই ইয়ান মর সমাজ্জির লাই হিনিবার চাঙ"
+    },
+    {
+        "English":  "Will it be suitable for the event?",
+        "standard bangla":  "এটি অনুষ্ঠানের জন্য উপযুক্ত হবে কি?",
+        "marma":  "",
+        "chakma":  "ইবি অনুষ্ঠানের লাই উপযুক্ত অব হি?"
+    },
+    {
+        "English":  "How much do I need this necklace?",
+        "standard bangla":  "আমি এই গলা কত প্রয়োজন।",
+        "marma":  "",
+        "chakma":  ""
+    },
+    {
+        "English":  "I want to buy it from here.",
+        "standard bangla":  "আমি এটি এখান থেকে কিনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই ইয়ান ইয়ানট্টুন হিনিবার চাঙ"
+    },
+    {
+        "English":  "How can I get this t-shirt at a special discount?",
+        "standard bangla":  "এই টিশার্টটি বিশেষ ছাড়ে কি ভাবে পাবো?",
+        "marma":  "",
+        "chakma":  "এই টিশার্ট আন হেঙোরি বিষেশ ছাড়ট পেম?"
+    },
+    {
+        "English":  "How much is the whole set?",
+        "standard bangla":  "এটি পুরো সেট কত টাকা?",
+        "marma":  "",
+        "chakma":  "ইয়ান পুরো সেট আন হদক?"
+    },
+    {
+        "English":  "Where can I get it?",
+        "standard bangla":  "এটি কোথায় পাবো?",
+        "marma":  "",
+        "chakma":  "ইয়ান হুদু পেম?"
+    },
+    {
+        "English":  "Is there any kind of offer in this store?",
+        "standard bangla":  "এই স্টোরে কোন প্রকারের অফার আছে?",
+        "marma":  "",
+        "chakma":  "এই স্টোর আনত হন প্রকারর অফার আগে?"
+    },
+    {
+        "English":  "Is it in stock?",
+        "standard bangla":  "এটি স্টকে আছে কি?",
+        "marma":  "",
+        "chakma":  "ইয়ান স্টক ওট আগে হি?"
+    },
+    {
+        "English":  "I want to try this product.",
+        "standard bangla":  "আমি এই প্রোডাক্টটি ট্রায়াল করতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই এই প্রোডাক্ট আন এক্কা ট্রায়াল গুরিবার চাঙ"
+    },
+    {
+        "English":  "Is this size right for me?",
+        "standard bangla":  "এই সাইজ আমার জন্য ঠিক আছে কি?",
+        "marma":  "",
+        "chakma":  "এই সাইজ আন মর লাই ঠিক আগে।"
+    },
+    {
+        "English":  "This color is my favorite color.",
+        "standard bangla":  "এই কালারটি আমার পছন্দের কালার।",
+        "marma":  "",
+        "chakma":  "এই রঙ আন মর লাই দোল রঙ"
+    },
+    {
+        "English":  "When might this brand be needed?",
+        "standard bangla":  "এই ব্র্যান্ডের কোন সময় প্রয়োজন হতে পারে?",
+        "marma":  "",
+        "chakma":  "এই ব্র‍্যান্ড আন হন সময়ট লাগি পাবে?"
+    },
+    {
+        "English":  "I want to buy these shoes as a gift.",
+        "standard bangla":  "আমি এই জুতাগুলি একটি উপহার হিসেবে কিনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই এই জুতো উন ইজ্ঞু উপকার ইজেবে পেবার চাঙ"
+    },
+    {
+        "English":  "Is there a shadow on this fabric?",
+        "standard bangla":  "এই কাপড়ের উপর কোন ছায়া আছে কি?",
+        "marma":  "",
+        "chakma":  "এই হাবর আনর উরো হনো ছায়া আগে নাহি?"
+    },
+    {
+        "English":  "How much do these shoes cost?",
+        "standard bangla":  "আমি এই জুতাগুলির দাম কত?",
+        "marma":  "",
+        "chakma":  "এই জুতো উনোর দাম হদক?"
+    },
+    {
+        "English":  "What brand is this watch?",
+        "standard bangla":  "এই ওয়াচটি কোন ব্র্যান্ডের?",
+        "marma":  "",
+        "chakma":  "এই ঘুড়ি আন হন ব্র‍্যান্ড অর?"
+    },
+    {
+        "English":  "I want to see the condition of it.",
+        "standard bangla":  "আমি এটি পরিস্থিতি দেখতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই এই পরিস্থিতি আন চেবার চাঙ"
+    },
+    {
+        "English":  "How is this jewelry?",
+        "standard bangla":  "এই গহনাটি কিভাবে পরিস্থিতি তারা?",
+        "marma":  "",
+        "chakma":  "এই গয়না উন লোই হেঙোরি তারা চিনোন"
+    },
+    {
+        "English":  "I want to buy this product as a gift.",
+        "standard bangla":  "আমি এই প্রোডাক্টটি একটি উপহার হিসেবে কিনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই এই প্রোডাক্ট আন ইজ্ঞু উফার ইজোর পেবার চাঙ"
+    },
+    {
+        "English":  "This could be a gift for me.",
+        "standard bangla":  "এটি আমার জন্য একটি উপহার হতে পারে।",
+        "marma":  "",
+        "chakma":  "ইয়ান মোর লাই ইজ্ঞু উপহার ওই পারে"
+    },
+    {
+        "English":  "Do these shoes have my size?",
+        "standard bangla":  "এই জুতাগুলি আমার সাইজের আছে কি?",
+        "marma":  "",
+        "chakma":  "এই জুতো উন ম সাইজের আগে?"
+    },
+    {
+        "English":  "What time might this store be needed?",
+        "standard bangla":  "এই স্টোরে কোন সময় প্রয়োজন হতে পারে?",
+        "marma":  "",
+        "chakma":  "এই স্টোর আনত হন সময় অট লাগি পারে"
+    },
+    {
+        "English":  "Is this available in my size?",
+        "standard bangla":  "এই কালারের প্রোডাক্টটি আছে কি? (",
+        "marma":  "",
+        "chakma":  "এই হালার অর প্রোডাক্ট আগে নাহি"
+    },
+    {
+        "English":  "Is this my size?",
+        "standard bangla":  "এটি আমার সাইজের আছে কি?",
+        "marma":  "",
+        "chakma":  "ইয়ান ম সাইজর আগে নাহি?"
+    },
+    {
+        "English":  "How much is this dress selling for?",
+        "standard bangla":  "এই পোশাকটি কত দিয়ে বিক্রয় হচ্ছে?",
+        "marma":  "",
+        "chakma":  "এই সিলুম আন হদক দি বিজিবি?"
+    },
+    {
+        "English":  "I want to buy a new camera.",
+        "standard bangla":  "আমি একটি নতুন ক্যামেরা কেনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই ইজ্ঞু নুয়ো ক্যামেরা লোবার চাঙ"
+    },
+    {
+        "English":  "I want to see this line of jewelry.",
+        "standard bangla":  "আমি এই সারি গহনা দেখতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই এই সারি গায়না আনি চেবার সাঙ"
+    },
+    {
+        "English":  "I like the style of this fabric.",
+        "standard bangla":  "এই কাপড়ের স্টাইলটি আমার ভালো লাগছে।",
+        "marma":  "",
+        "chakma":  "এই হাবর আনর স্টাইল আন মর গম লাক্কি"
+    },
+    {
+        "English":  "Is this product practical?",
+        "standard bangla":  "এই প্রোডাক্টটি কি ব্যবহারিক?",
+        "marma":  "",
+        "chakma":  "এই প্রোডাক্ট আন হি ব্যবআর উয়ি?"
+    },
+    {
+        "English":  "Where can I get these boots?",
+        "standard bangla":  "এই বুটগুলি কোথায় পাবো?",
+        "marma":  "",
+        "chakma":  "এই বুট আনি হুদু পেম?"
+    },
+    {
+        "English":  "Can I pay by credit card?",
+        "standard bangla":  "এটি কি ক্রেডিট কার্ডে পরিশোধ করতে পারি?",
+        "marma":  "",
+        "chakma":  "ইয়ান হি ক্রেডিট কার্ডট সুজি পারিম?"
+    },
+    {
+        "English":  "I want to try these shoes.",
+        "standard bangla":  "আমি এই জুতাগুলি পরীক্ষা করতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই এই জুতো উন পরীক্ষে লোবার চাঙ"
+    },
+    {
+        "English":  "Can this be free shipping?",
+        "standard bangla":  "এটি কি বিনামূল্যে শিপিং হতে পারে?",
+        "marma":  "",
+        "chakma":  "ইয়ান হি মাআনা শিপিং গুরি পারিবু?"
+    },
+    {
+        "English":  "Are these trousers in my size?",
+        "standard bangla":  "এই ট্রাউজারগুলি আমার সাইজের আছে কি?",
+        "marma":  "",
+        "chakma":  "এই ট্রাউজার আনি হি ম সাইজর আগে?"
+    },
+    {
+        "English":  "I want to buy it for my family member.",
+        "standard bangla":  "আমি এটি আমার পরিবারের সদস্যের জন্য কিনতে চাই।",
+        "marma":  "",
+        "chakma":  "মুই ইয়ান মর পরিবার অর মানুজোর লাই লোবার চাই"
+    },
+    {
+        "English":  "I don\u0027t want it to be second-hand.",
+        "standard bangla":  "আমি এটি পুরানো ব্যবহৃত জিনিস চাই না।",
+        "marma":  "",
+        "chakma":  "মুই এই পুরোন ব্যভার গুরি যিয়ি জিনিজ নোগাঙ"
+    },
+    {
+        "English":  "I want to buy this suit as a gift.",
+        "standard bangla":  "এই সুইটটি আমি একটি উপহার হিসেবে কিনতে চাই।",
+        "marma":  "",
+        "chakma":  "এই সুইটআন মুই ইজ্ঞু উপহার ইজেরে লোবার চাই"
+    },
+    {
+        "English":  "Is it a need?",
+        "standard bangla":  "এটি কি প্রয়োজনের মধ্যে?",
+        "marma":  "",
+        "chakma":  "ইয়ান হি লাগিবার?"
+    },
+    {
+        "English":  "Are these shoes trendy?",
+        "standard bangla":  "এই জুতাগুলি কি ট্রেন্ডি?",
+        "marma":  "",
+        "chakma":  "এই জুতো উন হি ট্রেন্ডি?"
+    },
+    {
+        "English":  "Is it a need or a want?",
+        "standard bangla":  "এটি একটি প্রয়োজন কি অথবা একটি ইচ্ছা?",
+        "marma":  "",
+        "chakma":  "ইয়ান হি লাগিবার বা ইজ্ঞু ইচ্ছে?"
+    },
+    {
+        "English":  "I want it, but my budget is limited.",
+        "standard bangla":  "আমি এটি চাই, কিন্তু আমার বাজেট সীমিত",
+        "marma":  "",
+        "chakma":  "মুই ইয়ান চাঙ হিন্তু ম বাজেট হম"
+    },
+    {
+        "English":  "What is the feel of these shoes?",
+        "standard bangla":  "এই জুতাগুলির জন্য অনুভূতি কী?",
+        "marma":  "",
+        "chakma":  "এই জুতা আনির লাই অনুভূতি হি?"
+    },
+    {
+        "English":  "How is the quality of this fabric?",
+        "standard bangla":  "এই কাপড়ের মান কেমন?",
+        "marma":  "",
+        "chakma":  "এই হাবর আনর মান হিদিক্কিন"
+    },
+    {
+        "English":  "Are these shoes compact and stylish?",
+        "standard bangla":  "এই জুতাগুলি কি কমপ্যাক্ট এবং স্টাইলিশ?",
+        "marma":  "",
+        "chakma":  "এই জুতো উন হি কম্প্যাক্ট আর স্টাইলিশ?"
+    },
+    {
+        "English":  "Has this product received enough user reviews?",
+        "standard bangla":  "এই প্রোডাক্টটি কি ব্যবহারকারীদের পর্যাপ্ত রেভিউ পেয়েছে?",
+        "marma":  "",
+        "chakma":  "এই পণ্য আন হি যথেষ্ট রিভিউ পিয়ি যিগুন ব্যবহার গুচ্ছোং?"
+    },
+    {
+        "English":  "Are there any designs on this fabric?",
+        "standard bangla":  "এই কাপড়ের উপর কোন ডিজাইন আছে?",
+        "marma":  "",
+        "chakma":  "এই হাবর আনর হন ডিজাইন আগে?"
+    },
+    {
+        "English":  "Is this fabric durable?",
+        "standard bangla":  "এই কাপড়টি স্থায়ী কিনা",
+        "marma":  "",
+        "chakma":  "এই হাবর আন স্থায়ী নাহি?"
+    },
+    {
+        "English":  "Do these shoes look great?",
+        "standard bangla":  "এই জুতাগুলি কি চমৎকার দেখতে?",
+        "marma":  "",
+        "chakma":  "এই জুতো উন দেগতে চমৎকার "
+    },
+    {
+        "English":  "Are these boots right for me?",
+        "standard bangla":  "এই বুটগুলি আমার জন্য ঠিক আছে কি?",
+        "marma":  "",
+        "chakma":  "এই বুট আনি হি মর লাই ঠিগ আগে?"
+    },
+    {
+        "English":  "How much is this garment selling for?",
+        "standard bangla":  "এই পোশাকটি কত দিয়ে বিক্রয় হচ্ছে?",
+        "marma":  "",
+        "chakma":  "এই হাবর আন হদক দি বেজা জেব?"
+    },
+    {
+        "English":  "Is this size in my size?",
+        "standard bangla":  "এটি আমার সাইজের আছে কি?",
+        "marma":  "",
+        "chakma":  "ইয়ান ম সাইজের আগে"
+    },
+    {
+        "English":  "Bangladesh is a South Asian country.",
+        "standard bangla":  "বাংলাদেশ একটি দক্ষিণ এশিয়ান দেশ।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ আন ইজ্ঞু দক্ষিণ এশিয়ার দেজ"
+    },
+    {
+        "English":  "Dhaka is the capital and largest city of Bangladesh.",
+        "standard bangla":  "ঢাকা বাংলাদেশের রাজধানী এবং সবচেয়ে বড় শহর।",
+        "marma":  "",
+        "chakma":  "ঢাকা বাংলাদেজর রাজধানী এবং বেগ দাঙর শহর"
+    },
+    {
+        "English":  "Bangladesh is a populous country.",
+        "standard bangla":  "বাংলাদেশ একটি জনবহুল দেশ।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ ইজ্ঞু জনবহুল দেজ"
+    },
+    {
+        "English":  "Bangladesh is located between the Ganges and Brahmaputra rivers.",
+        "standard bangla":  "গঙ্গা ও ব্রহ্মপুত্র নদীর মধ্যে অবস্থিত বাংলাদেশ।",
+        "marma":  "",
+        "chakma":  "গংগা ও বক্ষপুত্র নদীতল্র আনির মধ্যেন্দি বাংলাদেজ আন আগে"
+    },
+    {
+        "English":  "According to the origin of Bangladesh, it experiences heavy rainfall.",
+        "standard bangla":  "বাংলাদেশের সূচনা অনুযায়ী বৃষ্টিতে প্রচুর আবহাওয়া হয়",
+        "marma":  "",
+        "chakma":  "বাংলাদেহর আবহাওয়া সূচনা ইনুসারে বেজ ঝড় বুয়ের অর"
+    },
+    {
+        "English":  "Rajshahi is the last major city of Bangladesh.",
+        "standard bangla":  "রাজশাহী বাংলাদেশের শেষ বড় শহর।",
+        "marma":  "",
+        "chakma":  "মুই এই শাড়ি গহনা আনি সেবার সাঙ"
+    },
+    {
+        "English":  "Sundarbans is a special wetland in Bangladesh.",
+        "standard bangla":  "সুন্দরবন বাংলাদেশের একটি বিশেষ জলভূমি।",
+        "marma":  "",
+        "chakma":  "সন্দরবন আন বাংলাদেজের ইজ্ঞু বিশেষ জলভুমি"
+    },
+    {
+        "English":  "Bengali is the main language in Bangladesh.",
+        "standard bangla":  "বাংলাদেশে বাংলা ভাষা প্রধান ভাষা",
+        "marma":  "",
+        "chakma":  "বাংলাদেজট বাংলা আন প্রধান ভাষা"
+    },
+    {
+        "English":  "Bangladesh is the largest language-speaking country in the world.",
+        "standard bangla":  "বাংলাদেশে বিশ্বের বৃহত্তম ভাষাভাষী দেশ",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ আন বিশ্ব আনট দাঙর ভাষাভাষির দেজ"
+    },
+    {
+        "English":  "Bangladesh\u0027s local currency is the taka.",
+        "standard bangla":  "বাংলাদেশের স্থানীয় মুদ্রা টাকা।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজর স্থানীয় মুদ্রা আন টেঙা"
+    },
+    {
+        "English":  "Bangladesh has a famous shawl and cloth system.",
+        "standard bangla":  "বাংলাদেশে বহুচর্চিত শাল ও কাপড় প্রণালী।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত বেজ চর্চা অয়দি শাল আর হাবর ও প্রনালী।"
+    },
+    {
+        "English":  "Bangladesh has a large number of Rohingya refugees.",
+        "standard bangla":  "বাংলাদেশে রোহিঙ্গা শরণার্থী বহুল সংখ্যক।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজট রোহিংগা শরনার্থী বেজ।"
+    },
+    {
+        "English":  "Bangladesh is a fairly large country from a geographical point of view.",
+        "standard bangla":  "ভূগোলের দৃষ্টিকোণ থেকে বাংলাদেশ একটি প্রায়প্ত সমবায়।",
+        "marma":  "",
+        "chakma":  "ভূগোলোর দৃষ্টিকোনাট্টোন বাংলাদেজ ইজ্ঞু প্রায়প্ত সমবায়"
+    },
+    {
+        "English":  "Bangladesh is proud of its cultural heritage of the Bangladesh Liberation War.",
+        "standard bangla":  "বাংলাদেশে বাংলাদেশ মুক্তিযুদ্ধ সাংস্কৃতিক ঐতিহ্যে গর্বিত।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত বাংলাদেশ মুক্তিযুদ্ধ সাংস্কৃতিক ঐতিহ্যের লাই গর্বিত।"
+    },
+    {
+        "English":  "Pahela Boishakh is widely celebrated as the first day of the year in Bangladesh.",
+        "standard bangla":  "পহেলা বৈশাখ বাংলাদেশে বছরের প্রথম দিন হিসেবে প্রচুরভাবে পালন করা হয়।",
+        "marma":  "",
+        "chakma":  "পহেলা বৈশাখ আন বাংলাদেজত বজরর প্রথম দিন ইজেবে বেজ গুরি পালানো অই"
+    },
+    {
+        "English":  "Kwamiya is held every year in Bangladesh.",
+        "standard bangla":  "বাংলাদেশে কোয়ামিউল্যাইয়া প্রতি বছর অনুষ্ঠিত হয়।",
+        "marma":  "",
+        "chakma":  "প্রতি বছর বাংলাদেজত কোয়ামিউলাইয়্যা বজে"
+    },
+    {
+        "English":  "Baul culture in Bangladesh is a secondary character with the saints coming together.",
+        "standard bangla":  "বাংলাদেশে বাউল সংস্কৃতি একটি মাধ্যমিক চরিত্রের সাথে পরিপন্থী সাধুগণ একত্র আসে।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত বাউল সংস্কৃতির ইজ্ঞু মধ্য চরিত্রের লগে পরিপন্থি সাধু উনোয় এক লগে এজন"
+    },
+    {
+        "English":  "Paush Sankranti is widely celebrated on the day of mourning in Bangladesh.",
+        "standard bangla":  "বাংলাদেশে পৌষ সংক্রান্তি শোকাল দিনে প্রচুরভাবে উদযাপন করা হয়।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত পৌষ সংক্রান্তর বিন্নি বেজ গুরি পালানা অয়"
+    },
+    {
+        "English":  "Bangladesh has suffered countless martyrs in the Liberation War.",
+        "standard bangla":  "বাংলাদেশের মুক্তিযুদ্ধে অসোমনীয় শহীদ হয়েছেন।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ মুক্তু যুদ্ধ বালুক্কুন শহীদ উয়োন"
+    },
+    {
+        "English":  "From the perspective of honesty, Bangladesh is a dangerous country.",
+        "standard bangla":  "সততার দৃষ্টিকোণ থেকে বাংলাদেশ একটি সাংঘাতিক দেশ।",
+        "marma":  "",
+        "chakma":  "সততার দৃষ্টিকোনুট্টুন বাংলাদেজ এক্কান বেজ গম দেশ।"
+    },
+    {
+        "English":  "Bangladesh is the fourth largest Muslim country in the world.",
+        "standard bangla":  "বাংলাদেশ বিশ্বের চতুর্থ বৃহত্তম মুসলিম দেশ।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ অলদে গোদা দুনিয়ে আনত চের নাম্বার দাঙড় মুস্লিম দেশ"
+    },
+    {
+        "English":  "Bangladesh is a multilingual social bridge.",
+        "standard bangla":  "বাংলাদেশে বহুভাষিক একটি সামাজিক ব্রিজ।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত বালক্কানি ভাষার সামাজিক সেতু আগে"
+    },
+    {
+        "English":  "Mobile phone usage in Bangladesh is increasing at the fastest rate.",
+        "standard bangla":  "বাংলাদেশের মোবাইল ফোন ব্যবহার হচ্ছে দ্রুততম মাত্রায় বাড়তি হচ্ছে।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত মোবাইল ফোনের ব্যবআর আর বেজ জাদি আরে বাড়ি যার"
+    },
+    {
+        "English":  "Bangladesh\u0027s culture is a liberal advocate for the rights of language and the Liberation War.",
+        "standard bangla":  "বাংলাদেশের সংস্কৃতি ভাষার ও মুক্তিযুদ্ধের অধিকারে উদার হোকারী।",
+        "marma":  "",
+        "chakma":  ""
+    },
+    {
+        "English":  "Bangladesh is a land of prosperity.",
+        "standard bangla":  "বাংলাদেশ একটি ভূমি যাতে সমৃদ্ধি",
+        "marma":  "",
+        "chakma":  ""
+    },
+    {
+        "English":  "Bangladesh is a circular trading country.",
+        "standard bangla":  "বাংলাদেশ একটি সার্কুলার বাণিজ্যিক দেশ।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ ইজ্ঞু সার্কুলার বানিজ্যিক দেজ"
+    },
+    {
+        "English":  "Bangladesh has improved its primary education.",
+        "standard bangla":  "বাংলাদেশ উন্নত তার প্রাথমিক শিক্ষাসাধানে",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ আন উন্নত অলদে প্রাথমিক শিক্ষা আনর হারনে"
+    },
+    {
+        "English":  "Bangladesh is a country of heroic liberation war.",
+        "standard bangla":  "বাংলাদেশ একটি বীর মুক্তিযুদ্ধ দেশ।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ এক্কান বীরর মুক্তিযুদ্ধের দেজ"
+    },
+    {
+        "English":  "Bangladesh enriches religious literature with various special religious sciences.",
+        "standard bangla":  "বাংলাদেশ বিভিন্ন বিশেষ ধর্মবিদ্যায়কে ধার্মিক সাহিত্য সমৃদ্ধ করে।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ আন বিভিন্ন ধর্ম বিদ্যে আনোর ইজ্ঞু ধার্মিক সাহিত্য সমৃদ্ধি গড়ে"
+    },
+    {
+        "English":  "Education in Bangladesh is generally developing.",
+        "standard bangla":  "বাংলাদেশে শিক্ষা সাধারণভাবে উন্নত হচ্ছে।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত শিক্ষা আন স্বাভাবিকভাবে উন্নতি গড়ের"
+    },
+    {
+        "English":  "Bangladesh is a country of the largest rainfall.",
+        "standard bangla":  "বাংলাদেশ একটি বৃহত্তম বৃষ্টির দেশ।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ এক্কান বেগ দাঙর ঝড়র দেজ"
+    },
+    {
+        "English":  "Bangladesh has many endangered fish species.",
+        "standard bangla":  "বাংলাদেশে অনেক বিপন্ন মাছের প্রজাতি আছে।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ বালক্কানি প্রজাতির মাছ আগে"
+    },
+    {
+        "English":  "Bangladesh has senior teachers and teachers who provide more valuable education.",
+        "standard bangla":  "বাংলাদেশে প্রবীণ শিক্ষক ও শিক্ষিকারা অধিক মূল্যবান শিক্ষা প্রদান করছে",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত বুড়ো মাস্টর আর মাস্টারি উনরে বেজ মুল্যবান বিদ্যে দান গড়ন"
+    },
+    {
+        "English":  "Sonar Bangla is the national anthem of the country in Bangladesh.",
+        "standard bangla":  "বাংলাদেশে সোনার বাংলা হল দেশের জাতীয় সঙ্গীত।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত সোনার বাংলা অলদে জাতীয় সঙ্গীত"
+    },
+    {
+        "English":  "Bangladesh needs the largest rice technology.",
+        "standard bangla":  "বাংলাদেশ হিসেবে বৃহত্তম রাইস প্রযুক্তি প্রয়োজন।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ ইজেবে বেগ দাঙর রাইস প্রজুক্তি দরকার"
+    },
+    {
+        "English":  "Bangladesh has wind-driven agriculture as an advanced farming method.",
+        "standard bangla":  "বাংলাদেশে বাতাসে চলা কৃষি একটি উন্নত চাষা পদ্ধতি।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত বুয়েরে ঢুলিবার কৃষি আন ইজ্ঞু উন্নত চাজো পদ্ধতি"
+    },
+    {
+        "English":  "Bangladesh is going to increase in secondary education.",
+        "standard bangla":  "বাংলাদেশে মাধ্যমিক শিক্ষা বৃদ্ধি হতে চলেছে।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত মাধ্যমিক শিক্ষা আন বাডের"
+    },
+    {
+        "English":  "Bangladesh has various religious pujas.",
+        "standard bangla":  "বাংলাদেশে বিভিন্ন ধর্মানুযায়ী পুজো পালন হয়।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত বিভিন্ন ধর্ম অনুসারে পুজো পালানা অয়"
+    },
+    {
+        "English":  "Bangladesh is a country of the largest rubber production.",
+        "standard bangla":  "বাংলাদেশ একটি বৃহত্তম রবার তৈরি দেশ।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজ এক্কান দাঙর রবার তৈরি গুরিবার দেজ"
+    },
+    {
+        "English":  "Bangladesh is further developing through education technology.",
+        "standard bangla":  "বাংলাদেশে শিক্ষা প্রযুক্তি দ্বারা আরও উন্নত হচ্ছে।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত বিদ্যে প্রযুক্তির মাধ্যমে আরো বেজ উন্নতি গড়ের"
+    },
+    {
+        "English":  "Bangladesh has a law-centered justice system.",
+        "standard bangla":  "বাংলাদেশে একটি আইনকেন্দ্রিত ন্যায় প্রণালী রয়েছে।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত ইজ্ঞু আইন আনোরে কেন্দ্র গুড়িনেয় এক্কান প্রথা চালু আগে"
+    },
+    {
+        "English":  "Bangladesh is a popular breed of the golden jubilee in Bangladesh.",
+        "standard bangla":  "বাংলাদেশে সোনালী জুবিন গণপ্রজাতি।",
+        "marma":  "",
+        "chakma":  ""
+    },
+    {
+        "English":  "Bangladesh Television is the most popular channel for the promotion of arts and culture in Bangladesh.",
+        "standard bangla":  "বাংলাদেশে কলা ও সাংস্কৃতিক প্রসারে সবচেয়ে জনপ্রিয় চ্যানেল বাংলাদেশ টেলিভিশন।",
+        "marma":  "",
+        "chakma":  "বাংলাদেজত শিল্প সংস্কৃতির লাই ইজ্ঞু বেক্কুনের প্রিয়ো চ্যানেল অলদে বাংলাদেশ টেলিভিশন "
+    },
+    {
+        "English":  "Universities are places of higher education.",
+        "standard bangla":  "বিশ্ববিদ্যালয় হলো একটি উচ্চ শিক্ষা প্রদানকারী স্থান।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয় অলদে এক্কান উচ্চ বিদ্দ্যে প্রদান গুরিবার জাগা"
+    },
+    {
+        "English":  "Students at the university receive their education in various courses.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীরা বিভিন্ন পাঠ্যক্রমে নিজেদের শিক্ষা প্রাপ্ত করে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত পুড়িয়ে পো-জি উনোরে বিভিন্ন পাঠ্যক্রমত বিদ্দ্যে দি ঠাই"
+    },
+    {
+        "English":  "The university is a pioneer in the expansion of education.",
+        "standard bangla":  "বিশ্ববিদ্যালয় শিক্ষার প্রসারণে অগ্রণী।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয় অন বিদ্যো প্রসার গুড়িবাত্বাই বেজ ভুমিকা পালে পায়"
+    },
+    {
+        "English":  "Teachers at the university teach students.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে শিক্ষক-শিক্ষিকা শিক্ষার্থীদের প্রতি শিক্ষাদান দেয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত মাস্টর মাস্টারি উন পুড়িয়ে পো জি উনরে বিদ্যো দান গুড়ি ঠান"
+    },
+    {
+        "English":  "Higher education is provided at the university than at other educational institutions.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে অন্যান্য শিক্ষাপ্রতিষ্ঠানের চেয়ে উচ্চতর শিক্ষা প্রদান হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত অন্যান্য বেগ পুড়িবার জাগা উন্নতুন বেজ বিদ্যো দান গুড়ি ঠাই"
+    },
+    {
+        "English":  "Campus life at the university can be very ideal.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ক্যাম্পাস জীবন অনেকটাই আদর্শ হতে পারে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত ক্যাম্পাসও জীংগানি আন দোল ওই পারে"
+    },
+    {
+        "English":  "Different subjects are studied at the university to gain specialization.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিশেষজ্ঞতা অর্জন করার জন্য বিভিন্ন বিষয়ে পড়া হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত বিশেষ রকমের বিদ্যে অরজন গুড়িবার লাই বিভিন্ন ধরনের বিদ্যে পড়ানা অয়"
+    },
+    {
+        "English":  "Special education is provided at the university for students.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীদের জন্য বিশেষ শিক্ষা প্রদান করা হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালত পুড়িয়ে পো-জী উনোর লাই বিশেষ রকমের বিদ্যে দান গড়ানো অয়"
+    },
+    {
+        "English":  "There are various cultural and sports activities at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিভিন্ন সাংস্কৃতিক ও খেলাধুলার কর্মক্ষেত্র রয়েছে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত বালক্কানি সাংস্কৃতিক ও হেলা ধুলো গুরিবার লাই যাগা আগে"
+    },
+    {
+        "English":  "Many teachers at the university may have more foreigners.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে অনেক বিশ্ববিদ্যালয়ে শিক্ষক-শিক্ষিকা অধিক বিদেশী থাকতে পারে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত বালক্কানি বিদেজর মাস্টর-মাস্টারি থে পাড়ন"
+    },
+    {
+        "English":  "Diversity is maintained among students at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে শিক্ষার্থীদের মধ্যে বৈচিত্র্য বজায় রাখা হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট পুড়িয়ে পো জী উনুর মধ্যে বৈচিত্র থে পারে"
+    },
+    {
+        "English":  "There are various clubs and communities at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিভিন্ন ক্লাব ও সম্প্রদায় রয়েছে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত বালক্কানি ক্লাব আর সম্প্রদায় থে পাড়ে"
+    },
+    {
+        "English":  "Preparation is required for admission to the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ভর্তি হওয়ার জন্য প্রস্তুতি করতে হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত পুড়িবার গেলে আগ প্রস্তুতি লো পড়ে"
+    },
+    {
+        "English":  "Students at the university easily make new friends.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীরা সহজেই নতুন বন্ধু পাতে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ত হুব সহজে পুড়িয়ে পো জী উন সমাজ্জি বানে পাড়ন"
+    },
+    {
+        "English":  "Various festivals and events are organized at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিভিন্ন ফেস্টিভ্যাল এবং ইভেন্ট আয়োজন করা হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয় বালক্কানি ফেস্টিবল আন ইভেন্ট পালানো অয়"
+    },
+    {
+        "English":  "It takes a lot of time to travel to the university campus.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ক্যাম্পাসে ভ্রমণ করতে হলে অনেক সময় প্রয়োজন।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়র ক্যাম্পাসঅট বেড়েবার গেলে বালক্কন সময় লাগে"
+    },
+    {
+        "English":  "Various activities can be held on the university campus.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ক্যাম্পাসে বিভিন্ন কার্যক্রম অনুষ্ঠিত হতে পারে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয় ক্যাম্পাজট বালক্কানি কার্যক্রম ওয় পাড়ে"
+    },
+    {
+        "English":  "Various technologies are used at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিভিন্ন প্রযুক্তি ব্যবহার হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট বালক্কানি প্রযুক্তি ব্যবহার অয়"
+    },
+    {
+        "English":  "Many students at the university learn language technology.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে অনেক ছাত্র-ছাত্রীরা ভাষা প্রযুক্তি শেখে থাকে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট বালুক্কুন পুড়িয়ি পো-জ্বি উন ভাষা প্রযুক্তি শিগি ঠান"
+    },
+    {
+        "English":  "The university offers courses in different languages.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিভিন্ন ভাষায় কোর্স প্রদান করা হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়েট বালক্কানি ভাষা শিগিবার কোর্স দি ঠাই"
+    },
+    {
+        "English":  "The university invites students from different countries.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিভিন্ন দেশের ছাত্র-ছাত্রীদের আমন্ত্রণ দেওয়া হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয় বালক্কানি দেজর পুড়িয়ে পো জী উনোরে এবার লাই দাগানো অয়"
+    },
+    {
+        "English":  "The university has many different campuses.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে অনেক বিভিন্ন ক্যাম্পাস আছে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট বালক্কানি ক্যাম্পাস আগে"
+    },
+    {
+        "English":  "The university has various necessary facilities for students.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীদের জন্য বিভিন্ন আবশ্যক উপকরণ রয়েছে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয় বালক্কানি পুড়িবার জিনিস আনি পুড়িয়ে পো জী উনোর লাই আগে"
+    },
+    {
+        "English":  "The university offers different degrees for students.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীদের জন্য বিভিন্ন উপাধি প্রদান করা হয়।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট পুড়িয়ে পো জী উনোর বালক্কানি উপাধি দেনা অয়"
+    },
+    {
+        "English":  "Different students can study law at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিভিন্ন ছাত্র-ছাত্রীরা আইন অধ্যয়ন করতে পারে",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট বালুক্কুন পুড়িয়ে পো জী উনোরে আইনের বিদ্যে দেনা অয়"
+    },
+    {
+        "English":  "Students can have fun in campus life at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীদের ক্যাম্পাস জীবনে রমনা হতে পারে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট পুড়িয়ে পো জী উনোর ক্যাম্পাস জীবন রমনা গুড়ি পারে"
+    },
+    {
+        "English":  "There are libraries in different campuses of the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিভিন্ন ক্যাম্পাসে লাইব্রেরি রয়েছে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট বিভিন্ন ক্যাম্পাস্ট বিদ্যে শিগিবার ঘর আগে"
+    },
+    {
+        "English":  "Various associations and events are organized for students at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীদের জন্য বিভিন্ন সংঘ ও ইভেন্ট আয়োজন করা হয়",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট পুড়িয়ে পো জী উনোর লাই বালক্কানি সংঘ আর ইভেন্ট আয়োজন গড়ানো ওয়"
+    },
+    {
+        "English":  "A course is selected for admission to the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ভর্তি হওয়ার জন্য একটি কোর্স সিলেক্ট করা হয়",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট ভর্তি অবার লাই ইজ্ঞু কোর্স সিলেক্ট গড়ানা অয়"
+    },
+    {
+        "English":  "There may be different seats for students at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে শিক্ষার্থীদের জন্য বিভিন্ন আসনের সৌন্দর্য থাকতে পারে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট পুড়িয়ে পো জী উনোর লাই বালক্কানি আস্নর দোল আন থে পারে"
+    },
+    {
+        "English":  "There are various materials and trial materials for students at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীদের জন্য বিভিন্ন উপকরণ এবং বিচার উপকরণ রয়েছে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট পুড়িয়ে পো জী উনোর লাই বালক্কান উপকরণ আর যানবাহন আগে।"
+    },
+    {
+        "English":  "There are various materials and vehicles for students at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীদের জন্য বিভিন্ন উপকরণ ও যানবাহন রয়েছে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট পুড়িয়ে পো জী উনোর লাই বালক্কানি উপকরন আর বিচার উপকরন বুয়ি"
+    },
+    {
+        "English":  "There are various pet holes for students at the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে ছাত্র-ছাত্রীদের জন্য বিভিন্ন পোষ্য হোল রয়েছে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট বালক্কানি পোষ্য হল আগে পুড়িয়ে পো জী উনোর লাই"
+    },
+    {
+        "English":  "Different khokars may be organized at different campuses of the university.",
+        "standard bangla":  "বিশ্ববিদ্যালয়ে বিভিন্ন ক্যাম্পাসে বিভিন্ন খোকার আয়োজন করা হতে পারে।",
+        "marma":  "",
+        "chakma":  "বিশ্ববিদ্যালয়ট বালক্কানি ক্যাম্পাসট বালক্কানি খোকার আয়োজন বুয়ি"
+    },
+    {
+        "English":  "Barisal division is located in the south of Bangladesh.",
+        "standard bangla":  "বরিশাল বিভাগটি বাংলাদেশের দক্ষিণে অবস্থিত।",
+        "marma":  "",
+        "chakma":  "বরিশাল বিভাগ আন বাংলাদেজত দক্ষিনে অবস্থিত "
+    },
+    {
+        "English":  "It is known for its natural beauty and many rivers.",
+        "standard bangla":  "এটি প্রাকৃতিক সৌন্দর্য এবং অনেকগুলি নদীর জন্য পরিচিত।",
+        "marma":  "",
+        "chakma":  "ইয়ান প্রাকৃতিক দোল অর বালক্কানি নদী লাই আ পরিচিত "
+    },
+    {
+        "English":  "The divisional headquarters is located in the city of Barisal.",
+        "standard bangla":  "বিভাগীয় মানক বরিশাল শহরে অবস্থিত।",
+        "marma":  "",
+        "chakma":  "বিভাগীয় মানক আন বরিশাল শহরট অবস্তিত"
+    },
+    {
+        "English":  "Kuakata, known as the \u0027daughter of the sea\u0027, is a famous tourist destination in Barisal.",
+        "standard bangla":  "কুয়াকাটা, যা \u0027সমুদ্রের কন্যা\u0027 হিসেবে পরিচিত, বরিশালে একটি প্রসিদ্ধ পর্যটন গন্তব্য।",
+        "marma":  "",
+        "chakma":  "কুয়াকাটা যিয়ান সমুদ্র কন্যা ইজেবে পরিচিত সিয়ান বরিশাল শহরট অবস্তিত"
+    },
+    {
+        "English":  "Patuakhali is famous for the beauty of Kuakata beach.",
+        "standard bangla":  "পটুয়াখালি বিখ্যাত কুয়াকাটা সৈকতের সৌন্দর্যের জন্য",
+        "marma":  "",
+        "chakma":  "পটুয়াখালী আন কুয়াকাটা সৈকতের দোলর লাই বিখ্যাত"
+    },
+    {
+        "English":  "Bhola, the largest island in Bangladesh.",
+        "standard bangla":  "ভোলা, বাংলাদেশের সবচেয়ে বড় দ্বীপ,",
+        "marma":  "",
+        "chakma":  "ভোলা বাংলাদেজর বেগ দাঙর দ্বীপ"
+    },
+    {
+        "English":  "Jhalokathi is known for its cultural wealth.",
+        "standard bangla":  "ঝালকাঠি সাংস্কৃতিক ধনের জন্য পরিচিত",
+        "marma":  "",
+        "chakma":  "ঝালকাঠি আন সাংস্কৃতিক সম্পদের লাই পরিচিত"
+    },
+    {
+        "English":  "Pirojpur is famous for its historic Guava Fair.",
+        "standard bangla":  "পিরোজপুর ঐতিহাসিক পেয়ারা মেলার জন্য বিখ্যাত",
+        "marma":  "",
+        "chakma":  "পিরোজপুর আন ঐতিহাসিক পেয়ারা মেলার লাই বিখ্যাত "
+    },
+    {
+        "English":  "Welcome to our beautiful country.",
+        "standard bangla":  "আমাদের সুন্দর দেশে আপনাকে স্বাগতম।",
+        "marma":  "",
+        "chakma":  "আমা দোল দেজত তোমারে আমন্ত্রন জানাং"
+    },
+    {
+        "English":  "I will show you around the city.",
+        "standard bangla":  "আমি আপনাকে শহরের চারপাশে দেখাবো।",
+        "marma":  "",
+        "chakma":  "মুই তরে শহরর চের পাজট সেম্মি"
+    },
+    {
+        "English":  "What is the best time to visit?",
+        "standard bangla":  "সেরা সময়টি কি যাত্রা করার জন্য?",
+        "marma":  "",
+        "chakma":  "সেরা গম সময় আন হুবু বেড়েবার লাই?"
+    },
+    {
+        "English":  "Do you need a map?",
+        "standard bangla":  "আপনার কি ম্যাপ প্রয়োজন?",
+        "marma":  "",
+        "chakma":  "তর হি ম্যাপ লাগিবু?"
+    },
+    {
+        "English":  "This is a famous historical place.",
+        "standard bangla":  "এটি একটি বিখ্যাত ঐতিহাসিক স্থান।",
+        "marma":  "",
+        "chakma":  "ইয়ান এক্কান বিখ্যাত ঐতিহাসিক জাগা"
+    },
+    {
+        "English":  "Let\u0027s take a guided tour.",
+        "standard bangla":  "আসুন গাইডেড টুর নিয়ে যাই।",
+        "marma":  "",
+        "chakma":  "আই গাইডেড টুর লনেই যেয়?"
+    },
+    {
+        "English":  "Don\u0027t forget to take pictures.",
+        "standard bangla":  "ছবি তুলতে ভুলবেন না।",
+        "marma":  "",
+        "chakma":  "ছুবি টুলিবার লো ভুলিজ। "
+    },
+    {
+        "English":  "Let\u0027s go to the local market.",
+        "standard bangla":  "আসুন স্থানীয় বাজারে যাই।",
+        "marma":  "",
+        "chakma":  "আই স্থানীয় বাজারত যেই"
+    },
+    {
+        "English":  "Are there any special events going on?",
+        "standard bangla":  "কোন বিশেষ ঘটনা ঘটছে?",
+        "marma":  "",
+        "chakma":  "হনো বিশেষ ঘটনাকল হি ঘুট্টি"
+    },
+    {
+        "English":  "Try the local food.",
+        "standard bangla":  "স্থানীয় খাবার চেষ্টা করুন।",
+        "marma":  "",
+        "chakma":  "স্থানীয় হানা চেষ্টা গুড়ি সা"
+    },
+    {
+        "English":  "Can you recommend a good restaurant?",
+        "standard bangla":  "আপনি কি একটি ভালো রেস্তোরাঁ সুপারিশ করতে পারবেন?",
+        "marma":  "",
+        "chakma":  "তুই হি গম রেস্তোরাঁ সুপারিশ গুরি পাড়িবি"
+    },
+    {
+        "English":  "Let\u0027s rent a car and travel around the country.",
+        "standard bangla":  "আসুন একটি গাড়ি ভাড়া করে দেশের চারপাশে ভ্রমণ করি।",
+        "marma":  "",
+        "chakma":  "আই ইজ্ঞু গাড়ি ভাড়া গুড়িনেই দেজর চেরদিকট বেড়েয়"
+    },
+    {
+        "English":  "Let\u0027s go on a boat tour.",
+        "standard bangla":  "আসুন নৌকা টুরে যাই।",
+        "marma":  "",
+        "chakma":  "আয় নৌকা টুরট যেয়"
+    },
+    {
+        "English":  "This is the main square of the city.",
+        "standard bangla":  "এটি শহরের প্রধান চত্বর।",
+        "marma":  "",
+        "chakma":  "ইয়ান শহরের প্রধান চত্বর"
+    },
+    {
+        "English":  "Let\u0027s go to the seashore.",
+        "standard bangla":  "আসুন সমুদ্র তীরে যাই।",
+        "marma":  "",
+        "chakma":  "আয় সমুদ্র তীরত যেয়"
+    },
+    {
+        "English":  "How is the weather today?",
+        "standard bangla":  "আজ আবহাওয়া কেমন?",
+        "marma":  "",
+        "chakma":  "ইচ্ছি দেবা আন হিদিক্কিন?"
+    },
+    {
+        "English":  "Let\u0027s go to the old town.",
+        "standard bangla":  "আসুন পুরাতন শহরে যাই।",
+        "marma":  "",
+        "chakma":  "আই পুরোন শহরট যেয়"
+    },
+    {
+        "English":  "Let\u0027s go hiking in the mountains.",
+        "standard bangla":  "আসুন পাহাড়ে হাইকিং করি।",
+        "marma":  "",
+        "chakma":  "আই মুড়ো আনট হাইকিং গুরি"
+    },
+    {
+        "English":  "Have you tasted the local food?",
+        "standard bangla":  "আপনি কি স্থানীয় খাবারের আস্বাদন করেছেন?",
+        "marma":  "",
+        "chakma":  "তুই হি স্থানীয় হাবার আনিত আস্বাদন গুড়িবি"
+    },
+    {
+        "English":  "Let\u0027s go for a night out in the city.",
+        "standard bangla":  "আসুন শহরে রাতে বেড়াই।",
+        "marma":  "",
+        "chakma":  "আই রেদো শহর আন বেড়েই"
+    },
+    {
+        "English":  "How much is the admission fee?",
+        "standard bangla":  "ভর্তি ফি কত?",
+        "marma":  "",
+        "chakma":  "ভর্তি ফি হদক?"
+    },
+    {
+        "English":  "Let\u0027s go to the Botanical Garden.",
+        "standard bangla":  "আসুন বোটানিকাল গার্ডেনে যাই।",
+        "marma":  "",
+        "chakma":  "আয় বোটানিকল গার্ডেনত যেয়"
+    },
+    {
+        "English":  "Let\u0027s see the art gallery.",
+        "standard bangla":  "আসুন শিল্প গ্যালারি দেখি।",
+        "marma":  "",
+        "chakma":  "আয় শিল্প গ্যালারি সেই"
+    },
+    {
+        "English":  "Are there any brochures on local attractions?",
+        "standard bangla":  "কোন স্থানীয় আকর্ষণ সম্মুখে কোন ব্রোশুর আছে?",
+        "marma":  "",
+        "chakma":  "হনো স্থানীয় আকর্ষন সম্মুখত হন ব্রোঞ্জর আগে"
+    },
+    {
+        "English":  "Let\u0027s go to the Science Museum.",
+        "standard bangla":  "আসুন বিজ্ঞান জাদুঘর দেখতে যাই।",
+        "marma":  "",
+        "chakma":  "আই বিজ্ঞান যাদুগর সেবার যাই"
+    },
+    {
+        "English":  "Do you want to explore the city\u0027s nightlife?",
+        "standard bangla":  "আপনি কি শহরের নাইটলাইফ অনুসন্ধান করতে চান",
+        "marma":  "",
+        "chakma":  "তুই হি শহরর রেদো জীবন চেবার চাস"
+    },
+    {
+        "English":  "Have you booked a hotel for your stay?",
+        "standard bangla":  "আপনি কি আপনার থাকার জন্য হোটেল বুক করেছেন",
+        "marma":  "",
+        "chakma":  "তুই হি যেবার লাই তো হোটেল আন বুক গুচ্ছস"
+    },
+    {
+        "English":  "I don\u0027t speak very well.",
+        "standard bangla":  "আমি খুব ভাল কথা বলি না",
+        "marma":  "ঙা আকোং চ্গা মপ্র",
+        "chakma":  "মুই বেজ গমে দালে হোই নোয়ারঙ"
+    },
+    {
+        "English":  "Are we ready to go now?",
+        "standard bangla":  "আমরা কি এখন যেতে প্রস্তুত",
+        "marma":  "ঙো আগো লা ন্হেং হো ব্যালঃ",
+        "chakma":  "আমি হি যেবার লাই প্রস্তুত"
+    },
+    {
+        "English":  "Do you want to come?",
+        "standard bangla":  "তুমি কি আসতে চাও?",
+        "marma":  "নাং লেখ্যাংরে ল?",
+        "chakma":  "তুই হি এবার চাস?"
+    },
+    {
+        "English":  "Have you finished work?",
+        "standard bangla":  "তুমি কি কাজ শেষ করেছ?",
+        "marma":  "নাং মা অলু টুংগব্যায়াং?",
+        "chakma":  "তুই হি হাম আন ফুড়িয়োস?"
+    },
+    {
+        "English":  "If you have any ideas?",
+        "standard bangla":  "যদি আপনার কোন ধারণা আছে?",
+        "marma":  "",
+        "chakma":  "তর হি হন ধারনা আগে"
+    },
+    {
+        "English":  "Do you have any problems?",
+        "standard bangla":  "তোমার কি কোন সমস্যা আছে?",
+        "marma":  "",
+        "chakma":  "তর হি হন সমস্যা আগে?"
+    },
+    {
+        "English":  "Is the job still available?",
+        "standard bangla":  "চাকরি কি এখনও পাওয়া যায়?",
+        "marma":  "সাগ্রী আগু লে সৌ রারে ল?",
+        "chakma":  "চাগুরি হি এজ পা যায়?"
+    },
+    {
+        "English":  "Can I ask you a question?",
+        "standard bangla":  "আমি কি তোমাকে একটা প্রশ্ন করতে পারি?",
+        "marma":  "ঙা নাগকো টখও মিং ন্হেং হো ল?",
+        "chakma":  "মুই হি তরে এক্কান হদা বিজের গুরি পাড়িম"
+    },
+    {
+        "English":  "My father is in his room.",
+        "standard bangla":  "আমার বাবা তার রুমে আছেন",
+        "marma":  "ঙো অফা/ আফা/ বাবা নেংমা হিরে",
+        "chakma":  "ম বা মো রুমট আগে"
+    },
+    {
+        "English":  "Please speak more slowly.",
+        "standard bangla":  "অনুগ্রহ করে আরো ধীরে কথা বলুন",
+        "marma":  "এসেই চ্গা প্র",
+        "chakma":  "হুজুলি গুরি আবো আস্তে হদা হ"
+    },
+    {
+        "English":  "Please go to school.",
+        "standard bangla":  "অনুগ্রহ করে স্কুলে যান",
+        "marma":  "চা ক্যাং দু লালি",
+        "chakma":  "হুজুলি গুরি স্কুলট যা"
+    },
+    {
+        "English":  "Please give me your hand.",
+        "standard bangla":  "দয়া করে আমাকে আপনার হাত দিন",
+        "marma":  "কো আলাউগ তখ্যাগ পি",
+        "chakma":  "হুজুলি গুরি ত পট আন মরে দে"
+    },
+    {
+        "English":  "The house is very small.",
+        "standard bangla":  "বাড়িটা খুব ছোট",
+        "marma":  "ইং এরমা অফওয়াশে",
+        "chakma":  "ঘর আন বেজ চিকন"
+    },
+    {
+        "English":  "They are both in the room.",
+        "standard bangla":  "তারা দুজনেই রুমে আছে",
+        "marma":  "ইয়াশ্রু ন্হয়চঙং ত মা হিরে",
+        "chakma":  "তারা দুয়ো জন রুমট আগন"
+    },
+    {
+        "English":  "Where do you have pain?",
+        "standard bangla":  "তোমার কোথায় ব্যথা আছে?",
+        "marma":  "নাগ মা আডে নারেলে",
+        "chakma":  "তর হুদু পিরি আগে"
+    },
+    {
+        "English":  "You need to study hard.",
+        "standard bangla":  "আপনাকে কঠোর অধ্যয়ন করতে হবে",
+        "marma":  "",
+        "chakma":  "তরে বেজ গুড়ি পড়া পুড়িবু"
+    },
+    {
+        "English":  "Can you read this book?",
+        "standard bangla":  "আপনি এই বই পড়তে পারেন",
+        "marma":  "কো ই চা্উ ফেন্হেং মি",
+        "chakma":  "তুই এই বিদ্যা আন পুড়ি পারজ"
+    },
+    {
+        "English":  "You are a good teacher.",
+        "standard bangla":  "তুমি একজন ভালো শিক্ষক",
+        "marma":  "নাং তউ আকং ছ্রাসি",
+        "chakma":  "তুই ইজ্ঞু গম মাস্টর"
+    },
+    {
+        "English":  "Whose decision was final?",
+        "standard bangla":  "কার সিদ্ধান্ত চূড়ান্ত ছিল?",
+        "marma":  "আসু চ্গালা?",
+        "chakma":  "হা সিদ্ধান্ত আন চূড়ান্ত এল?"
+    },
+    {
+        "English":  "Thanks for the information.",
+        "standard bangla":  "তথ্যের জন্য ধন্যবাদ",
+        "marma":  "স্ডাং কিজু কিজুটাংরে",
+        "chakma":  "তথ্যের লাই সাধু"
+    },
+    {
+        "English":  "Thanks for the compliment.",
+        "standard bangla":  "প্রশংসার জন্য ধন্যবাদ",
+        "marma":  "ম্হ্রচা কিজু কিজুটাংরে",
+        "chakma":  "প্রশংসা গুরিবার লাই ধন্যবাদ"
+    },
+    {
+        "English":  "You are always complaining.",
+        "standard bangla":  "আপনি সবসময় অভিযোগ করছেন",
+        "marma":  "",
+        "chakma":  "তুই হি সবসময় অভিযোগ গড়স"
+    },
+    {
+        "English":  "Will you come tomorrow?",
+        "standard bangla":  "তুমি কি আগামীকাল আসবে?",
+        "marma":  "নাং ন্হাফ্রেং লেহো য়াং",
+        "chakma":  "তুই হি হিল্লি এবে?"
+    },
+    {
+        "English":  "Will you dance with me?",
+        "standard bangla":  "তুমি কি আমার সাথে নাচবে?",
+        "marma":  "নাং ঙালা কাহোল?",
+        "chakma":  "তুই হি ম লগে নাজিবি?"
+    },
+    {
+        "English":  "Why are you so tired today?",
+        "standard bangla":  "তুমি আজ এত ক্লান্ত কেন?",
+        "marma":  "নাং গ্নি আচাস্যা ন্গ্যবলে?",
+        "chakma":  "তুই ইচ্ছি বেজ দুর্বল হিত্তে?"
+    },
+    {
+        "English":  "Why were you late this morning?",
+        "standard bangla":  "তুমি আজ সকালে দেরি করলে কেন?",
+        "marma":  "নাং গ্নি খরুইকা ক্রাব আস্যা লেটেলে?",
+        "chakma":  "তুই ইচ্চি বিন্নি দেরি হিট্টে গড়লে?"
+    },
+    {
+        "English":  "Why didn\u0027t you come in?",
+        "standard bangla":  "তুমি ভিতরে আসো না কেন?",
+        "marma":  "নাং আথিদো আস্যা ম্ওয়ংলে?",
+        "chakma":  "তুই ভিদিরি হিট্টে নয়েজস?"
+    },
+    {
+        "English":  "Why did you leave?",
+        "standard bangla":  "তুমি কেন ছেড়ে দিলে",
+        "marma":  "নাং আস্যা ফ্রুল টিলে?",
+        "chakma":  "তুই হিট্টে ছাজ্জজ?"
+    },
+    {
+        "English":  "Why were you so angry?",
+        "standard bangla":  "তুমি এত রেগে গেলে কেন?",
+        "marma":  "নাং আস্যা মেং তাউরে লে?",
+        "chakma":  "তুই হিট্টে রাজ্ঞজ?"
+    },
+    {
+        "English":  "Why are you late?",
+        "standard bangla":  "তোমার দেরী হল কেন?",
+        "marma":  "নাং আস্যা ক্রাফালে?",
+        "chakma":  "তর হিট্টে দেরি অল?"
+    },
+    {
+        "English":  "Why are you drying your hair?",
+        "standard bangla":  "তুমি চুল শুকাচ্ছ কেন?",
+        "marma":  "নাং ছেংবাং আস্যা ল্হেংরে লে?",
+        "chakma":  "তুই হিট্টে চুল সুগোর?"
+    },
+    {
+        "English":  "Which team will win the game?",
+        "standard bangla":  "খেলা কোন দল জিতবে?",
+        "marma":  "খ্যলা আসু অংহো?",
+        "chakma":  "হেলা আনট হন দল জিদিবু?"
+    },
+    {
+        "English":  "Which is your favorite team?",
+        "standard bangla":  "আপনার প্রিয় দল কোনটি?",
+        "marma":  "নাগ সায়াচা আসু ব্রা্গলে?",
+        "chakma":  "ত প্রিয় দল হুবোন?"
+    },
+    {
+        "English":  "Which is the shortest route?",
+        "standard bangla":  "সবচেয়ে কাছের পথ কোনটি?",
+        "marma":  "আপা লেং যাচা লে?",
+        "chakma":  "বেগ হায়ো পথ হুবোন?"
+    },
+    {
+        "English":  "Which is more expensive?",
+        "standard bangla":  "কোনটি বেশি ব্যয়বহুল?",
+        "marma":  "যাচা আম্যা খা্গটেলে",
+        "chakma":  "হুবোন বেজ দাম?"
+    },
+    {
+        "English":  "Where do you want to go?",
+        "standard bangla":  "আপনি কোথায় যেতে চান?",
+        "marma":  "কো আদো লাখ্যাং রে লে?",
+        "chakma":  "তুই হুদু যেবাস চাস?"
+    },
+    {
+        "English":  "Did he come by bus or train?",
+        "standard bangla":  "সে কি বাসে এসেছে নাকি ট্রেনে?",
+        "marma":  "ইয়াউসু বাস মা ল ট্রন মা ল?",
+        "chakma":  "তে হি বাজট ইচ্ছি না ট্রেনট?"
+    },
+    {
+        "English":  "Did he go to see John?",
+        "standard bangla":  "সে কি জন দেখতে গিয়েছিল?",
+        "marma":  "",
+        "chakma":  "তে হি জন চেবার জিয়োন?"
+    },
+    {
+        "English":  "Did he propose to you?",
+        "standard bangla":  "সে কি তোমাকে প্রস্তাব করেছিল?",
+        "marma":  "",
+        "chakma":  "তে হি তরে প্রস্তাব দি?"
+    },
+    {
+        "English":  "Did he tell you what to do?",
+        "standard bangla":  "সে কি তোমাকে বলেছে কি করতে হবে?",
+        "marma":  "ই্য়াগসু প্ররিল না্গকো আচা প্যাংরা হোলে",
+        "chakma":  "তে হি তরে হুয়ি গুড়িবার?"
+    },
+    {
+        "English":  "Did you do it yourself?",
+        "standard bangla":  "আপনি কি নিজের থেকে এটা করেছেন?",
+        "marma":  "কো ইচা কোমাকো প্যাং চা য়াং?",
+        "chakma":  "তুই হি নিজোট্টুন ইয়ান গুচ্ছোজ?"
+    },
+    {
+        "English":  "Did you do your homework?",
+        "standard bangla":  "আপনি কি আপনার বাড়ির কাজ করেছেন?",
+        "marma":  "কো কোরো ইং আলু লুটেয়াং",
+        "chakma":  "তুই হি তোর গরে হাম আন গুচ্ছোস?"
+    },
+    {
+        "English":  "Did you drive him home last night?",
+        "standard bangla":  "তুমি কি গতকাল রাতে তাকে বাড়ি ড্রাইভ করেছিলে?",
+        "marma":  "",
+        "chakma":  "তুই হি তারে গত রেদট গাড়ি ড্রাইভ গুচ্ছোস ই"
+    },
+    {
+        "English":  "Did you understand me?",
+        "standard bangla":  "তুমি কি আমার কথা বুঝতে পেরেছ?",
+        "marma":  "নাং ঙা চাগা নালেরেল?",
+        "chakma":  "তুই হি মো হদা আন বুচ্ছোস?"
+    },
+    {
+        "English":  "Did you like the movie?",
+        "standard bangla":  "তুমি কি সিনেমাটি পছন্দ করেছ?",
+        "marma":  "নাং য়া বওয়ে আহ্লা ম্রাং ল টি ল?",
+        "chakma":  "তুই হি সিনেমা আন দোল পিয়োছ?"
+    },
+    {
+        "English":  "Do you live here?",
+        "standard bangla":  "তুমি কি এখানে থাকো?",
+        "marma":  "নাং ইংদেমা নিংরে য়াং?",
+        "chakma":  "তুই হি ইয়োট ঠাস?"
+    },
+    {
+        "English":  "Did you make it yourself?",
+        "standard bangla":  "তুমি কি এটা নিজে বানিয়েছ?",
+        "marma":  "নাং ইচা কোমাকো লোচা য়াং ",
+        "chakma":  "তুই হি ইয়ান নিজে বানিয়োচ?"
+    },
+    {
+        "English":  "Can you feel me?",
+        "standard bangla":  "তুমি কি আমাকে অনুভব করছো?",
+        "marma":  "নাং ঙাগো তুইরে য়াং?",
+        "chakma":  "তুই হি মরে অনুভব গুচ্ছস?"
+    },
+    {
+        "English":  "Did you see anyone there?",
+        "standard bangla":  "আপনি সেখানে কাউকে দেখেছেন?",
+        "marma":  "কো য়াদেমা তয়্গম্সুগো ম্রাংতে ল?",
+        "chakma":  "তুই হি সিউট হাওরে দিক্কোস?"
+    },
+    {
+        "English":  "Did you talk at all?",
+        "standard bangla":  "আপনি কি আদৌ কথা বলেছেন",
+        "marma":  "কো চ্গা ম্প্র সি য়াং?",
+        "chakma":  "তুই হি আসলে হুয়োচ?"
+    },
+    {
+        "English":  "Did you study yourself?",
+        "standard bangla":  "তুমি কি নিজে অধ্যয়ন করেছ?",
+        "marma":  "",
+        "chakma":  "তুই হি নিজে পুজোস?"
+    },
+    {
+        "English":  "Did you take a shower?",
+        "standard bangla":  "তুমি কি গোসল করেছ?",
+        "marma":  "নাং রি খ্যুব্যা য়াং?",
+        "chakma":  "তুই হি গাট্টোস?"
+    },
+    {
+        "English":  "Have a good time.",
+        "standard bangla":  "একটি ভাল সময় আছে",
+        "marma":  "ট্খু্ক আকং আখ্যিং হিরে",
+        "chakma":  "ইজ্ঞু গম সময় আগে"
+    },
+    {
+        "English":  "Have a nice day.",
+        "standard bangla":  "আপনার দিনটি শুভ হোক",
+        "marma":  "কো রা্ক আকং ফ্রলি",
+        "chakma":  "তর দিনান দোল ওক"
+    },
+    {
+        "English":  "Have a nice time.",
+        "standard bangla":  "একটি সুন্দর সময় আছে",
+        "marma":  "ট্খু্ক আহ্লা আখ্যিং হিরে",
+        "chakma":  "ইজ্ঞু দোল সময় আগে"
+    },
+    {
+        "English":  "Have a nice trip.",
+        "standard bangla":  "আপনার যাত্রা শুভ হোক",
+        "marma":  "কো রা্ক আকং ফ্রলি ",
+        "chakma":  "ত যাত্রা আন দোল ওক"
+    },
+    {
+        "English":  "Have a wonderful vacation.",
+        "standard bangla":  "একটা চমৎকার অবকাশ যাপন করো",
+        "marma":  "",
+        "chakma":  "ইজ্ঞু চমৎকার ভাব যাগন গড়"
+    },
+    {
+        "English":  "Have fun this summer!",
+        "standard bangla":  "এই গ্রীষ্মে মজা করুন!",
+        "marma":  "ই পুখ্যিংমা প্য হো।",
+        "chakma":  "এই গ্রীষ্মট মজা গড়"
+    },
+    {
+        "English":  "Have you ever seen a whale?",
+        "standard bangla":  "আপনি কি কখনও একটি তিমি দেখেছেন?",
+        "marma":  "কো তিমি ম্রাং ব্যা ল?",
+        "chakma":  "তুই হি হন্দিন তিমি দিক্কোস?"
+    },
+    {
+        "English":  "Have you finished dressing?",
+        "standard bangla":  "তুমি কি ড্রেসিং শেষ করেছ?",
+        "marma":  "নাং অওয়ে ওয়েব্যল",
+        "chakma":  "তুই হি ড্রেসিং শেষ গুচ্ছোস?"
+    },
+    {
+        "English":  "His advice didn\u0027t help.",
+        "standard bangla":  "তার পরামর্শ সাহায্য করেনি",
+        "marma":  "য়াসু প্রচা আলু ম্লুলি",
+        "chakma":  "তা পরামর্শ আন সাহায্য নগড়ে"
+    },
+    {
+        "English":  "His brother is patient.",
+        "standard bangla":  "তার ভাই ধৈর্যশীল",
+        "marma":  "য়াসু আকোসি আ্মা সিখেং ন্হেং রে",
+        "chakma":  "তা বেইবু ধইর্যো আগে"
+    },
+    {
+        "English":  "His dream came true.",
+        "standard bangla":  "তার স্বপ্ন সত্যি হয়েছে",
+        "marma":  "য়াসু ইংমাউ আকং ফ্ররে",
+        "chakma":  "তা স্বপ্ন আন সত্য উয়ি"
+    },
+    {
+        "English":  "His family is very big.",
+        "standard bangla":  "তার পরিবার অনেক বড়",
+        "marma":  "য়াস্রো ইংসা এরমা আগ্রি",
+        "chakma":  "তা পরিবার আন বেজ দাঙর"
+    },
+    {
+        "English":  "His father looks healthy.",
+        "standard bangla":  "তার বাবা সুস্থ দেখাচ্ছে",
+        "marma":  "য়াসু আ্ফা ররেখে ম্রাং রে",
+        "chakma":  "তা বা রে সুস্থ দেগার"
+    },
+    {
+        "English":  "His horse jumped over the fence.",
+        "standard bangla":  "তার ঘোড়া বেড়ার উপর লাফিয়ে উঠল",
+        "marma":  "য়াসু ম্রাং য়াসু ছুই আথাউমা খুংব তাউরে",
+        "chakma":  "তা ঘোড়া আন বেড়া উরি লাফ দি"
+    },
+    {
+        "English":  "His house is very tall.",
+        "standard bangla":  "তার বাড়ি অনেক লম্বা",
+        "marma":  "য়াসু ইং এরমা আহ্রি",
+        "chakma":  "তা ঘর আন বেজ লাম্বা"
+    },
+    {
+        "English":  "His joy is evident on his face.",
+        "standard bangla":  "তার আনন্দ তার মুখে ফুটে উঠেছে",
+        "marma":  "য়াসু প্যচা য়াসু ম্যাকন্হামা ম্রাংরা রে ব্যা।",
+        "chakma":  "তা আনন্দ আন তা মুগোট ফুদি উঠি"
+    },
+    {
+        "English":  "His mother was strict.",
+        "standard bangla":  "তার মা কঠোর ছিল",
+        "marma":  "য়াসু অ্মি কক্রউমন্হেং",
+        "chakma":  "তাম্মা কঠোর এল"
+    },
+    {
+        "English":  "His new movie is disappointing.",
+        "standard bangla":  "তার নতুন সিনেমা হতাশাজনক",
+        "marma":  "",
+        "chakma":  "তা নুয়ো সিনেমা আন হতাশজনক"
+    },
+    {
+        "English":  "His new novel is worth reading.",
+        "standard bangla":  "তার নতুন উপন্যাস পড়ার যোগ্য",
+        "marma":  "",
+        "chakma":  "তা নুয়ো উপন্যাস পুড়িবার যোগ্য"
+    },
+    {
+        "English":  "His opinion was not accepted.",
+        "standard bangla":  "তার মতামত গ্রহণ করা হয়নি",
+        "marma":  "য়াসু চ্গা ম্নাথংলি",
+        "chakma":  "তা মতামত লনা নয়ই"
+    },
+    {
+        "English":  "His proposal was accepted in the meeting.",
+        "standard bangla":  "সভায় তার প্রস্তাব গৃহীত হয়",
+        "marma":  "মিটিং মা য়াসু চ্গা ফ্ররে",
+        "chakma":  "সভা আনত তা প্রস্তাব আন লো অয়"
+    },
+    {
+        "English":  "His room is twice as big as mine.",
+        "standard bangla":  "তার রুম আমার চেয়ে দ্বিগুণ বড়",
+        "marma":  "য়াসু ত ঙাচা থা ন্হপ্রেং সেংরে",
+        "chakma":  "তা রুম্মান মত্তুন দ্বিগুন দাঙর আগে"
+    },
+    {
+        "English":  "His shoes are red.",
+        "standard bangla":  "তার জুতা লাল",
+        "marma":  "য়াসু ফ্নেং র্রে",
+        "chakma":  "তা জুতা আন রাঙা"
+    },
+    {
+        "English":  "His wife is Indian.",
+        "standard bangla":  "তার স্ত্রী ভারতীয়",
+        "marma":  "য়াসু ম্যা খংড সংসা",
+        "chakma":  "তা মক্কু ভারতীয় "
+    },
+    {
+        "English":  "His wife is one of my friends.",
+        "standard bangla":  "তার স্ত্রী আমার বন্ধুদের একজন",
+        "marma":  "য়াসু ম্যা ঙা আফা্কসা",
+        "chakma":  "তা মক্কু মো সমাজ্জির একজন"
+    },
+    {
+        "English":  "His voice was soft.",
+        "standard bangla":  "তার কণ্ঠ নরম ছিল",
+        "marma":  "য়াসু আসেং ঙন্যে",
+        "chakma":  "তা হন্ঠ আন নরম এল"
+    },
+    {
+        "English":  "His face was still young.",
+        "standard bangla":  "তার মুখ তখনও তরুণ",
+        "marma":  "য়াসু ম্যাঙন্হা য়্খালে আ্ম",
+        "chakma":  "তা মু আন গাবুর"
+    },
+    {
+        "English":  "His eyes were on me.",
+        "standard bangla":  "তার দৃষ্টি আমার দিকে ছিল",
+        "marma":  "য়াসু ঙাগো ক্রিরি আমা",
+        "chakma":  "তা চোখকান মো ইদু এল"
+    },
+    {
+        "English":  "His smile was funny.",
+        "standard bangla":  "তার হাসি হাস্যকর ছিল",
+        "marma":  "য়াসু হা্কচা আ্মা রিখ্যং ফুওয়ে",
+        "chakma":  "তা আজি আন আজিবার এল"
+    },
+    {
+        "English":  "His smile was very beautiful.",
+        "standard bangla":  "তার হাসি খুব সুন্দর ছিল",
+        "marma":  "য়াসু রিচা আ্মা আহ্লা",
+        "chakma":  "তা আজি অনেক দোল এল"
+    },
+    {
+        "English":  "His voice was calm.",
+        "standard bangla":  "তার কণ্ঠ শান্ত ছিল",
+        "marma":  "য়াসু আসেং ঙন্যে হিলিরে",
+        "chakma":  "তা কন্ঠ আন শান্ত এল"
+    },
+    {
+        "English":  "I am really grateful.",
+        "standard bangla":  "আমি সত্যিই কৃতজ্ঞ",
+        "marma":  "",
+        "chakma":  "মুই আসলেই কৃতজ্ঞ"
+    },
+    {
+        "English":  "I am a vegetarian.",
+        "standard bangla":  "আমি একজন নিরামিষভোজী",
+        "marma":  "ঙা হাংম্রু মাচা",
+        "chakma":  "মুই ইজ্ঞু শাকাহারি"
+    },
+    {
+        "English":  "I am angry with him.",
+        "standard bangla":  "আমি তার সাথে রাগান্বিত",
+        "marma":  "ঙা য়াসু গো মেং তাউতে",
+        "chakma":  "মুই তার উরি রাগ"
+    },
+    {
+        "English":  "I am always busy.",
+        "standard bangla":  "আমি সব সময় ব্যস্ত থাকি",
+        "marma":  "ঙা খ্যাংখাফ্র অ্লুমা নিংরে ",
+        "chakma":  "মুই সবসময় ব্যস্ত ঠাঙ"
+    },
+    {
+        "English":  "I am busy right now.",
+        "standard bangla":  "আমি এই মুহূর্তে ব্যস্ত",
+        "marma":  "ঙা অ্গো অ্লুমা",
+        "chakma":  "মুই ইক্কুন ব্যস্ত আগঙ"
+    },
+    {
+        "English":  "I am busy with my homework.",
+        "standard bangla":  "আমি আমার বাড়ির কাজ নিয়ে ব্যস্ত",
+        "marma":  "ঙা ইংমা আলুমা অ্গো ",
+        "chakma":  "মুই মর ঘর হামত ব্যাস্ত"
+    },
+    {
+        "English":  "I am counting on you.",
+        "standard bangla":  "আমি তোমার উপর নির্ভর করছি",
+        "marma":  "ঙা না্গকোরা সিরিব্যা",
+        "chakma":  "মুই ত উরে নির্ভর"
+    },
+    {
+        "English":  "I am happy to see you.",
+        "standard bangla":  "তোমাকে দেখে খুসি হলাম",
+        "marma":  "না্ককো ক্রিব ঙা আ্মা হাউরে",
+        "chakma":  "তরে সেনেই হুজি উলুং"
+    },
+    {
+        "English":  "I am hungry.",
+        "standard bangla":  "আমি ক্ষুধার্ত",
+        "marma":  "ঙা মইপঃ",
+        "chakma":  "মুই হুদার্ত"
+    },
+    {
+        "English":  "I am looking for a job.",
+        "standard bangla":  "আমি একটি চাকরি খুঁজছি",
+        "marma":  "ঙা ত্খূ অ্লূ হ্রারে",
+        "chakma":  "মুই ইজ্ঞু চাগুরি টোগাঙর"
+    },
+    {
+        "English":  "I am looking for a room.",
+        "standard bangla":  "আমি একটি রুম খুঁজছি",
+        "marma":  "ঙা ত ত্দ হ্রারে",
+        "chakma":  "মুই ইজ্ঞু রুম টোগাঙর"
+    },
+    {
+        "English":  "I am not a doctor.",
+        "standard bangla":  "আমি একজন ডাক্তার নই",
+        "marma":  "ঙা ডা্কত ম্হক",
+        "chakma":  "মুই ইজ্ঞু ডক্টর নয়।"
+    },
+    {
+        "English":  "I am ready to start.",
+        "standard bangla":  "আমি শুরু করতে প্রস্তুত",
+        "marma":  "ঙা চা ন্হেং রেব্যা",
+        "chakma":  "মুই শুরু গুরিবার প্রস্তুত"
+    },
+    {
+        "English":  "I am satisfied with everything.",
+        "standard bangla":  "আমি সবকিছুতে সন্তুষ্ট",
+        "marma":  "",
+        "chakma":  "মুই বেক্কুনট সন্তুষ্ট "
+    },
+    {
+        "English":  "I am saving money.",
+        "standard bangla":  "আমি টাকা সঞ্চয় করছি",
+        "marma":  "ঙা তেংগা খেংরে",
+        "chakma":  "মুই টেঙা সঞ্চয় গরনঙর "
+    },
+    {
+        "English":  "I am very proud of my mother.",
+        "standard bangla":  "আমি আমার মাকে নিয়ে খুব গর্বিত",
+        "marma":  "ঙা ঙো দ দ গো য়ুব আ্মা প্যরে",
+        "chakma":  "মুই ম মারে লোই গর্বিত"
+    },
+    {
+        "English":  "I am taller than you.",
+        "standard bangla":  "আমি আপনার চাইতে লম্বা",
+        "marma":  "ঙা কোস্থা হ্রিরে",
+        "chakma":  "মুই তট্টুন লাম্বা"
+    },
+    {
+        "English":  "I am trying to sleep.",
+        "standard bangla":  "আমি ঘুমানোর চেষ্টা করছি",
+        "marma":  "ঙা ওইম্কেংরে",
+        "chakma":  "মুই ঘুম যেবার চেষ্টা গরঙর"
+    }
+]
