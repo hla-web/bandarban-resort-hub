@@ -59,7 +59,14 @@ export default function Checkout({ resort, user, initialDates, guests, onSuccess
         <label>Check-in<input type="date" value={dates.checkIn} min={dateAfter(0)} required onChange={event => setDates({ ...dates, checkIn: event.target.value })} /></label>
         <label>Check-out<input type="date" value={dates.checkOut} min={dates.checkIn} required onChange={event => setDates({ ...dates, checkOut: event.target.value })} /></label>
       </div>
-      <label>Room type<select value={roomId} onChange={event => setRoomId(event.target.value)} required><option value="" disabled>Select a room</option>{rooms.map(item => <option key={item.id} value={item.id} disabled={item.available === 0}>{item.name} · {money(item.price)} / night · {item.available} available · up to {item.capacity} guests</option>)}</select></label>
+      <fieldset className="checkout-room-options">
+        <legend>Choose your room</legend>
+        {rooms.length === 0 ? <p className="muted">Room options will appear when availability loads.</p> : rooms.map(item => <label key={item.id} className={roomId === item.id ? 'selected' : ''}>
+          <input type="radio" name="roomId" value={item.id} checked={roomId === item.id} disabled={item.available === 0} onChange={() => setRoomId(item.id)} required />
+          <span><strong>{item.name}</strong><small>{item.capacity} guests · {item.available} available</small></span>
+          <b>{money(item.price)}<small> / night</small></b>
+        </label>)}
+      </fieldset>
       <div className="form-grid">
         <label>Guests<input type="number" min={1} max={40} value={guestCount} onChange={event => setGuestCount(Number(event.target.value))} required /></label>
         <label>Rooms<input type="number" min={1} max={10} value={count} onChange={event => setCount(Number(event.target.value))} required /></label>
