@@ -18,12 +18,13 @@ type MapPlace = {
   precision: "approximate" | "verified";
   nearby: string[];
   detail?: string;
+  visitorStatus?: "open" | "closed" | "unknown";
   listing?: Resort;
   exact?: boolean;
 };
 type MapGuidance = { coverage: string; travel: string; imageNote: string; representativeImageTopics: string[] };
 
-function popupContent(place: MapPlace, kind: "resort" | "attraction", onSelect: (resort: Resort) => void) {
+function popupContent(place: MapPlace, kind: "resort" | "attraction", onSelect: (resort: Resort) => void, availability: Record<string, { availableRooms: number; totalRooms: number }>) {
   const content = document.createElement("div");
   content.className = "bandarban-map-popup";
   const title = document.createElement("strong");
@@ -33,6 +34,11 @@ function popupContent(place: MapPlace, kind: "resort" | "attraction", onSelect: 
   const note = document.createElement("small");
   note.textContent = place.exact || place.precision === "verified" ? "Location coordinates verified or supplied by the resort manager." : "Approximate area pin · confirm the exact location before travel.";
   content.append(title, area, note);
+  if (kind === "attraction") {
+    const status = document.createElement("small");
+    status.textContent = place.visitorStatus === "open" ? "Demo status: Open" : place.visitorStatus === "closed" ? "Demo status: Closed" : "Demo status: Not confirmed";
+    content.append(status);
+  }
   if (place.nearby?.length) {
     const heading = document.createElement("b");
     heading.textContent = "Nearby / same travel corridor";
@@ -55,6 +61,10 @@ function popupContent(place: MapPlace, kind: "resort" | "attraction", onSelect: 
     content.append(type);
   }
   if (place.listing) {
+    const availabilityNote = document.createElement("small");
+    const rooms = availability[place.listing.id];
+    availabilityNote.textContent = rooms ? rooms.availableRooms ? `${rooms.availableRooms} rooms available for selected dates.` : "Fully booked for selected dates." : "Date availability is not loaded.";
+    content.append(availabilityNote);
     const button = document.createElement("button");
     button.className = "bandarban-map-open-stay";
     button.type = "button";
@@ -72,14 +82,16 @@ function popupContent(place: MapPlace, kind: "resort" | "attraction", onSelect: 
   return content;
 }
 
-export default function BandarbanMap({ listings, onSelect }: { listings: Resort[]; onSelect: (resort: Resort) => void }) {
+export default function BandarbanMap({ listings, onSelect, availability }: { listings: Resort[]; onSelect: (resort: Resort) => void; availability: Record<string, { availableRooms: number; totalRooms: number }> }) {
   const host = useRef<HTMLDivElement>(null);
   const onSelectRef = useRef(onSelect);
+  const availabilityRef = useRef(availability);
   const savedView = useRef<{ center: [number, number]; zoom: number } | null>(null);
   const [mapError, setMapError] = useState(false);
   const [guidePlaces, setGuidePlaces] = useState<MapPlace[]>(fallbackMapPlaces as unknown as MapPlace[]);
   const [guidance, setGuidance] = useState<MapGuidance>(fallbackMapGuidance as unknown as MapGuidance);
   onSelectRef.current = onSelect;
+  availabilityRef.current = availability;
   useEffect(() => {
     let active = true;
     api<{ places: MapPlace[]; guidance: MapGuidance }>("/map/places").then((result) => {
@@ -125,7 +137,7 @@ export default function BandarbanMap({ listings, onSelect }: { listings: Resort[
             iconAnchor: [17, 17],
           });
           new Marker([place.latitude, place.longitude], { icon, title: `${place.name} — ${place.area}` })
-            .bindPopup(popupContent(place, kind, (resort) => onSelectRef.current(resort)), { maxWidth: 310 })
+            .bindPopup(() => popupContent(place, kind, (resort) => onSelectRef.current(resort), availabilityRef.current), { maxWidth: 310 })
             .addTo(map!);
         });
       };

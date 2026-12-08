@@ -30,6 +30,6 @@ export function refundAmount(advance: number) {
 }
 export type Booking = {
   id: string; resortId: string; room: string; checkIn: string; checkOut: string; guests: number;
-  rooms: number; name: string; total: number; advance: number; status: "Reserved" | "Requested" | "Confirmed" | "Declined" | "Cancelled";
+  rooms: number; name: string; total: number; advance: number; paymentMethod?: string; status: "Reserved" | "Requested" | "Confirmed" | "Declined" | "Cancelled";
   createdAt: string;
 };

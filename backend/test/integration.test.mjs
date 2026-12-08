@@ -28,7 +28,7 @@ test('connected admin, hotel, and customer workflow',async t=>{
     const health=await anonymous('/health');assert.deepEqual(health.body,{status:'ok',demoMode:true,database:'sqlite'});
   });
   const roomInput={name:'Sunrise Family Suite',type:'Suite',description:'A balcony, fresh mountain air, and room for everyone.',price:3600,capacity:4,inventory:3,enabled:true,image:'/images/room.jpg',amenities:['Wi-Fi','Balcony','Breakfast']};
-  const bookingInput={resortId:'meghla',roomId:'',checkIn:'2099-01-10',checkOut:'2099-01-12',rooms:2,guests:5,name:'Test Traveler',phone:'+8801700000000',acceptPolicy:true,paymentMethod:'demo'};
+  const bookingInput={resortId:'meghla',roomId:'',checkIn:'2099-01-10',checkOut:'2099-01-12',rooms:2,guests:5,name:'Test Traveler',phone:'+8801700000000',acceptPolicy:true,paymentMethod:'bkash'};
   await t.test('only admin can create hotel credentials and public registration cannot choose a role',async()=>{
     assert.equal((await anonymous('/manage/overview')).status,401);
     assert.equal((await admin('/auth/login','POST',{email:'admin@bandarban.demo',password:'Bandarban123!'})).status,200);
@@ -45,7 +45,8 @@ test('connected admin, hotel, and customer workflow',async t=>{
     const created=await admin('/manage/map-places','POST',{kind:'attraction',name:'Test Viewpoint',area:'Bandarban Sadar',latitude:22.1234,longitude:92.2345,precision:'verified',nearby:['Town panorama'],detail:'Map management test.'});
     assert.equal(created.status,201);const placeId=created.body.place.id;
     assert.equal((await owner('/manage/map-places')).status,403);assert.equal((await anonymous('/manage/map-places')).status,401);
-    const publicPlace=(await anonymous('/map/places')).body.places.find(place=>place.id===placeId);assert.equal(publicPlace.precision,'verified');assert.deepEqual(publicPlace.nearby,['Town panorama']);
+    const publicPlace=(await anonymous('/map/places')).body.places.find(place=>place.id===placeId);assert.equal(publicPlace.precision,'verified');assert.deepEqual(publicPlace.nearby,['Town panorama']);assert.equal(publicPlace.visitorStatus,'unknown');
+    assert.equal((await admin(`/manage/map-places/${placeId}`,'PATCH',{visitorStatus:'open'})).status,200);assert.equal((await anonymous('/map/places')).body.places.find(place=>place.id===placeId).visitorStatus,'open');
     assert.equal((await admin(`/manage/map-places/${placeId}`,'PATCH',{active:false})).status,200);
     assert.equal((await anonymous('/map/places')).body.places.some(place=>place.id===placeId),false);
     assert.equal((await admin(`/manage/map-places/${placeId}`,'PATCH',{active:true,detail:'Visible again.'})).status,200);
@@ -76,7 +77,10 @@ test('connected admin, hotel, and customer workflow',async t=>{
   await t.test('date blocks reduce availability and booking totals are calculated by backend',async()=>{
     const blocked=await owner(`/manage/rooms/${roomId}/blocks`,'POST',{checkIn:'2099-01-10',checkOut:'2099-01-12',count:1,note:'Maintenance'});assert.equal(blocked.status,201);
     const available=(await anonymous('/resorts/meghla/availability?checkIn=2099-01-10&checkOut=2099-01-12')).body.rooms.find(r=>r.id===roomId);assert.equal(available.available,2);
-    const result=await traveler('/bookings','POST',{...bookingInput,total:1,advance:1});assert.equal(result.status,201);bookingId=result.body.booking.id;assert.equal(result.body.booking.total,15120);assert.equal(result.body.booking.advance,4536);assert.equal(result.body.booking.status,'Requested');
+    const resortAvailabilityBefore=(await anonymous('/resorts/availability?checkIn=2099-01-10&checkOut=2099-01-12')).body.availability.find(r=>r.resortId==='meghla');assert.equal(resortAvailabilityBefore.availableRooms,7);
+    const result=await traveler('/bookings','POST',{...bookingInput,total:1,advance:1});assert.equal(result.status,201);bookingId=result.body.booking.id;assert.equal(result.body.booking.total,15120);assert.equal(result.body.booking.advance,4536);assert.equal(result.body.booking.status,'Requested');assert.equal(result.body.booking.paymentMethod,'bkash');
+    const recordedPayment=(await admin('/manage/overview')).body.payments.find(p=>p.booking_id===bookingId&&p.kind==='demo-advance');assert.equal(recordedPayment.method,'bkash');
+    assert.equal((await anonymous('/resorts/availability?checkIn=2099-01-10&checkOut=2099-01-12')).body.availability.find(r=>r.resortId==='meghla').availableRooms,resortAvailabilityBefore.availableRooms-2);
     assert.equal((await traveler('/bookings','POST',{...bookingInput,rooms:1,guests:2})).status,409);
     assert.equal((await owner(`/manage/rooms/${roomId}/blocks`,'POST',{checkIn:'2099-01-11',checkOut:'2099-01-13',count:1,note:'Overbooked'})).status,409);
     assert.equal((await owner(`/manage/rooms/${roomId}`,'PATCH',{...roomInput,inventory:2})).status,409);
@@ -94,7 +98,7 @@ test('connected admin, hotel, and customer workflow',async t=>{
     const result=await traveler(`/bookings/${bookingId}/cancel`,'POST');assert.equal(result.status,200);assert.equal(result.body.refund,3629);assert.equal(result.body.cancellationFee,907);
     assert.equal((await traveler(`/bookings/${bookingId}/cancel`,'POST')).status,409);
     const available=(await anonymous('/resorts/meghla/availability?checkIn=2099-01-10&checkOut=2099-01-12')).body.rooms.find(r=>r.id===roomId);assert.equal(available.available,2);
-    const payment=(await admin('/manage/overview')).body.payments.find(p=>p.booking_id===bookingId&&p.kind==='demo-refund');assert.equal(payment.status,'pending');
+    const payment=(await admin('/manage/overview')).body.payments.find(p=>p.booking_id===bookingId&&p.kind==='demo-refund');assert.equal(payment.status,'pending');assert.equal(payment.method,'bkash');
     assert.equal((await owner(`/manage/payments/${payment.id}/complete`,'POST')).status,403);
     assert.equal((await admin(`/manage/payments/${payment.id}/complete`,'POST')).status,200);
   });

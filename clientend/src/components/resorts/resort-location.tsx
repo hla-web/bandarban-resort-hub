@@ -8,7 +8,7 @@ import { api } from "@/lib/api";
 import { distanceKm, resortCoordinates } from "@/lib/locations";
 import fallbackPlaces from "../../../../shared/map-places.json";
 
-type Place = { id: string; kind: "guide-resort" | "attraction"; name: string; area: string; latitude: number; longitude: number; precision?: "approximate" | "verified"; active?: boolean };
+type Place = { id: string; kind: "guide-resort" | "attraction"; name: string; area: string; latitude: number; longitude: number; precision?: "approximate" | "verified"; active?: boolean; visitorStatus?: "open" | "closed" | "unknown" };
 type Route = { distance: number; duration: number; coordinates: [number, number][] };
 type Coordinates = [number, number];
 
@@ -134,7 +134,7 @@ export default function ResortLocation({ resort, showMap = false }: { resort: Re
       <p className="small-note">Nearby list distances are approximate straight-line estimates. Road routes and durations are estimates from OpenStreetMap routing data and do not include live traffic. Pins are approximate unless coordinates were supplied by the resort manager.</p>
     </div>}
     <div className="nearby-spots-list"><h3 id="nearby-spots-heading"><MapPin size={19}/>Nearby spots</h3><p>Tourist places near {resort.name}, sorted by approximate distance.</p>
-      {nearby.length ? <ul>{nearby.map((place) => <li key={place.id} className={selectedSpot?.id === place.id ? "selected" : ""}><button type="button" onClick={() => { setSelectedSpotId(place.id); setRouteTarget("spot"); }} aria-pressed={selectedSpot?.id === place.id}><span><strong>{place.name}</strong><small>{place.area}</small></span><span className="nearby-distance">~{place.distance < 10 ? place.distance.toFixed(1) : Math.round(place.distance)} km</span></button></li>)}</ul> : <p className="small-note">Nearby tourist spots are not available for this area yet.</p>}
+      {nearby.length ? <ul>{nearby.map((place) => <li key={place.id} className={selectedSpot?.id === place.id ? "selected" : ""}><button type="button" onClick={() => { setSelectedSpotId(place.id); setRouteTarget("spot"); }} aria-pressed={selectedSpot?.id === place.id}><span><strong>{place.name}</strong><small>{place.area}</small><small className={`visitor-status visitor-${place.visitorStatus||'unknown'}`}>{place.visitorStatus==='open'?'Demo status: Open':place.visitorStatus==='closed'?'Demo status: Closed':'Demo status: Not confirmed'}</small></span><span className="nearby-distance">~{place.distance < 10 ? place.distance.toFixed(1) : Math.round(place.distance)} km</span></button></li>)}</ul> : <p className="small-note">Nearby tourist spots are not available for this area yet.</p>}
     </div>
   </section>;
 }

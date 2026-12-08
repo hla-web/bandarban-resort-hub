@@ -60,7 +60,7 @@ export function createApp(db, options = {}) {
     return {...base,room:rooms[0]?.name||'No open rooms',capacity:rooms.length?Math.max(...rooms.map(r=>r.capacity)):0,roomTypeCount:rooms.length,amenities:[...new Set([...base.amenities,...rooms.flatMap(r=>r.amenities||[])]) ]};
   }
   const roomJSON = row => ({...row,...JSON.parse(row.metadata)});
-  const bookingJSON = row => ({id:row.id,resortId:row.resort_id,roomId:row.room_id,room:row.room_name,resortName:row.resort_name,userName:row.guest_name,userEmail:row.user_email,phone:row.phone,checkIn:row.check_in,checkOut:row.check_out,guests:row.guests,rooms:row.room_count,name:row.guest_name,total:row.total,advance:row.advance,status:row.status,refund:row.refund,createdAt:row.created_at});
+  const bookingJSON = row => ({id:row.id,resortId:row.resort_id,roomId:row.room_id,room:row.room_name,resortName:row.resort_name,userName:row.guest_name,userEmail:row.user_email,phone:row.phone,checkIn:row.check_in,checkOut:row.check_out,guests:row.guests,rooms:row.room_count,name:row.guest_name,total:row.total,advance:row.advance,status:row.status,refund:row.refund,paymentMethod:row.payment_method||'demo',createdAt:row.created_at});
   const bookingsQuery = 'SELECT b.*,r.name AS resort_name,rm.name AS room_name,u.email AS user_email FROM bookings b JOIN resorts r ON r.id=b.resort_id JOIN rooms rm ON rm.id=b.room_id JOIN users u ON u.id=b.user_id';
   const ownsResort = async (user,id) => {
     const resort=await db.get('SELECT * FROM resorts WHERE id = ?',[id]);
@@ -116,6 +116,16 @@ export function createApp(db, options = {}) {
     if(req.query.q) rows=rows.filter(r=>`${r.name} ${r.area} ${r.location}`.toLowerCase().includes(String(req.query.q).toLowerCase()));
     res.json({resorts:await Promise.all(rows.map(publicResort))});
   });
+  app.get('/api/resorts/availability',async(req,res)=>{
+    const input=datesSchema.parse(req.query);
+    const resorts=await db.all("SELECT id FROM resorts WHERE status='published'");
+    const availability=await Promise.all(resorts.map(async resort=>{
+      const rooms=await db.all('SELECT id,inventory FROM rooms WHERE resort_id=? AND enabled=1',[resort.id]);
+      const results=await Promise.all(rooms.map(async room=>({inventory:Number(room.inventory),available:Math.max(0,Number(room.inventory)-await usage(db,room.id,input.checkIn,input.checkOut))})));
+      return {resortId:resort.id,totalRooms:results.reduce((sum,room)=>sum+room.inventory,0),availableRooms:results.reduce((sum,room)=>sum+room.available,0),roomTypes:results.length};
+    }));
+    res.json({checkIn:input.checkIn,checkOut:input.checkOut,availability});
+  });
   app.get('/api/resorts/:id',async(req,res)=>{
     const row=await db.get("SELECT * FROM resorts WHERE id=? AND status='published'",[req.params.id]);
     if(!row) throw fail(404,'Resort not found.');
@@ -149,9 +159,9 @@ export function createApp(db, options = {}) {
       const pricing=calculatePrice(room.price,nights,input.rooms);
       const id=`BRH-${randomUUID().slice(0,8).toUpperCase()}`;
       const createdAt=new Date().toISOString();
-      await tx.run('INSERT INTO bookings (id,user_id,resort_id,room_id,check_in,check_out,guests,room_count,guest_name,phone,total,advance,status,created_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)',[id,req.user.id,room.resort_id,room.id,input.checkIn,input.checkOut,input.guests,input.rooms,input.name,input.phone,pricing.total,pricing.advance,'Requested',createdAt]);
-      await tx.run('INSERT INTO payments (id,booking_id,amount,kind,status,created_at) VALUES (?,?,?,?,?,?)',[randomUUID(),id,pricing.advance,'demo-advance','simulated',createdAt]);
-      return {id,...pricing,status:'Requested',demoMode:true};
+      await tx.run('INSERT INTO bookings (id,user_id,resort_id,room_id,check_in,check_out,guests,room_count,guest_name,phone,total,advance,status,payment_method,created_at) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',[id,req.user.id,room.resort_id,room.id,input.checkIn,input.checkOut,input.guests,input.rooms,input.name,input.phone,pricing.total,pricing.advance,'Requested',input.paymentMethod,createdAt]);
+      await tx.run('INSERT INTO payments (id,booking_id,amount,kind,status,method,created_at) VALUES (?,?,?,?,?,?,?)',[randomUUID(),id,pricing.advance,'demo-advance','simulated',input.paymentMethod,createdAt]);
+      return {id,...pricing,status:'Requested',paymentMethod:input.paymentMethod,demoMode:true};
     });
     res.status(201).json({booking});
   });
@@ -164,7 +174,7 @@ export function createApp(db, options = {}) {
       if(booking.check_in<=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Dhaka',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())) throw fail(400,'Online cancellation is available before the check-in date.');
       const refund=calculateRefund(booking.advance);
       await tx.run("UPDATE bookings SET status='Cancelled',refund=? WHERE id=?",[refund.refund,booking.id]);
-      await tx.run('INSERT INTO payments (id,booking_id,amount,kind,status,created_at) VALUES (?,?,?,?,?,?)',[randomUUID(),booking.id,refund.refund,'demo-refund','pending',new Date().toISOString()]);
+      await tx.run('INSERT INTO payments (id,booking_id,amount,kind,status,method,created_at) VALUES (?,?,?,?,?,?,?)',[randomUUID(),booking.id,refund.refund,'demo-refund','pending',booking.payment_method||'demo',new Date().toISOString()]);
       return {...refund,status:'Cancelled'};
     });res.json(result);
   });
@@ -184,7 +194,7 @@ export function createApp(db, options = {}) {
   });
   app.post('/api/manage/map-places',auth,roles('admin'),async(req,res)=>{
     const input=mapPlaceSchema.parse(req.body);const id=newMapPlaceId();
-    await db.run('INSERT INTO map_places (id,kind,name,area,latitude,longitude,location_precision,nearby,detail,active,is_default) VALUES (?,?,?,?,?,?,?,?,?,?,0)',[id,input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0]);
+    await db.run('INSERT INTO map_places (id,kind,name,area,latitude,longitude,location_precision,nearby,detail,active,is_default,visitor_status) VALUES (?,?,?,?,?,?,?,?,?,?,0,?)',[id,input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0,input.visitorStatus]);
     res.status(201).json({place:{id,...input}});
   });
   app.patch('/api/manage/map-places/:id',auth,roles('admin'),async(req,res)=>{
@@ -192,7 +202,7 @@ export function createApp(db, options = {}) {
     if(!current)throw fail(404,'Map place not found.');
     const changes=mapPlacePatchSchema.parse(req.body);
     const input=mapPlaceSchema.parse({...mapPlaceJSON(current),...changes});
-    await db.run('UPDATE map_places SET kind=?,name=?,area=?,latitude=?,longitude=?,location_precision=?,nearby=?,detail=?,active=?,is_default=0 WHERE id=?',[input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0,current.id]);
+    await db.run('UPDATE map_places SET kind=?,name=?,area=?,latitude=?,longitude=?,location_precision=?,nearby=?,detail=?,active=?,is_default=0,visitor_status=? WHERE id=?',[input.kind,input.name,input.area,input.latitude,input.longitude,input.precision,JSON.stringify(input.nearby),input.detail,input.active?1:0,input.visitorStatus,current.id]);
     res.json({place:{id:current.id,...input}});
   });
   app.delete('/api/manage/map-places/:id',auth,roles('admin'),async(req,res)=>{
@@ -262,7 +272,7 @@ export function createApp(db, options = {}) {
       if(!booking)throw fail(404,'Request not found.');await ownsResort(req.user,booking.resort_id);
       if(booking.status!=='Requested')throw fail(409,'This request has already been reviewed.');
       await tx.run('UPDATE bookings SET status=?,refund=? WHERE id=?',[decision,decision==='Declined'?booking.advance:0,booking.id]);
-      if(decision==='Declined')await tx.run('INSERT INTO payments (id,booking_id,amount,kind,status,created_at) VALUES (?,?,?,?,?,?)',[randomUUID(),booking.id,booking.advance,'demo-refund','pending',new Date().toISOString()]);
+      if(decision==='Declined')await tx.run('INSERT INTO payments (id,booking_id,amount,kind,status,method,created_at) VALUES (?,?,?,?,?,?,?)',[randomUUID(),booking.id,booking.advance,'demo-refund','pending',booking.payment_method||'demo',new Date().toISOString()]);
     });res.json({ok:true});
   });
   app.post('/api/manage/rooms/:id/blocks',auth,roles('admin','owner'),async(req,res)=>{
