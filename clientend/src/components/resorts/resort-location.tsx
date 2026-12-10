@@ -28,8 +28,10 @@ function routeBearing(from: Coordinates, to: Coordinates) {
   return (Math.atan2(Math.sin(longitudeDelta) * Math.cos(lat2), Math.cos(lat1) * Math.sin(lat2) - Math.sin(lat1) * Math.cos(lat2) * Math.cos(longitudeDelta)) * 180 / Math.PI + 360) % 360;
 }
 
-function googleMapsDirections(coordinates: Coordinates) {
-  return `https://www.google.com/maps/dir/?api=1&destination=${coordinates[0]},${coordinates[1]}&travelmode=driving`;
+function googleMapsDirections(coordinates: Coordinates, origin?: Coordinates) {
+  const params = new URLSearchParams({ api: "1", destination: `${coordinates[0]},${coordinates[1]}`, travelmode: "driving" });
+  if (origin) params.set("origin", `${origin[0]},${origin[1]}`);
+  return `https://www.google.com/maps/dir/?${params.toString()}`;
 }
 
 async function fetchRoute(from: Coordinates, to: Coordinates, signal: AbortSignal): Promise<Route> {
@@ -115,7 +117,7 @@ export default function ResortLocation({ resort, showMap = false }: { resort: Re
       const resortPopupTitle = document.createElement("strong");
       resortPopupTitle.textContent = `${resort.name}${exact ? " · resort coordinates" : " · approximate area pin"}`;
       const resortDirections = document.createElement("a");
-      resortDirections.href = googleMapsDirections(destination);
+      resortDirections.href = googleMapsDirections(destination, userLocation ?? undefined);
       resortDirections.target = "_blank";
       resortDirections.rel = "noopener noreferrer";
       resortDirections.textContent = "Open directions in Google Maps";
@@ -132,7 +134,7 @@ export default function ResortLocation({ resort, showMap = false }: { resort: Re
         const area = document.createElement("div");
         area.textContent = place.area;
         const directions = document.createElement("a");
-        directions.href = googleMapsDirections([place.latitude, place.longitude]);
+        directions.href = googleMapsDirections([place.latitude, place.longitude], userLocation ?? undefined);
         directions.target = "_blank";
         directions.rel = "noopener noreferrer";
         directions.textContent = "Open directions in Google Maps";
@@ -163,7 +165,7 @@ export default function ResortLocation({ resort, showMap = false }: { resort: Re
 
   return <section className="resort-nearby" aria-labelledby="nearby-spots-heading">
     {showMap && <div className="resort-location-map-frame">
-      <div className="resort-location-map-heading"><div><span className="eyebrow">RESORT LOCATION</span><h3>{resort.name}</h3><p>{resort.location} · {exact ? "Manager supplied coordinates" : "Approximate area location"}</p></div><div className="resort-map-actions"><a className="button resort-google-maps-link" href={googleMapsDirections(destination)} target="_blank" rel="noopener noreferrer"><Navigation size={17}/>Open in Google Maps</a><button type="button" className="button" onClick={locateUser}><Navigation size={17}/>{userLocation ? "Refresh my live location" : "Use my live location"}</button></div></div>
+      <div className="resort-location-map-heading"><div><span className="eyebrow">RESORT LOCATION</span><h3>{resort.name}</h3><p>{resort.location} · {exact ? "Manager supplied coordinates" : "Approximate area location"}</p></div><div className="resort-map-actions"><a className="button resort-google-maps-link" href={googleMapsDirections(destination, userLocation ?? undefined)} target="_blank" rel="noopener noreferrer"><Navigation size={17}/>{userLocation ? "Directions from my location" : "Open in Google Maps"}</a><button type="button" className="button" onClick={locateUser}><Navigation size={17}/>{userLocation ? "Refresh my live location" : "Use my live location"}</button></div></div>
       {locationStatus && <p className="route-message" role="status">{locationStatus}</p>}
       {userLocation && <div className="route-planner"><label>Route from your location to<select value={routeTarget} onChange={(event) => setRouteTarget(event.target.value as "resort" | "spot")}><option value="resort">{resort.name}</option>{selectedSpot && <option value="spot">{selectedSpot.name}</option>}</select></label>{routeLoading && <p role="status">Calculating road routes…</p>}{routeStatus && <p className="route-error" role="status">{routeStatus}</p>}{routes.user && <p className="route-result"><Navigation size={16}/><strong>Your location to {routeTarget === "spot" && selectedSpot ? selectedSpot.name : resort.name}:</strong> {(routes.user.distance / 1000).toFixed(1)} km, {formatDuration(routes.user.duration)}</p>}{routes.resort && selectedSpot && <p className="route-result spot-route"><MapPin size={16}/><strong>{resort.name} to {selectedSpot.name}:</strong> {(routes.resort.distance / 1000).toFixed(1)} km, {formatDuration(routes.resort.duration)}</p>}</div>}
       {mapError ? <div className="bandarban-map-error" role="status">The map could not load. Check your connection and try again.</div> : <div ref={mapHost} className="resort-location-map" aria-label={`Map showing ${resort.name} and nearby tourist spots`} />}
