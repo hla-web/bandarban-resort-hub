@@ -32,6 +32,10 @@
 .resort-location-map-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:14px}
 .resort-location-map-heading h3{margin:0 0 4px;font:23px/1.2 Georgia,'Times New Roman',serif;color:#183d32}
 .resort-location-map-heading p{color:#687166;font-size:13px}
+.resort-map-actions{display:flex;flex-wrap:wrap;gap:8px}
+.resort-google-maps-link{display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none}
+.resort-map-popup{display:grid;gap:8px;line-height:1.4}
+.resort-map-popup a{color:#244c3b;font-size:12px;font-weight:600}
 .route-message,.route-planner{margin:0 0 12px;padding:11px 13px;border:1px solid #e4e8dc;border-radius:10px;background:#f7f8f3;color:#536254;font-size:12px;line-height:1.55}
 .route-planner{display:grid;gap:8px}
 .route-planner label{display:flex;align-items:center;gap:10px;color:#344238;font-size:12px;font-weight:600}
@@ -60,4 +64,4 @@
 .nearby-spots-list li small{color:#778073;font-size:11px}
 .nearby-distance{flex-shrink:0;color:#60775e;font-size:12px}
 @media(max-width:700px){.discovery-view-switch{gap:2px}.discovery-view-switch button{min-height:34px;padding:6px 10px;font-size:12px}.bandarban-map-frame{margin:18px 0 12px;padding:8px;border-radius:14px}.bandarban-map{height:58vh;min-height:360px}.bandarban-map-legend{gap:8px 14px;font-size:11px}.bandarban-map-note{font-size:10px}}
-@media(max-width:700px){.resort-location-map-frame{padding:11px}.resort-location-map-heading{align-items:flex-start;flex-direction:column}.resort-location-map-heading>.button{width:100%;white-space:normal}.resort-location-map{height:55vh;min-height:320px}.nearby-spots-list{padding:14px}.nearby-spots-list ul{grid-template-columns:1fr}}
+@media(max-width:700px){.resort-location-map-frame{padding:11px}.resort-location-map-heading{align-items:flex-start;flex-direction:column}.resort-map-actions{width:100%;flex-direction:column}.resort-map-actions>.button{width:100%;white-space:normal}.resort-location-map{height:55vh;min-height:320px}.nearby-spots-list{padding:14px}.nearby-spots-list ul{grid-template-columns:1fr}}
