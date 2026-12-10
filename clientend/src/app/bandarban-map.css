@@ -47,6 +47,7 @@
 .resort-location-marker.resort-pin span{background:#244c3b}
 .resort-location-marker.spot-pin span{background:#bd7656}
 .resort-location-marker.user-pin span{background:#28734c;border:3px solid #fff;box-shadow:0 0 0 5px #28734c44;font-size:16px}
+.route-direction-arrow{display:grid;place-items:center;border:0;background:transparent;color:#fff;font:700 18px/1 Arial,sans-serif;text-shadow:0 1px 3px #183d32,1px 0 3px #183d32,-1px 0 3px #183d32,0 -1px 3px #183d32;pointer-events:none}
 .nearby-spots-list{padding:19px;border:1px solid #e4e4d9;border-radius:14px;background:#fff}
 .nearby-spots-list h3{display:flex;align-items:center;gap:8px;margin-bottom:5px;color:#183d32;font:22px Georgia,'Times New Roman',serif}
 .nearby-spots-list>p{margin-bottom:12px;color:#687166;font-size:13px}

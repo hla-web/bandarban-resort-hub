@@ -20,6 +20,14 @@ function formatDuration(seconds: number) {
   return remainder ? `about ${hours} hr ${remainder} min` : `about ${hours} hr`;
 }
 
+function routeBearing(from: Coordinates, to: Coordinates) {
+  const radians = Math.PI / 180;
+  const lat1 = from[0] * radians;
+  const lat2 = to[0] * radians;
+  const longitudeDelta = (to[1] - from[1]) * radians;
+  return (Math.atan2(Math.sin(longitudeDelta) * Math.cos(lat2), Math.cos(lat1) * Math.sin(lat2) - Math.sin(lat1) * Math.cos(lat2) * Math.cos(longitudeDelta)) * 180 / Math.PI + 360) % 360;
+}
+
 async function fetchRoute(from: Coordinates, to: Coordinates, signal: AbortSignal): Promise<Route> {
   const coordinates = `${from[1]},${from[0]};${to[1]},${to[0]}`;
   const response = await fetch(`https://router.project-osrm.org/route/v1/driving/${coordinates}?overview=full&geometries=geojson`, { signal });
@@ -93,7 +101,7 @@ export default function ResortLocation({ resort, showMap = false }: { resort: Re
     let map: LeafletMap | undefined;
     import("leaflet").then(({ LeafletMap: Map, TileLayer, Marker, DivIcon, Polyline }) => {
       if (cancelled || !mapHost.current) return;
-      map = new Map(mapHost.current, { center: destination, zoom: 13, minZoom: 7, maxZoom: 18, scrollWheelZoom: false });
+      map = new Map(mapHost.current, { center: destination, zoom: 13, minZoom: 7, maxZoom: 19, scrollWheelZoom: true, zoomControl: true, keyboard: true });
       new TileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
       const resortIcon = new DivIcon({ className: "resort-location-marker resort-pin", html: '<span aria-hidden="true">⌂</span>', iconSize: [38, 38], iconAnchor: [19, 19] });
       const spotIcon = new DivIcon({ className: "resort-location-marker spot-pin", html: '<span aria-hidden="true">✦</span>', iconSize: [30, 30], iconAnchor: [15, 15] });
@@ -115,8 +123,19 @@ export default function ResortLocation({ resort, showMap = false }: { resort: Re
         new Marker([place.latitude, place.longitude], { icon: spotIcon, title: place.name }).bindPopup(popup).addTo(map!);
         markers.push([place.latitude, place.longitude]);
       });
-      routes.user && new Polyline(routes.user.coordinates, { color: "#28734c", weight: 5, opacity: 0.82 }).addTo(map!);
-      routes.resort && new Polyline(routes.resort.coordinates, { color: "#c4744f", weight: 4, opacity: 0.88, dashArray: "8 7" }).addTo(map!);
+      const addRoute = (route: Route, color: string, dashed = false) => {
+        new Polyline(route.coordinates, { color, weight: 5, opacity: 0.88, ...(dashed ? { dashArray: "8 7" } : {}) }).addTo(map!);
+        // Repeated arrow markers make the direction of travel clear along the road geometry.
+        const stride = Math.max(1, Math.floor(route.coordinates.length / 12));
+        for (let index = stride; index < route.coordinates.length - 1; index += stride) {
+          const point = route.coordinates[index];
+          const bearing = routeBearing(point, route.coordinates[index + 1]);
+          const arrow = new DivIcon({ className: "route-direction-arrow", html: '<span aria-hidden="true">➤</span>', iconSize: [20, 20], iconAnchor: [10, 10] });
+          new Marker(point, { icon: arrow, rotation: bearing - 90, interactive: false, keyboard: false, zIndexOffset: 500 }).addTo(map!);
+        }
+      };
+      routes.user && addRoute(routes.user, "#28734c");
+      routes.resort && addRoute(routes.resort, "#c4744f", true);
       if (userLocation) markers.push(userLocation);
       routes.user?.coordinates.forEach((point) => markers.push(point));
       routes.resort?.coordinates.forEach((point) => markers.push(point));
