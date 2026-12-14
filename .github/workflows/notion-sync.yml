@@ -23,7 +23,6 @@ jobs:
       - name: Sync journal entries to Notion
         uses: actions/github-script@v7
         env:
-          env:
           NOTION_TOKEN: ${{ secrets.NOTION_API_KEY }}
           NOTION_PAGE_ID: ${{ secrets.NOTION_PAGE_ID }}
         with:
@@ -34,7 +33,7 @@ jobs:
             const pageId = process.env.NOTION_PAGE_ID;
 
             if (!token || !pageId) {
-              throw new Error('Missing NOTION_TOKEN or NOTION_PAGE_ID secret.');
+              throw new Error('Missing NOTION_API_KEY or NOTION_PAGE_ID secret.');
             }
 
             async function notion(path, options = {}) {
@@ -69,7 +68,9 @@ jobs:
                 page_size: '100'
               });
 
-              if (cursor) params.set('start_cursor', cursor);
+              if (cursor) {
+                params.set('start_cursor', cursor);
+              }
 
               const result = await notion(
                 `/blocks/${pageId}/children?${params}`
@@ -155,3 +156,4 @@ jobs:
             core.info(
               `Successfully added ${newEntries.length} new journal entries.`
             );
+
