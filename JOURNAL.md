@@ -2,10 +2,20 @@
 
 Commit history for Bandarban Resort Hub, newest first. The journal number is the entry number; the short hash identifies the Git commit.
 
-**Commits recorded: 54** (all commits reachable from the current branch when this journal was updated).
+**Commits recorded: 64** (all commits reachable from the current branch when this journal was updated).
 
 | Commit no. | Git commit | Who | When (Asia/Dhaka) | What changed |
 |---:|---|---|---|---|
+| 1 | `552ac11` | hla-web | 2026-12-14T23:50:32+06:00 | Added the Nilgiri Hill Resort cover photo. |
+| 2 | `cd1f808` | hla-web | 2026-12-14T23:46:14+06:00 | Added the Labah Tong Hill Resort cover photo. |
+| 3 | `093d964` | hla-web | 2026-12-14T23:42:32+06:00 | Added the Bandarban Hill Resort cover photo. |
+| 4 | `b1a863b` | hla-web | 2026-12-14T23:23:44+06:00 | Added the Hillside Resort Milonchhori cover photo. |
+| 5 | `7ee06e2` | hla-web | 2026-12-14T22:54:49+06:00 | Added the Parjatan Motel Bandarban cover photo. |
+| 6 | `364afc7` | sumaya-khoundker | 2026-12-10T23:41:43+06:00 | Added live-location routing that plots device coordinates on the resort map and calculates the route from there. |
+| 7 | `f9ab6ae` | sumaya-khoundker | 2026-12-10T23:35:29+06:00 | Added Open in Google Maps directions links for resorts and nearby map spots. |
+| 8 | `bef22bc` | sumaya-khoundker | 2026-12-10T23:26:00+06:00 | Improved map scrolling and added directional arrow support to the map. |
+| 9 | `9b13c90` | sumaya-khoundker | 2026-12-08T23:45:18+06:00 | Modified the project journal. |
+| 10 | `160d77c` | sumaya-khoundker | 2026-12-08T23:44:22+06:00 | Updated the project journal. |
 | 1 | `0fd602a` | sumaya-khoundker | 2026-12-08T23:36:53+06:00 | Added Marma and Chakma phrase matching using a community dataset. |
 | 2 | `81caaa2` | sumaya-khoundker | 2026-12-08T23:22:43+06:00 | Added the customer Language Helper for Bangla, English, and common visitor languages. |
 | 3 | `c60c48d` | sumaya-khoundker | 2026-12-08T23:11:54+06:00 | Added room choices to checkout. |
@@ -64,7 +74,6 @@ Commit history for Bandarban Resort Hub, newest first. The journal number is the
 
 ## Work since the latest commit
 
-- Expanded the Language Helper with Marma and Chakma phrase matching from the MELD CC BY 4.0 dataset; added attribution and source links.
-- Added links to the Tripura / Kokborok text translator and Mro community audio archive. The helper identifies that Mro and Tripura are not currently translated by the in-app phrase corpus.
-- Added room choices in the booking section and a back button across customer feature views.
-- Verified the customer app typecheck and production build pass.
+- Added five resort cover photos: Parjatan Motel Bandarban, Hillside Resort Milonchhori, Bandarban Hill Resort, Labah Tong Hill Resort, and Nilgiri Hill Resort.
+- Improved map navigation with scroll support, directional arrows, Google Maps directions links, and live-location route plotting.
+- Updated the project journal entries for the recent map and resort-cover changes.
