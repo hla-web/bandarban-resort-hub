@@ -1,6 +1,7 @@
 import { z } from 'zod';
 export const registerSchema = z.object({ name: z.string().trim().min(2).max(100), email: z.email().max(191).transform(v => v.toLowerCase()), password: z.string().min(8).max(128) });
 export const loginSchema = z.object({ email: z.email().max(191).transform(v => v.toLowerCase()), password: z.string().min(1).max(128) });
+export const translationSchema = z.object({ text:z.string().trim().min(1).max(500), source:z.enum(['en','bn','my','hi','ar','zh-CN','es','fr','de','ja','ko','it','local:marma','local:chakma','local:mro','local:tripura']), target:z.enum(['en','bn','my','hi','ar','zh-CN','es','fr','de','ja','ko','it','local:marma','local:chakma','local:mro','local:tripura']) }).refine(value=>value.source!==value.target,'Choose two different languages.');
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).refine(v => !Number.isNaN(Date.parse(v)) && new Date(v).toISOString().slice(0,10) === v, 'Invalid calendar date');
 export const datesSchema = z.object({ checkIn: date, checkOut: date }).refine(v => v.checkOut > v.checkIn, 'Check-out must follow check-in');
 export const bookingSchema = datesSchema.safeExtend({ resortId: z.string().max(191), roomId: z.string().max(191), guests: z.number().int().min(1).max(40), rooms: z.number().int().min(1).max(10), name: z.string().trim().min(2).max(100), phone: z.string().regex(/^\+?[\d\s()-]{7,25}$/), acceptPolicy: z.literal(true), paymentMethod: z.enum(['cash_at_resort','bkash','nagad','rocket','card','bank_transfer']) });
