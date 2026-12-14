@@ -8,3 +8,5 @@
 - Changes: the CSV was converted to JSON and only the English, Standard Bangla, Marma, and Chakma columns are used. Phrase text was not edited.
 
 The data provides sentence-level phrase matches; it is not a general machine translation model. Mro is not represented in this dataset. Tripura / Kokborok users are linked to the community text translator, and Mro users are linked to the community audio archive.
+
+`marma-community-phrases.json` contains three romanized Marma phrases and English glosses provided by the project user, with Standard Bangla equivalents added for the helper. These entries are kept separate from MELD and are not represented as MELD data. Please have a Marma speaker review the spellings and equivalents before adding more phrases.
