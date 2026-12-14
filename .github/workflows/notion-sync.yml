@@ -1,0 +1,156 @@
+
+name: Sync GitHub Journal to Notion
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - JOURNAL.md
+      - .github/workflows/notion-sync.yml
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Sync journal entries to Notion
+        uses: actions/github-script@v7
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_PAGE_ID: ${{ secrets.NOTION_PAGE_ID }}
+        with:
+          script: |
+            const fs = require('fs');
+
+            const token = process.env.NOTION_TOKEN;
+            const pageId = process.env.NOTION_PAGE_ID;
+
+            if (!token || !pageId) {
+              throw new Error('Missing NOTION_TOKEN or NOTION_PAGE_ID secret.');
+            }
+
+            async function notion(path, options = {}) {
+              const response = await fetch(
+                `https://api.notion.com/v1${path}`,
+                {
+                  ...options,
+                  headers: {
+                    Authorization: `Bearer ${token}`,
+                    'Notion-Version': '2022-06-28',
+                    'Content-Type': 'application/json',
+                    ...options.headers
+                  }
+                }
+              );
+
+              const data = await response.json();
+
+              if (!response.ok) {
+                throw new Error(JSON.stringify(data));
+              }
+
+              return data;
+            }
+
+            // Read existing Notion entries to prevent duplicates.
+            const existingTexts = [];
+            let cursor;
+
+            do {
+              const params = new URLSearchParams({
+                page_size: '100'
+              });
+
+              if (cursor) params.set('start_cursor', cursor);
+
+              const result = await notion(
+                `/blocks/${pageId}/children?${params}`
+              );
+
+              for (const block of result.results) {
+                const content = block[block.type];
+
+                if (content?.rich_text) {
+                  existingTexts.push(
+                    content.rich_text
+                      .map(item => item.plain_text || item.text?.content || '')
+                      .join('')
+                  );
+                }
+              }
+
+              cursor = result.has_more ? result.next_cursor : null;
+            } while (cursor);
+
+            const knownHashes = new Set(
+              existingTexts.flatMap(text =>
+                [...text.matchAll(/\b[0-9a-f]{7,40}\b/gi)]
+                  .map(match => match[0].toLowerCase())
+              )
+            );
+
+            // Read the GitHub journal.
+            const journal = fs.readFileSync('JOURNAL.md', 'utf8');
+
+            const entries = journal.split(/\r?\n/).map(line => {
+              const match = line.match(
+                /^\|\s*(\d+)\s*\|\s*`([0-9a-f]{7,40})`\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|$/i
+              );
+
+              if (!match) return null;
+
+              return {
+                number: match[1],
+                hash: match[2],
+                author: match[3],
+                date: match[4],
+                description: match[5]
+              };
+            }).filter(Boolean);
+
+            // Only add commits that are not already in Notion.
+            const newEntries = entries.filter(
+              entry => !knownHashes.has(entry.hash.toLowerCase())
+            );
+
+            if (newEntries.length === 0) {
+              core.info('No new journal entries to sync.');
+              return;
+            }
+
+            const blocks = newEntries.map(entry => ({
+              object: 'block',
+              type: 'paragraph',
+              paragraph: {
+                rich_text: [{
+                  type: 'text',
+                  text: {
+                    content:
+                      `#${entry.number} | ${entry.hash} | ` +
+                      `${entry.author} | ${entry.date} | ` +
+                      `${entry.description}`
+                  }
+                }]
+              }
+            }));
+
+            // Notion accepts up to 100 blocks per request.
+            for (let i = 0; i < blocks.length; i += 100) {
+              await notion(`/blocks/${pageId}/children`, {
+                method: 'PATCH',
+                body: JSON.stringify({
+                  children: blocks.slice(i, i + 100)
+                })
+              });
+            }
+
+            core.info(
+              `Successfully added ${newEntries.length} new journal entries.`
+            );
