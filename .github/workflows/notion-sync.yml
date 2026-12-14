@@ -23,7 +23,8 @@ jobs:
       - name: Sync journal entries to Notion
         uses: actions/github-script@v7
         env:
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          env:
+          NOTION_TOKEN: ${{ secrets.NOTION_API_KEY }}
           NOTION_PAGE_ID: ${{ secrets.NOTION_PAGE_ID }}
         with:
           script: |
