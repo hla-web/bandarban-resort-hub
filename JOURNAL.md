@@ -2,10 +2,23 @@
 
 Commit history for Bandarban Resort Hub, newest first. The journal number is the entry number; the short hash identifies the Git commit.
 
-**Commits recorded: 64** (all commits reachable from the current branch when this journal was updated).
+**Commits recorded: 77** (all commits reachable from the current branch when this journal was updated).
 
 | Commit no. | Git commit | Who | When (Asia/Dhaka) | What changed |
 |---:|---|---|---|---|
+| 77 | `424ca88` | sumaya-khoundker | 2026-12-15T10:54:40+06:00 | Fixed a performance bottleneck in the language helper. |
+| 76 | `c82e9dc` | sumaya-khoundker | 2026-12-15T10:50:11+06:00 | Reduced language helper prompt time. |
+| 75 | `f74d5ca` | sumaya-khoundker | 2026-12-15T10:42:14+06:00 | Fixed a timeout in the language helper. |
+| 74 | `7ebde1d` | sumaya-khoundker | 2026-12-15T10:10:26+06:00 | Fixed the language helper. |
+| 73 | `d8759ee` | Mst. Sumaya Khoundker | 2026-12-15T03:21:31+06:00 | Corrected environment variable names in the Notion sync workflow. |
+| 72 | `3ae3e41` | Mst. Sumaya Khoundker | 2026-12-15T03:18:41+06:00 | Updated the Notion API token secret reference in the workflow. |
+| 71 | `1c27cae` | Mst. Sumaya Khoundker | 2026-12-15T03:13:12+06:00 | Added a GitHub Actions workflow to sync journal entries to Notion. |
+| 70 | `17024f9` | hla-web | 2026-12-15T02:20:57+06:00 | Refined the Bandarban homepage hero design. |
+| 69 | `62c472a` | hla-web | 2026-12-15T01:47:24+06:00 | Added voice translation to the Gemini language helper. |
+| 68 | `1acf200` | hla-web | 2026-12-15T01:29:21+06:00 | Added Gemini translation and Chakma phrases. |
+| 67 | `ef284e8` | sumaya-khoundker | 2026-12-15T00:58:44+06:00 | Merged the latest master branch changes. |
+| 66 | `7db1edb` | hla-web | 2026-12-15T01:01:42+06:00 | Added romanized Marma phrase translations. |
+| 65 | `9170d84` | sumaya-khoundker | 2026-12-15T00:55:25+06:00 | Updated the journal with recent project changes. |
 | 1 | `552ac11` | hla-web | 2026-12-14T23:50:32+06:00 | Added the Nilgiri Hill Resort cover photo. |
 | 2 | `cd1f808` | hla-web | 2026-12-14T23:46:14+06:00 | Added the Labah Tong Hill Resort cover photo. |
 | 3 | `093d964` | hla-web | 2026-12-14T23:42:32+06:00 | Added the Bandarban Hill Resort cover photo. |
@@ -74,6 +87,6 @@ Commit history for Bandarban Resort Hub, newest first. The journal number is the
 
 ## Work since the latest commit
 
-- Added five resort cover photos: Parjatan Motel Bandarban, Hillside Resort Milonchhori, Bandarban Hill Resort, Labah Tong Hill Resort, and Nilgiri Hill Resort.
-- Improved map navigation with scroll support, directional arrows, Google Maps directions links, and live-location route plotting.
-- Updated the project journal entries for the recent map and resort-cover changes.
+- Added romanized Marma and Chakma phrase translations, plus Gemini-powered text and voice translation.
+- Refined the homepage hero and fixed language helper timeout and response-time issues.
+- Added and corrected the GitHub Actions workflow that syncs journal entries to Notion.
